@@ -4,18 +4,32 @@ import path from "path";
 import type { TimetableData, AcademicProfile } from "@/types/timetable";
 
 function getDataDir(): string {
-  // Try relative to next-app first (local development / building inside subdirectory)
-  const relPath = path.join(process.cwd(), "..");
-  if (fs.existsSync(path.join(relPath, "timetable_data.json"))) {
-    return relPath;
+  // 1. Try local dev parent directory (so local edits to SRM schedule/timetables/timetable_data.json are reflected instantly)
+  const parentPath = path.join(process.cwd(), "..");
+  if (fs.existsSync(path.join(parentPath, "timetable_data.json"))) {
+    return parentPath;
   }
-  // Try repository root (Vercel building at root or build worker spawned at root)
-  const rootPath = path.join(process.cwd(), "timetables");
-  if (fs.existsSync(path.join(rootPath, "timetable_data.json"))) {
-    return rootPath;
+
+  // 2. Try nested parent directory relative to project root (in case process.cwd() is the repository root)
+  const repoRootPath = path.join(process.cwd(), "timetables");
+  if (fs.existsSync(path.join(repoRootPath, "timetable_data.json"))) {
+    return repoRootPath;
   }
-  // Default fallback
-  return relPath;
+
+  // 3. Fallback to sandboxed directory inside the Next.js app (for Vercel build-time isolation)
+  const sandboxedPath = path.join(process.cwd(), "fallback_data");
+  if (fs.existsSync(path.join(sandboxedPath, "timetable_data.json"))) {
+    return sandboxedPath;
+  }
+
+  // 4. Fallback in case process.cwd() is the repo root but folder is sandboxed
+  const sandboxedRepoRootPath = path.join(process.cwd(), "timetables", "next-app", "fallback_data");
+  if (fs.existsSync(path.join(sandboxedRepoRootPath, "timetable_data.json"))) {
+    return sandboxedRepoRootPath;
+  }
+
+  // Final fallback
+  return parentPath;
 }
 
 export async function loadTimetableData(): Promise<TimetableData> {
