@@ -44,6 +44,8 @@ interface OccupancyMaps {
 
 // ──────────────────────────────────────────────────────────────────────────────
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "";
+
 export default function EditorPage() {
   // Database loaded states
   const [db, setDb] = useState<TimetableData | null>(null);
@@ -77,7 +79,7 @@ export default function EditorPage() {
   useEffect(() => {
     async function loadData() {
       try {
-        const response = await fetch("/api/schedule");
+        const response = await fetch(`${API_URL}/api/schedule`);
         if (!response.ok) throw new Error("Failed to fetch schedule data");
         const ttData = await response.json();
         setDb(ttData);
@@ -1257,7 +1259,7 @@ export default function EditorPage() {
         conflict_slot?: number | null;
       };
       try {
-        response = await fetch("/api/save", {
+        response = await fetch(`${API_URL}/api/save`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(activeAssignments),
