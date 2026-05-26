@@ -1,0 +1,507 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 24,
+  "grid_data": {
+    "0": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
+        "room_assigned": "DW304",
+        "instructors": [
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26LCA1004J",
+        "course_name": "German",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "BW207",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
+        "room_assigned": "DW304",
+        "instructors": [
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26LCA1004J",
+        "course_name": "German",
+        "room_assigned": "CW105",
+        "instructors": [
+          "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
+        "room_assigned": "BW307",
+        "instructors": [
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26LCA1004J",
+        "course_name": "German",
+        "room_assigned": "BW204",
+        "instructors": [
+          "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26BTB1001T_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26BTB1001T",
+        "course_name": "Introduction to Computational Biology",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26BTB1001T_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26BTB1001T",
+        "course_name": "Introduction to Computational Biology",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW208",
+        "instructors": [
+          "NF-1",
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW208",
+        "instructors": [
+          "NF-1",
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW208",
+        "instructors": [
+          "NF-1",
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_3",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1004T_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26GNN1004T",
+        "course_name": "National Service Scheme",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1004T_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26GNN1004T",
+        "course_name": "National Service Scheme",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1005L_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26GNN1005L",
+        "course_name": "National Cadet Corps",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1005L_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26GNN1005L",
+        "course_name": "National Cadet Corps",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "7": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1007J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26GNN1007J",
+        "course_name": "Physical and Mental Health using Yoga",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1007J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26GNN1007J",
+        "course_name": "Physical and Mental Health using Yoga",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "30": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_3",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": true,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": true,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

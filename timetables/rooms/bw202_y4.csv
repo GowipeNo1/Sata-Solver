@@ -1,0 +1,20 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Monday,3,21CSE454T,"Computer Vision",BW202,"Ullagammi; Dr. S. Bharathi",NO,NO
+Monday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Tuesday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Tuesday,2,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
+Tuesday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
+Tuesday,4,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Wednesday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Wednesday,2,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
+Wednesday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Wednesday,4,21CSE454T,"Computer Vision",BW202,"Ullagammi; Dr. S. Bharathi",NO,NO
+Thursday,1,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
+Thursday,2,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Thursday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Thursday,4,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
+Friday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Friday,2,21CSE454T,"Computer Vision",BW202,"Ullagammi; Dr. S. Bharathi",NO,NO
+Friday,3,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Friday,4,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO

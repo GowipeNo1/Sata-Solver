@@ -1,0 +1,60 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 3,
+  "grid_data": {
+    "34": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_0",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "CW106",
+        "instructors": [
+          "NF-7"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_1",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW204",
+        "instructors": [
+          "NF-7"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_2",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW207",
+        "instructors": [
+          "NF-7"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

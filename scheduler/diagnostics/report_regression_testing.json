@@ -1,0 +1,57 @@
+[
+    {
+        "stage": "Stage 1: Baseline (Feasibility Only)",
+        "total_solve_time": 2.100015990436077e-06,
+        "metrics": {
+            "student_idle_gaps": null,
+            "energy_utility_score": null,
+            "faculty_consecutive_strain": null,
+            "faculty_preference_matches": null,
+            "peak_faculty_daily_load": null
+        }
+    },
+    {
+        "stage": "Stage 2: + Compactness",
+        "total_solve_time": 0.08090100000845268,
+        "metrics": {
+            "student_idle_gaps": 0,
+            "energy_utility_score": -63,
+            "faculty_consecutive_strain": 5,
+            "faculty_preference_matches": 3,
+            "peak_faculty_daily_load": 4
+        }
+    },
+    {
+        "stage": "Stage 3: + Energy Matrix",
+        "total_solve_time": 0.4574891000520438,
+        "metrics": {
+            "student_idle_gaps": 0,
+            "energy_utility_score": 1632,
+            "faculty_consecutive_strain": 7,
+            "faculty_preference_matches": 3,
+            "peak_faculty_daily_load": 4
+        }
+    },
+    {
+        "stage": "Stage 4: + Faculty Comfort",
+        "total_solve_time": 4.127767799946014,
+        "metrics": {
+            "student_idle_gaps": 0,
+            "energy_utility_score": 1552,
+            "faculty_consecutive_strain": 4,
+            "faculty_preference_matches": 7,
+            "peak_faculty_daily_load": 4
+        }
+    },
+    {
+        "stage": "Stage 5: + Weekly Balance",
+        "total_solve_time": 12.605567799997516,
+        "metrics": {
+            "student_idle_gaps": 0,
+            "energy_utility_score": 1552,
+            "faculty_consecutive_strain": 4,
+            "faculty_preference_matches": 7,
+            "peak_faculty_daily_load": 4
+        }
+    }
+]

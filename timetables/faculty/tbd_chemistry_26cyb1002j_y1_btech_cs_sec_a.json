@@ -1,0 +1,74 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 4,
+  "grid_data": {
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_3",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,4,21CSE375T,"Computational Neuro Science",BW302,"TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A",NO,NO
+Tuesday,6,21CSE375T,"Computational Neuro Science",BW302,"TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A",NO,NO
+Friday,2,21CSE375T,"Computational Neuro Science",BW302,"TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A",NO,NO

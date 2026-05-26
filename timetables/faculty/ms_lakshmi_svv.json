@@ -1,0 +1,108 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. Lakshmi SVV"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. Lakshmi SVV"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. Lakshmi SVV"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. Lakshmi SVV"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. Lakshmi SVV"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. Lakshmi SVV"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

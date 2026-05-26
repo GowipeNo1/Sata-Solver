@@ -1,0 +1,25 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,21PDM201L,"Verbal Reasoning",CW102,"TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_A",NO,NO
+Monday,2,21CSS201T,"Computer Organization and Architecture",BW207,"Dr. R. Preetha",NO,NO
+Monday,3,21CSC202J,"Operating Systems",CW106,"Dr. K. Meenakshi",NO,NO
+Monday,4,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Tuesday,1,21CSC201J,"Data Structures and Algorithms",BW307,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Tuesday,2,21MAB201T,"Transforms and Boundary Value Problems",CW102,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",NO,NO
+Tuesday,4,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Tuesday,6,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",YES,NO
+Tuesday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",YES,NO
+Wednesday,1,21MAB201T,"Transforms and Boundary Value Problems",CW102,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",NO,NO
+Wednesday,2,21CSC202J,"Operating Systems",BW207,"Dr. K. Meenakshi",NO,NO
+Wednesday,3,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",YES,NO
+Wednesday,4,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",YES,NO
+Wednesday,6,21CSC201J,"Data Structures and Algorithms",BW206,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",YES,NO
+Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",YES,NO
+Thursday,1,21MAB201T,"Transforms and Boundary Value Problems",CW102,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",NO,NO
+Thursday,2,21CSC201J,"Data Structures and Algorithms",BW207,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Thursday,3,21CSC202J,"Operating Systems",CW106,"Dr. K. Meenakshi",NO,NO
+Thursday,6,21CSS201T,"Computer Organization and Architecture",BW207,"Dr. R. Preetha",NO,NO
+Friday,1,21CSS201T,"Computer Organization and Architecture",DW304,"Dr. R. Preetha",NO,NO
+Friday,2,21MAB201T,"Transforms and Boundary Value Problems",CW102,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",NO,NO
+Friday,3,21LEM201T,"Professional Ethics",CW102,"TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_A",NO,NO
+Friday,6,21CSC202J,"Operating Systems",BW307,"Dr. K. Meenakshi",NO,NO

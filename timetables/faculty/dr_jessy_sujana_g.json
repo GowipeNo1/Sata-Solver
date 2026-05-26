@@ -1,0 +1,123 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_0",
+        "course_code": "21IPC501J",
+        "course_name": "Research Methodology",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_1",
+        "course_code": "21IPC501J",
+        "course_name": "Research Methodology",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_2",
+        "course_code": "21IPC501J",
+        "course_name": "Research Methodology",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_3",
+        "course_code": "21IPC501J",
+        "course_name": "Research Methodology",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

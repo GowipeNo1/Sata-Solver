@@ -1,0 +1,8 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Tuesday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Tuesday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
+Wednesday,2,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
+Wednesday,3,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Thursday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Thursday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO

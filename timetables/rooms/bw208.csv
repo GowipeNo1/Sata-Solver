@@ -1,0 +1,32 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,21CSE600T,"JOURNAL PUBLICATION",BW208,"TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A",NO,NO
+Monday,2,21CSE548T,"Spatial and Temporal Computing",BW208,"Dr. C. Mahesh",NO,NO
+Monday,3,26BTB1001T,"Introduction to Computational Biology",BW208,"TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A",NO,NO
+Monday,4,26GNN1005L,"National Cadet Corps",BW208,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A",NO,NO
+Monday,6,26GNN1004T,"National Service Scheme",BW208,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A",NO,NO
+Monday,7,26MAB1001T,"Calculus and Linear Algebra",BW208,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A",NO,NO
+Monday,8,26GNN1007J,"Physical and Mental Health using Yoga",BW208,"TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A",NO,NO
+Tuesday,1,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
+Tuesday,2,26CYB1002J,"Chemistry for Computer Science",BW208,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A",NO,NO
+Tuesday,3,26MAB1001T,"Calculus and Linear Algebra",BW208,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A",NO,NO
+Tuesday,4,26GNN1005L,"National Cadet Corps",BW208,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A",NO,NO
+Tuesday,6,21CSE647T,"Artificial Intelligence for Ambient Systems",BW208,"Dr. R. Dayana",NO,NO
+Tuesday,7,21CSE548T,"Spatial and Temporal Computing",BW208,"Dr. C. Mahesh",NO,NO
+Tuesday,8,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
+Wednesday,1,21CSE647T,"Artificial Intelligence for Ambient Systems",BW208,"Dr. R. Dayana",NO,NO
+Wednesday,2,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
+Wednesday,3,26BTB1001T,"Introduction to Computational Biology",BW208,"TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A",NO,NO
+Wednesday,4,26CYB1002J,"Chemistry for Computer Science",BW208,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A",NO,NO
+Wednesday,6,26GNN1004T,"National Service Scheme",BW208,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A",NO,NO
+Wednesday,7,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
+Thursday,1,21CSE647T,"Artificial Intelligence for Ambient Systems",BW208,"Dr. R. Dayana",NO,NO
+Thursday,2,21CSE548T,"Spatial and Temporal Computing",BW208,"Dr. C. Mahesh",NO,NO
+Thursday,3,26CYB1002J,"Chemistry for Computer Science",BW208,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A",NO,NO
+Thursday,4,21CSE600T,"JOURNAL PUBLICATION",BW208,"TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A",NO,NO
+Thursday,6,26GNN1007J,"Physical and Mental Health using Yoga",BW208,"TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A",NO,NO
+Thursday,7,26MAB1001T,"Calculus and Linear Algebra",BW208,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A",NO,NO
+Friday,1,26CYB1002J,"Chemistry for Computer Science",BW208,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A",NO,NO
+Friday,2,26MAB1001T,"Calculus and Linear Algebra",BW208,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A",NO,NO
+Friday,3,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
+Friday,4,21CSE600T,"JOURNAL PUBLICATION",BW208,"TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A",NO,NO
+Friday,6,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO

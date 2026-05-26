@@ -1,0 +1,40 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 2,
+  "grid_data": {
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MGH201T_Y2_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21MGH201T",
+        "course_name": "Human Resource Management",
+        "room_assigned": "DW303",
+        "instructors": [
+          "TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MGH201T_Y2_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21MGH201T",
+        "course_name": "Human Resource Management",
+        "room_assigned": "DW303",
+        "instructors": [
+          "TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

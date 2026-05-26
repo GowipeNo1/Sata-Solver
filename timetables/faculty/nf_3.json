@@ -1,0 +1,111 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW208",
+        "instructors": [
+          "NF-1",
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW208",
+        "instructors": [
+          "NF-1",
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW208",
+        "instructors": [
+          "NF-1",
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW307",
+        "instructors": [
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW307",
+        "instructors": [
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW307",
+        "instructors": [
+          "NF-3"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

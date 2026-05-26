@@ -1,0 +1,19 @@
+lexicographic_phases:
+  - name: "Feasibility"
+    description: "Hard constraints only"
+  - name: "Compactness"
+    description: "Minimize idle gaps"
+    objective: "compactness_objective"
+    direction: "minimize"
+    tolerance: 0.1
+  - name: "Energy Utility"
+    description: "Maximize morning core classes"
+    objective: "energy_objective"
+    direction: "maximize"
+    tolerance: 0.05
+
+cp_sat_parameters:
+  max_time_in_seconds: 120.0
+  num_search_workers: 8
+  log_search_progress: true
+  symmetry_level: 2

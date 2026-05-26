@@ -1,0 +1,40 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 2,
+  "grid_data": {
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "26BTB1001T",
+        "course_name": "Introduction to Computational Biology",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "26BTB1001T",
+        "course_name": "Introduction to Computational Biology",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

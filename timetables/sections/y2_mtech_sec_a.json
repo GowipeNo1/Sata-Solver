@@ -1,0 +1,210 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 12,
+  "grid_data": {
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_0",
+        "course_code": "21CSE548T",
+        "course_name": "Spatial and Temporal Computing",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_1",
+        "course_code": "21CSE548T",
+        "course_name": "Spatial and Temporal Computing",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_2",
+        "course_code": "21CSE548T",
+        "course_name": "Spatial and Temporal Computing",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_0",
+        "course_code": "21CSE600T",
+        "course_name": "JOURNAL PUBLICATION",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_1",
+        "course_code": "21CSE600T",
+        "course_name": "JOURNAL PUBLICATION",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_2",
+        "course_code": "21CSE600T",
+        "course_name": "JOURNAL PUBLICATION",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_0",
+        "course_code": "21CSE647T",
+        "course_name": "Artificial Intelligence for Ambient Systems",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_1",
+        "course_code": "21CSE647T",
+        "course_name": "Artificial Intelligence for Ambient Systems",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_2",
+        "course_code": "21CSE647T",
+        "course_name": "Artificial Intelligence for Ambient Systems",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "15": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_0",
+        "course_code": "21ECO550T",
+        "course_name": "Applying Machine learning in imaging systems",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_1",
+        "course_code": "21ECO550T",
+        "course_name": "Applying Machine learning in imaging systems",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_2",
+        "course_code": "21ECO550T",
+        "course_name": "Applying Machine learning in imaging systems",
+        "room_assigned": "BW208",
+        "instructors": [
+          "TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

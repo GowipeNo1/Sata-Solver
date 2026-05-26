@@ -1,0 +1,144 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "18": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21DCS201P_occ_0",
+        "course_code": "21DCS201P",
+        "course_name": "Design Thinking and Methodology",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21DCS201P_occ_0",
+        "course_code": "21DCS201P",
+        "course_name": "Design Thinking and Methodology",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21DCS201P",
+        "course_name": "Design Thinking and Methodology",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "38": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21DCS201P",
+        "course_name": "Design Thinking and Methodology",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

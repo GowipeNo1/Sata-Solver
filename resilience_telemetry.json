@@ -1,0 +1,62 @@
+[
+    {
+        "profile_name": "MICRO-DEFAULT",
+        "initial_status": "OPTIMAL",
+        "final_status": "OPTIMAL",
+        "solve_time_sec": 0.016058299981523305,
+        "activated_recovery": false,
+        "recovery_method": "NONE",
+        "degraded_quality": 1.0,
+        "success": true
+    },
+    {
+        "profile_name": "MICRO-DEFAULT",
+        "initial_status": "UNKNOWN",
+        "final_status": "OPTIMAL",
+        "solve_time_sec": 0.004639699996914715,
+        "activated_recovery": true,
+        "recovery_method": "DEGRADED_FALLBACK",
+        "degraded_quality": 1.0,
+        "success": true
+    },
+    {
+        "profile_name": "MICRO-DEFAULT",
+        "initial_status": "INFEASIBLE",
+        "final_status": "OPTIMAL",
+        "solve_time_sec": 0.011230000003706664,
+        "activated_recovery": true,
+        "recovery_method": "INFEASIBILITY_RELAXATION",
+        "degraded_quality": 1.0,
+        "success": true
+    },
+    {
+        "profile_name": "MICRO-DEFAULT",
+        "initial_status": "OPTIMAL",
+        "final_status": "OPTIMAL",
+        "solve_time_sec": 0.01584740000544116,
+        "activated_recovery": false,
+        "recovery_method": "NONE",
+        "degraded_quality": 1.0,
+        "success": true
+    },
+    {
+        "profile_name": "MICRO-DEFAULT",
+        "initial_status": "OPTIMAL",
+        "final_status": "OPTIMAL",
+        "solve_time_sec": 0.016316099965479225,
+        "activated_recovery": false,
+        "recovery_method": "NONE",
+        "degraded_quality": 1.0,
+        "success": true
+    },
+    {
+        "profile_name": "MICRO-DEFAULT",
+        "initial_status": "OPTIMAL",
+        "final_status": "OPTIMAL",
+        "solve_time_sec": 0.018345900054555386,
+        "activated_recovery": false,
+        "recovery_method": "NONE",
+        "degraded_quality": 1.0,
+        "success": true
+    }
+]

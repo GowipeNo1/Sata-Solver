@@ -1,0 +1,288 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 16,
+  "grid_data": {
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "23": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-5",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-5",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21GNP301L_Y3_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21GNP301L",
+        "course_name": "COMMUNITY CONNECT",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. S. Dhivya",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSE326T",
+        "course_name": "ARTIFICIAL NEURAL NETWORKS",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21GNP301L",
+        "course_name": "COMMUNITY CONNECT",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. S. Dhivya",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

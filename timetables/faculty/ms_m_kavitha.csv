@@ -1,0 +1,17 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,6,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW304,"Ms. M. Kavitha",NO,NO
+Tuesday,1,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW304,"Ms. M. Kavitha",NO,NO
+Tuesday,2,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW302,"Ms. M. Kavitha",NO,NO
+Tuesday,3,21CSC203P,"Advanced Programming Practice",LAB-5,"NF-4; Ms. M. Kavitha",NO,NO
+Tuesday,4,21CSC203P,"Advanced Programming Practice",LAB-5,"NF-4; Ms. M. Kavitha",NO,NO
+Tuesday,6,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
+Tuesday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,3,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW302,"Ms. M. Kavitha",NO,NO
+Wednesday,4,21GNP301L,"COMMUNITY CONNECT",BW302,"Ms. S. Dhivya; Ms. M. Kavitha",NO,NO
+Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
+Thursday,1,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW304,"Ms. M. Kavitha",NO,NO
+Thursday,3,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW302,"Ms. M. Kavitha",NO,NO
+Thursday,4,21GNP301L,"COMMUNITY CONNECT",BW304,"Ms. S. Dhivya; Ms. M. Kavitha",NO,NO

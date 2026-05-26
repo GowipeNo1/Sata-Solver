@@ -1,0 +1,129 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 7,
+  "grid_data": {
+    "34": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_0",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "BW206",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_1",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_2",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "DW304",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_3",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW102",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_0",
+        "course_code": "21CSE548T",
+        "course_name": "Spatial and Temporal Computing",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_1",
+        "course_code": "21CSE548T",
+        "course_name": "Spatial and Temporal Computing",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_2",
+        "course_code": "21CSE548T",
+        "course_name": "Spatial and Temporal Computing",
+        "room_assigned": "BW208",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

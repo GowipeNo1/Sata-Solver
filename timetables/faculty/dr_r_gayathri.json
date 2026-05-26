@@ -1,0 +1,106 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 5,
+  "grid_data": {
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE321T",
+        "course_name": "Data Warehousing and Data Mining",
+        "room_assigned": "BW307",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE321T",
+        "course_name": "Data Warehousing and Data Mining",
+        "room_assigned": "BW307",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE423T",
+        "course_name": "Big Data Visualization",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE321T",
+        "course_name": "Data Warehousing and Data Mining",
+        "room_assigned": "BW307",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE423T",
+        "course_name": "Big Data Visualization",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE423T",
+        "course_name": "Big Data Visualization",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

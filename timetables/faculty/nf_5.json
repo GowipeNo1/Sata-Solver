@@ -1,0 +1,57 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 3,
+  "grid_data": {
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "21CSE399J",
+        "course_name": "Comprehensive Linux For All",
+        "room_assigned": "BW305",
+        "instructors": [
+          "NF-5"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "21CSE399J",
+        "course_name": "Comprehensive Linux For All",
+        "room_assigned": "BW305",
+        "instructors": [
+          "NF-5"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "21CSE399J",
+        "course_name": "Comprehensive Linux For All",
+        "room_assigned": "BW305",
+        "instructors": [
+          "NF-5"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

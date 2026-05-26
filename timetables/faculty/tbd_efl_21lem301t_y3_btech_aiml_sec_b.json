@@ -1,0 +1,23 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 1,
+  "grid_data": {
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21LEM301T_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21LEM301T",
+        "course_name": "INDIAN ART FORM",
+        "room_assigned": "BW304",
+        "instructors": [
+          "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

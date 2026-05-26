@@ -1,0 +1,7 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,3,21CSE454T,"Computer Vision",BW202,"Ullagammi; Dr. S. Bharathi",NO,NO
+Tuesday,6,21CSE454T,"Computer Vision",BW204,"Ullagammi; Dr. S. Bharathi",NO,NO
+Wednesday,4,21CSE454T,"Computer Vision",BW202,"Ullagammi; Dr. S. Bharathi",NO,NO
+Thursday,3,21CSE454T,"Computer Vision",BW204,"Ullagammi; Dr. S. Bharathi",NO,NO
+Friday,2,21CSE454T,"Computer Vision",BW202,"Ullagammi; Dr. S. Bharathi",NO,NO
+Friday,4,21CSE454T,"Computer Vision",BW204,"Ullagammi; Dr. S. Bharathi",NO,NO

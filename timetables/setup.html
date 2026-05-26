@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Workload & Catalog Setup</title>
+    <!-- Modern Outfitted font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: rgba(22, 27, 34, 0.8);
+            --border-color: rgba(48, 54, 61, 0.6);
+            --text-main: #c9d1d9;
+            --text-heading: #f0f6fc;
+            --primary: #58a6ff;
+            --success: #3fb950;
+            --danger: #f85149;
+            --warning: #db6d28;
+            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(22, 27, 34, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-left h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-heading);
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-left p {
+            font-size: 13px;
+            color: #8b949e;
+            margin: 4px 0 0 0;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .btn {
+            font-family: 'Outfit', sans-serif;
+            background-color: #21262d;
+            color: #c9d1d9;
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn:hover {
+            background-color: #30363d;
+            border-color: #8b949e;
+        }
+
+        .btn-primary {
+            background-color: #238636;
+            color: #ffffff;
+            border-color: rgba(240, 246, 252, 0.1);
+        }
+
+        .btn-primary:hover {
+            background-color: #2ea043;
+            border-color: rgba(240, 246, 252, 0.2);
+        }
+
+        .btn-small {
+            padding: 4px 8px;
+            font-size: 11px;
+            border-radius: 4px;
+        }
+        
+        .btn-danger {
+            background-color: #8e1b1b;
+            color: white;
+            border-color: rgba(248, 81, 73, 0.2);
+        }
+        .btn-danger:hover {
+            background-color: #f85149;
+        }
+
+        select, .input-text {
+            font-family: 'Outfit', sans-serif;
+            background-color: #0d1117;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 10px;
+            font-size: 14px;
+            outline: none;
+            width: 100%;
+            box-sizing: border-box;
+            transition: border-color 0.2s ease;
+        }
+
+        select:focus, .input-text:focus {
+            border-color: var(--primary);
+        }
+
+        /* Layout Structure */
+        .setup-container {
+            display: flex;
+            width: 100%;
+            gap: 20px;
+            padding: 20px;
+            box-sizing: border-box;
+            align-items: flex-start;
+            flex: 1;
+        }
+
+        .setup-left {
+            flex: 1.6;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: var(--glass-shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .setup-right {
+            flex: 1;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: var(--glass-shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            position: sticky;
+            top: 100px;
+        }
+
+        .setup-card {
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .setup-card-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-heading);
+            margin: 0 0 15px 0;
+            border-bottom: 1px solid rgba(48, 54, 61, 0.4);
+            padding-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .setup-form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .setup-form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .setup-form-group label {
+            font-size: 12px;
+            font-weight: 500;
+            color: #8b949e;
+        }
+
+        .setup-table-container {
+            max-height: 480px;
+            overflow-y: auto;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            background-color: rgba(13, 17, 23, 0.3);
+        }
+
+        .setup-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .setup-table th, .setup-table td {
+            border-bottom: 1px solid rgba(48, 54, 61, 0.4);
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .setup-table th {
+            background-color: rgba(22, 27, 34, 0.95);
+            color: var(--text-heading);
+            position: sticky;
+            top: 0;
+            font-weight: 500;
+            font-size: 12px;
+            z-index: 5;
+        }
+
+        .setup-table tr:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+
+        .setup-badge {
+            background-color: rgba(88, 166, 255, 0.15);
+            color: var(--primary);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .setup-subtabs {
+            display: flex;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 15px;
+            gap: 10px;
+        }
+
+        .setup-subtab-btn {
+            font-family: 'Outfit', sans-serif;
+            background: transparent;
+            color: #8b949e;
+            border: none;
+            border-bottom: 2px solid transparent;
+            padding: 8px 16px;
+            font-size: 13px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .setup-subtab-btn.active {
+            color: var(--text-heading);
+            border-bottom-color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Overlay spinner when solving */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(13, 17, 23, 0.85);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(88, 166, 255, 0.1);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s infinite linear;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .overlay-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--text-heading);
+            margin: 0;
+            letter-spacing: 0.5px;
+        }
+
+        .overlay-text {
+            font-size: 14px;
+            color: #8b949e;
+            margin: 0;
+            max-width: 500px;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        .toast-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .toast {
+            background: rgba(22, 27, 34, 0.95);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(12px);
+            border-radius: 8px;
+            padding: 12px 20px;
+            color: var(--text-main);
+            font-size: 13px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transform: translateY(100px);
+            opacity: 0;
+            animation: slideIn 0.3s forwards;
+            max-width: 350px;
+        }
+
+        .toast.success { border-left: 4px solid var(--success); }
+        .toast.error { border-left: 4px solid var(--danger); }
+        .toast.warning { border-left: 4px solid var(--warning); }
+
+        @keyframes slideIn {
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .toast.fade-out {
+            animation: slideOut 0.3s forwards;
+        }
+
+        @keyframes slideOut {
+            to { transform: translateY(100px); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-left">
+        <h1>⚙️ Academic Workload & Catalog Setup</h1>
+        <p>Visually configure cohorts, assign handling teachers, and manage the general profile catalog database.</p>
+    </div>
+    <div class="header-right">
+        <a href="index.html" class="btn">← Back to Dashboard</a>
+        <a href="editor.html" class="btn btn-primary">🗓️ Reschedule Grid Editor</a>
+    </div>
+</header>
+
+<div class="setup-container">
+    <div class="setup-left">
+        <div class="setup-card">
+            <h3 class="setup-card-title">
+                <span>📚 Section Workload Assignments</span>
+                <button class="btn btn-primary btn-small" onclick="saveAcademicProfile()">💾 Save Workload & Re-Solve</button>
+            </h3>
+            
+            <div class="setup-form-row">
+                <div class="setup-form-group">
+                    <label for="setupSectionSelector">Select Target Class/Cohort</label>
+                    <select id="setupSectionSelector" onchange="loadSetupSectionTeachings()">
+                        <option value="">-- Select Section --</option>
+                    </select>
+                </div>
+                <div class="setup-form-group">
+                    <label for="setupHomeRoomSelector">Assign Home Classroom</label>
+                    <select id="setupHomeRoomSelector" onchange="updateSetupHomeRoom()">
+                        <!-- Dynamically populated -->
+                    </select>
+                </div>
+            </div>
+            
+            <h4 style="margin: 15px 0 8px 0; font-size: 14px; color: var(--text-heading);">Curriculum & Teacher Assignments</h4>
+            <div class="setup-table-container">
+                <table class="setup-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 60px; text-align: center;">Enable</th>
+                            <th style="width: 120px;">Subject Code</th>
+                            <th>Subject Name</th>
+                            <th style="width: 90px;">Type</th>
+                            <th>Assigned Teacher(s)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="setupTeachingsTableBody">
+                        <tr>
+                            <td colspan="5" style="text-align: center; color: #8b949e; padding: 30px;">
+                                Select a class section above to load and configure its curriculum assignments.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="setup-right">
+        <div class="setup-card">
+            <h3 class="setup-card-title">📁 General Profile Catalogs</h3>
+            
+            <div class="setup-subtabs">
+                <button class="setup-subtab-btn active" id="btnCatalogSubjects" onclick="switchCatalogTab('subjects')">Subjects</button>
+                <button class="setup-subtab-btn" id="btnCatalogFaculties" onclick="switchCatalogTab('faculties')">Teachers</button>
+                <button class="setup-subtab-btn" id="btnCatalogRooms" onclick="switchCatalogTab('rooms')">Rooms</button>
+            </div>
+            
+            <!-- General catalog list view -->
+            <div id="catalogListContainer" style="max-height: 250px; overflow-y: auto; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px; margin-bottom: 15px; background: rgba(0,0,0,0.1);">
+                <!-- Dynamic contents -->
+            </div>
+            
+            <!-- Subject entry form -->
+            <div id="catalogFormSubject">
+                <h4 style="margin: 0 0 10px 0; font-size: 13px; color: var(--text-heading);">➕ Add New Curriculum Subject</h4>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Course Code</label>
+                    <input type="text" id="addSubjectCode" class="input-text" placeholder="e.g. 21CSC201J">
+                </div>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Course Name</label>
+                    <input type="text" id="addSubjectName" class="input-text" placeholder="e.g. Data Structures">
+                </div>
+                <div class="setup-form-row">
+                    <div class="setup-form-group">
+                        <label>Weekly Hours</label>
+                        <input type="number" id="addSubjectHours" class="input-text" value="3" min="1" max="10">
+                    </div>
+                    <div class="setup-form-group">
+                        <label>Subject Type</label>
+                        <select id="addSubjectType">
+                            <option value="THEORY">THEORY</option>
+                            <option value="JOINT">JOINT</option>
+                            <option value="LAB">LAB</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 10px;" onclick="addCatalogSubject()">Add to Catalog</button>
+            </div>
+            
+            <!-- Faculty entry form -->
+            <div id="catalogFormFaculty" style="display: none;">
+                <h4 style="margin: 0 0 10px 0; font-size: 13px; color: var(--text-heading);">➕ Add New Teacher / Faculty</h4>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Teacher ID / Display Name</label>
+                    <input type="text" id="addFacultyId" class="input-text" placeholder="e.g. Dr. Arun Nehru">
+                </div>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Full Name</label>
+                    <input type="text" id="addFacultyName" class="input-text" placeholder="e.g. Dr. J. Arun Nehru">
+                </div>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Department</label>
+                    <input type="text" id="addFacultyDept" class="input-text" placeholder="e.g. CSE">
+                </div>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 10px;" onclick="addCatalogFaculty()">Add to Catalog</button>
+            </div>
+            
+            <!-- Room entry form -->
+            <div id="catalogFormRoom" style="display: none;">
+                <h4 style="margin: 0 0 10px 0; font-size: 13px; color: var(--text-heading);">➕ Add New Classroom / Lab</h4>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Room ID / Number</label>
+                    <input type="text" id="addRoomId" class="input-text" placeholder="e.g. BW208">
+                </div>
+                <div class="setup-form-group" style="margin-bottom: 10px;">
+                    <label>Display Name</label>
+                    <input type="text" id="addRoomName" class="input-text" placeholder="e.g. Room BW208">
+                </div>
+                <div class="setup-form-row">
+                    <div class="setup-form-group">
+                        <label>Capacity</label>
+                        <input type="number" id="addRoomCapacity" class="input-text" value="60">
+                    </div>
+                    <div class="setup-form-group">
+                        <label>Room Type</label>
+                        <select id="addRoomType">
+                            <option value="LECTURE_HALL">LECTURE_HALL</option>
+                            <option value="LABORATORY">LABORATORY</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 10px;" onclick="addCatalogRoom()">Add to Catalog</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CP-SAT Solver Execution Overlay -->
+<div class="overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <h3 class="overlay-title" id="overlayTitle">Solving Academic Timetable</h3>
+    <p class="overlay-text" id="overlayText">Running Google OR-Tools CP-SAT Solver to build a conflict-free, optimal baseline schedule. This takes around 30 to 60 seconds.</p>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+    // State variables
+    let academicProfile = null;
+    let activeCatalogTab = "subjects";
+
+    window.switchCatalogTab = function(tabId) {
+        activeCatalogTab = tabId;
+        document.querySelectorAll(".setup-subtab-btn").forEach(btn => btn.classList.remove("active"));
+        document.getElementById("catalogFormSubject").style.display = "none";
+        document.getElementById("catalogFormFaculty").style.display = "none";
+        document.getElementById("catalogFormRoom").style.display = "none";
+
+        if (tabId === "subjects") {
+            document.getElementById("btnCatalogSubjects").classList.add("active");
+            document.getElementById("catalogFormSubject").style.display = "block";
+        } else if (tabId === "faculties") {
+            document.getElementById("btnCatalogFaculties").classList.add("active");
+            document.getElementById("catalogFormFaculty").style.display = "block";
+        } else if (tabId === "rooms") {
+            document.getElementById("btnCatalogRooms").classList.add("active");
+            document.getElementById("catalogFormRoom").style.display = "block";
+        }
+        populateCatalogList();
+    };
+
+    async function loadAcademicProfile() {
+        try {
+            let res = await fetch("/api/profile?t=" + new Date().getTime());
+            if (!res.ok) throw new Error("Status " + res.status);
+            academicProfile = await res.json();
+            
+            // Populate setup section selector
+            let selector = document.getElementById("setupSectionSelector");
+            selector.innerHTML = '<option value="">-- Select Section --</option>';
+            academicProfile.cohorts.sort((a,b) => a.cohort_id.localeCompare(b.cohort_id)).forEach(c => {
+                let opt = document.createElement("option");
+                opt.value = c.cohort_id;
+                opt.textContent = c.name || c.cohort_id;
+                selector.appendChild(opt);
+            });
+
+            // Populate home room selector
+            let roomSel = document.getElementById("setupHomeRoomSelector");
+            roomSel.innerHTML = '<option value="">-- Assign Classroom --</option>';
+            academicProfile.rooms.sort((a,b) => a.room_id.localeCompare(b.room_id)).forEach(r => {
+                let opt = document.createElement("option");
+                opt.value = r.room_id;
+                opt.textContent = `${r.room_id} (${r.type})`;
+                roomSel.appendChild(opt);
+            });
+
+            populateCatalogList();
+        } catch (err) {
+            console.error("Error loading academic profile:", err);
+            showToast("Failed to fetch academic profile config.", "error");
+        }
+    }
+
+    function populateCatalogList() {
+        if (!academicProfile) return;
+        let container = document.getElementById("catalogListContainer");
+        container.innerHTML = "";
+        
+        let ul = document.createElement("div");
+        ul.style.display = "flex";
+        ul.style.flexDirection = "column";
+        ul.style.gap = "4px";
+        
+        if (activeCatalogTab === "subjects") {
+            academicProfile.subjects.sort((a,b) => a.course_code.localeCompare(b.course_code)).forEach(s => {
+                let item = document.createElement("div");
+                item.style.display = "flex";
+                item.style.justifyContent = "space-between";
+                item.style.alignItems = "center";
+                item.style.fontSize = "12px";
+                item.style.padding = "4px 8px";
+                item.style.borderBottom = "1px solid rgba(255,255,255,0.05)";
+                item.innerHTML = `
+                    <div><strong>${s.course_code}</strong> - ${s.course_name} <span class="setup-badge">${s.type}</span></div>
+                    <button class="btn btn-danger btn-small" onclick="deleteCatalogItem('subjects', '${s.course_code}')">🗑️</button>
+                `;
+                ul.appendChild(item);
+            });
+        } else if (activeCatalogTab === "faculties") {
+            academicProfile.faculties.sort((a,b) => a.faculty_id.localeCompare(b.faculty_id)).forEach(f => {
+                let item = document.createElement("div");
+                item.style.display = "flex";
+                item.style.justifyContent = "space-between";
+                item.style.alignItems = "center";
+                item.style.fontSize = "12px";
+                item.style.padding = "4px 8px";
+                item.style.borderBottom = "1px solid rgba(255,255,255,0.05)";
+                item.innerHTML = `
+                    <div><strong>${f.name}</strong> (${f.department})</div>
+                    <button class="btn btn-danger btn-small" onclick="deleteCatalogItem('faculties', '${f.faculty_id}')">🗑️</button>
+                `;
+                ul.appendChild(item);
+            });
+        } else if (activeCatalogTab === "rooms") {
+            academicProfile.rooms.sort((a,b) => a.room_id.localeCompare(b.room_id)).forEach(r => {
+                let item = document.createElement("div");
+                item.style.display = "flex";
+                item.style.justifyContent = "space-between";
+                item.style.alignItems = "center";
+                item.style.fontSize = "12px";
+                item.style.padding = "4px 8px";
+                item.style.borderBottom = "1px solid rgba(255,255,255,0.05)";
+                item.innerHTML = `
+                    <div><strong>${r.room_id}</strong> - ${r.name} (${r.type})</div>
+                    <button class="btn btn-danger btn-small" onclick="deleteCatalogItem('rooms', '${r.room_id}')">🗑️</button>
+                `;
+                ul.appendChild(item);
+            });
+        }
+        container.appendChild(ul);
+    }
+
+    window.deleteCatalogItem = function(catalog, key) {
+        if (!confirm(`Are you sure you want to delete this ${catalog.slice(0,-1)} from the catalog? This will also clean up its assignments.`)) return;
+        if (catalog === "subjects") {
+            academicProfile.subjects = academicProfile.subjects.filter(s => s.course_code !== key);
+            academicProfile.teachings = academicProfile.teachings.filter(t => t.course_code !== key);
+        } else if (catalog === "faculties") {
+            academicProfile.faculties = academicProfile.faculties.filter(f => f.faculty_id !== key);
+            academicProfile.teachings.forEach(t => {
+                t.assigned_faculty_ids = t.assigned_faculty_ids.filter(fid => fid !== key);
+            });
+        } else if (catalog === "rooms") {
+            academicProfile.rooms = academicProfile.rooms.filter(r => r.room_id !== key);
+            academicProfile.cohorts.forEach(c => {
+                if (c.home_room_id === key) c.home_room_id = "";
+            });
+        }
+        populateCatalogList();
+        loadSetupSectionTeachings();
+    };
+
+    window.loadSetupSectionTeachings = function() {
+        if (!academicProfile) return;
+        let cId = document.getElementById("setupSectionSelector").value;
+        let tbody = document.getElementById("setupTeachingsTableBody");
+        
+        if (!cId) {
+            tbody.innerHTML = `
+                <tr>
+                    <td colspan="5" style="text-align: center; color: #8b949e; padding: 30px;">
+                        Select a class section above to load and configure its curriculum assignments.
+                    </td>
+                </tr>
+            `;
+            document.getElementById("setupHomeRoomSelector").value = "";
+            return;
+        }
+
+        let cohort = academicProfile.cohorts.find(c => c.cohort_id === cId);
+        if (cohort) {
+            document.getElementById("setupHomeRoomSelector").value = cohort.home_room_id || "";
+        }
+
+        tbody.innerHTML = "";
+
+        let activeTeachings = academicProfile.teachings.filter(t => t.cohort_id === cId);
+        let activeSubjectCodes = new Set(activeTeachings.map(t => t.course_code));
+        let subjects = [...academicProfile.subjects].sort((a,b) => a.course_code.localeCompare(b.course_code));
+
+        subjects.forEach(s => {
+            let tr = document.createElement("tr");
+            let isEnabled = activeSubjectCodes.has(s.course_code);
+            let teaching = activeTeachings.find(t => t.course_code === s.course_code);
+            
+            let assignedFacultyIds = teaching ? teaching.assigned_faculty_ids : [];
+            let teacherSelectHtml = `
+                <div style="display:flex; flex-direction:column; gap:6px;">
+                    <div id="teachers-list-${s.course_code}" style="display:flex; flex-wrap:wrap; gap:4px;">
+            `;
+            
+            assignedFacultyIds.forEach(fid => {
+                let fName = academicProfile.faculties.find(f => f.faculty_id === fid)?.name || fid;
+                teacherSelectHtml += `
+                    <span class="setup-badge" style="display:inline-flex; align-items:center; gap:4px; padding:2px 8px;">
+                        ${fName}
+                        <span style="cursor:pointer; font-weight:bold; color:var(--danger); font-size:12px; margin-left:4px;" onclick="removeTeacherFromSubject('${s.course_code}', '${fid}')">×</span>
+                    </span>
+                `;
+            });
+
+            teacherSelectHtml += `
+                    </div>
+                    <select class="input-text btn-small" style="width:100%; margin-top:2px;" onchange="addTeacherToSubject('${s.course_code}', this)">
+                        <option value="">+ Add Teacher...</option>
+            `;
+            
+            academicProfile.faculties.sort((a,b) => a.name.localeCompare(b.name)).forEach(f => {
+                if (!assignedFacultyIds.includes(f.faculty_id)) {
+                    teacherSelectHtml += `<option value="${f.faculty_id}">${f.name}</option>`;
+                }
+            });
+
+            teacherSelectHtml += `
+                    </select>
+                </div>
+            `;
+
+            tr.innerHTML = `
+                <td style="text-align: center;">
+                    <input type="checkbox" style="transform: scale(1.2); cursor: pointer;" ${isEnabled ? "checked" : ""} onchange="toggleSubjectEnabled('${s.course_code}', this.checked)">
+                </td>
+                <td><strong>${s.course_code}</strong></td>
+                <td>${s.course_name}</td>
+                <td><span class="setup-badge" style="background-color:rgba(255,255,255,0.05); color:var(--text-main); border:1px solid var(--border-color);">${s.type}</span></td>
+                <td>${teacherSelectHtml}</td>
+            `;
+
+            tbody.appendChild(tr);
+        });
+    };
+
+    window.toggleSubjectEnabled = function(courseCode, isChecked) {
+        if (!academicProfile) return;
+        let cId = document.getElementById("setupSectionSelector").value;
+        if (!cId) return;
+
+        if (isChecked) {
+            let exists = academicProfile.teachings.some(t => t.cohort_id === cId && t.course_code === courseCode);
+            if (!exists) {
+                let firstFac = academicProfile.faculties[0]?.faculty_id || "TBD";
+                academicProfile.teachings.push({
+                    cohort_id: cId,
+                    course_code: courseCode,
+                    assigned_faculty_ids: [firstFac]
+                });
+            }
+        } else {
+            academicProfile.teachings = academicProfile.teachings.filter(t => !(t.cohort_id === cId && t.course_code === courseCode));
+        }
+        loadSetupSectionTeachings();
+    };
+
+    window.removeTeacherFromSubject = function(courseCode, facultyId) {
+        if (!academicProfile) return;
+        let cId = document.getElementById("setupSectionSelector").value;
+        if (!cId) return;
+
+        let teaching = academicProfile.teachings.find(t => t.cohort_id === cId && t.course_code === courseCode);
+        if (teaching) {
+            teaching.assigned_faculty_ids = teaching.assigned_faculty_ids.filter(fid => fid !== facultyId);
+            if (teaching.assigned_faculty_ids.length === 0) {
+                teaching.assigned_faculty_ids = ["TBD"];
+            }
+        }
+        loadSetupSectionTeachings();
+    };
+
+    window.addTeacherToSubject = function(courseCode, selectEl) {
+        if (!academicProfile) return;
+        let cId = document.getElementById("setupSectionSelector").value;
+        if (!cId) return;
+        let facultyId = selectEl.value;
+        if (!facultyId) return;
+
+        let teaching = academicProfile.teachings.find(t => t.cohort_id === cId && t.course_code === courseCode);
+        if (teaching) {
+            teaching.assigned_faculty_ids = teaching.assigned_faculty_ids.filter(fid => fid !== "TBD" && !fid.startsWith("TBD_"));
+            if (!teaching.assigned_faculty_ids.includes(facultyId)) {
+                teaching.assigned_faculty_ids.push(facultyId);
+            }
+        } else {
+            academicProfile.teachings.push({
+                cohort_id: cId,
+                course_code: courseCode,
+                assigned_faculty_ids: [facultyId]
+            });
+        }
+        loadSetupSectionTeachings();
+    };
+
+    window.updateSetupHomeRoom = function() {
+        if (!academicProfile) return;
+        let cId = document.getElementById("setupSectionSelector").value;
+        if (!cId) return;
+        let roomId = document.getElementById("setupHomeRoomSelector").value;
+        
+        let cohort = academicProfile.cohorts.find(c => c.cohort_id === cId);
+        if (cohort) {
+            cohort.home_room_id = roomId;
+        }
+    };
+
+    window.addCatalogSubject = function() {
+        let code = document.getElementById("addSubjectCode").value.trim();
+        let name = document.getElementById("addSubjectName").value.trim();
+        let hours = parseInt(document.getElementById("addSubjectHours").value);
+        let type = document.getElementById("addSubjectType").value;
+
+        if (!code || !name) {
+            showToast("Course Code and Course Name are required.", "error");
+            return;
+        }
+
+        if (academicProfile.subjects.some(s => s.course_code === code)) {
+            showToast("Subject Code already exists in catalog.", "error");
+            return;
+        }
+
+        academicProfile.subjects.push({
+            course_code: code,
+            course_name: name,
+            type: type,
+            weekly_hours: hours
+        });
+
+        document.getElementById("addSubjectCode").value = "";
+        document.getElementById("addSubjectName").value = "";
+        document.getElementById("addSubjectHours").value = "3";
+
+        showToast(`Subject ${code} added successfully.`, "success");
+        populateCatalogList();
+        loadSetupSectionTeachings();
+    };
+
+    window.addCatalogFaculty = function() {
+        let id = document.getElementById("addFacultyId").value.trim();
+        let name = document.getElementById("addFacultyName").value.trim();
+        let dept = document.getElementById("addFacultyDept").value.trim();
+
+        if (!id || !name || !dept) {
+            showToast("Teacher ID, Full Name, and Department are required.", "error");
+            return;
+        }
+
+        if (academicProfile.faculties.some(f => f.faculty_id === id)) {
+            showToast("Teacher ID already exists in catalog.", "error");
+            return;
+        }
+
+        academicProfile.faculties.push({
+            faculty_id: id,
+            name: name,
+            department: dept
+        });
+
+        document.getElementById("addFacultyId").value = "";
+        document.getElementById("addFacultyName").value = "";
+        document.getElementById("addFacultyDept").value = "";
+
+        showToast(`Teacher ${name} added successfully.`, "success");
+        populateCatalogList();
+        loadSetupSectionTeachings();
+    };
+
+    window.addCatalogRoom = function() {
+        let id = document.getElementById("addRoomId").value.trim();
+        let name = document.getElementById("addRoomName").value.trim();
+        let capacity = parseInt(document.getElementById("addRoomCapacity").value);
+        let type = document.getElementById("addRoomType").value;
+
+        if (!id || !name) {
+            showToast("Room ID and Display Name are required.", "error");
+            return;
+        }
+
+        if (academicProfile.rooms.some(r => r.room_id === id)) {
+            showToast("Room ID already exists in catalog.", "error");
+            return;
+        }
+
+        academicProfile.rooms.push({
+            room_id: id,
+            name: name,
+            type: type,
+            capacity: capacity,
+            building: "Vadapalani"
+        });
+
+        document.getElementById("addRoomId").value = "";
+        document.getElementById("addRoomName").value = "";
+        document.getElementById("addRoomCapacity").value = "60";
+
+        showToast(`Room ${id} added successfully.`, "success");
+        populateCatalogList();
+        
+        let roomSel = document.getElementById("setupHomeRoomSelector");
+        let activeHomeRoom = roomSel.value;
+        roomSel.innerHTML = '<option value="">-- Assign Classroom --</option>';
+        academicProfile.rooms.sort((a,b) => a.room_id.localeCompare(b.room_id)).forEach(r => {
+            let opt = document.createElement("option");
+            opt.value = r.room_id;
+            opt.textContent = `${r.room_id} (${r.type})`;
+            roomSel.appendChild(opt);
+        });
+        roomSel.value = activeHomeRoom;
+    };
+
+    window.saveAcademicProfile = async function() {
+        if (!academicProfile) return;
+        
+        let overlay = document.getElementById("loadingOverlay");
+        let title = document.getElementById("overlayTitle");
+        let text = document.getElementById("overlayText");
+        
+        title.textContent = "Solving Academic Timetable";
+        text.textContent = "Running Google OR-Tools CP-SAT Solver to build a conflict-free, optimal baseline schedule. This takes around 30 to 60 seconds.";
+        overlay.classList.add("active");
+        
+        try {
+            let res = await fetch("/api/profile", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(academicProfile)
+            });
+            let data = await res.json();
+            
+            overlay.classList.remove("active");
+            
+            if (data.status === "success") {
+                showToast("✅ Academic Profile saved! Solver ran successfully conflict-free.", "success");
+                setTimeout(() => window.location.reload(), 2000);
+            } else {
+                let errText = data.details || data.message;
+                showToast("❌ Solver failed validation checks.", "error");
+                alert("Solver pipeline failed to schedule conflict-free:\n\n" + errText);
+            }
+        } catch (err) {
+            overlay.classList.remove("active");
+            showToast("Server communication error.", "error");
+            console.error("Save profile error:", err);
+        }
+    };
+
+    function showToast(message, type = "success") {
+        let container = document.getElementById("toastContainer");
+        let toast = document.createElement("div");
+        toast.className = `toast ${type}`;
+        
+        let icon = "🔔";
+        if (type === "success") icon = "✅";
+        if (type === "error") icon = "❌";
+        if (type === "warning") icon = "⚠️";
+        
+        toast.innerHTML = `<span>${icon}</span> <div>${message}</div>`;
+        container.appendChild(toast);
+
+        setTimeout(() => {
+            toast.classList.add("fade-out");
+            toast.addEventListener("animationend", () => {
+                toast.remove();
+            });
+        }, 4000);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+        loadAcademicProfile();
+    });
+</script>
+
+</body>
+</html>

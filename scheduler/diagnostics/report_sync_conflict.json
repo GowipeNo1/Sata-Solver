@@ -1,0 +1,12 @@
+{
+    "status": "INFEASIBLE",
+    "unsat_core_size": 1,
+    "diagnostics": [
+        {
+            "constraint": "SynchronizationGroup",
+            "sync_group": "J-PHYSICS",
+            "details": "Synchronization conflict due to non-overlapping availability: Section occupancy exclusions"
+        }
+    ],
+    "reasons_extracted": 1
+}

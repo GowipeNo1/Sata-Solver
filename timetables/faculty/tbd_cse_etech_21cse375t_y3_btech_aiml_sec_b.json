@@ -1,0 +1,57 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 3,
+  "grid_data": {
+    "31": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE375T",
+        "course_name": "Computational Neuro Science",
+        "room_assigned": "BW304",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSE375T",
+        "course_name": "Computational Neuro Science",
+        "room_assigned": "BW304",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSE375T",
+        "course_name": "Computational Neuro Science",
+        "room_assigned": "BW304",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

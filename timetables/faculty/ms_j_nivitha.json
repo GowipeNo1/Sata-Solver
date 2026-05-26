@@ -1,0 +1,165 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 9,
+  "grid_data": {
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "21CSE383T",
+        "course_name": "Security Governance, Risk and compliance",
+        "room_assigned": "BW305",
+        "instructors": [
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "21CSE383T",
+        "course_name": "Security Governance, Risk and compliance",
+        "room_assigned": "BW305",
+        "instructors": [
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "21CSE383T",
+        "course_name": "Security Governance, Risk and compliance",
+        "room_assigned": "BW305",
+        "instructors": [
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 8,
+  "grid_data": {
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MEE1001L_Y1_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MEE1001L_Y1_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "23": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSC206P_Y2_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSC206P",
+        "course_name": "Advanced Object Oriented Programming",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "Dr. P. Chitra"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSC206P_Y2_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSC206P",
+        "course_name": "Advanced Object Oriented Programming",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "Dr. P. Chitra"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC305P",
+        "course_name": "MACHINE LEARNING",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC305P",
+        "course_name": "MACHINE LEARNING",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

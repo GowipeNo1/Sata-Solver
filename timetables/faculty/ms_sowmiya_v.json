@@ -1,0 +1,276 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 15,
+  "grid_data": {
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW202",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Ms. Sowmiya V",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW202",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Ms. Sowmiya V",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW202",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Ms. Sowmiya V",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Ms. Sowmiya V",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Ms. Sowmiya V",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Ms. Sowmiya V",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "26CSE1001J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW206",
+        "instructors": [
+          "Ms. R. Praba",
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "26CSE1001J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW206",
+        "instructors": [
+          "Ms. R. Praba",
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "30": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "26CSE1001J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW206",
+        "instructors": [
+          "Ms. R. Praba",
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE377T",
+        "course_name": "INFORMATION RETRIEVAL",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE377T",
+        "course_name": "INFORMATION RETRIEVAL",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE377T",
+        "course_name": "INFORMATION RETRIEVAL",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE377T",
+        "course_name": "INFORMATION RETRIEVAL",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSE377T",
+        "course_name": "INFORMATION RETRIEVAL",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "38": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSE377T",
+        "course_name": "INFORMATION RETRIEVAL",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

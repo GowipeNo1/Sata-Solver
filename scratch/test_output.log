@@ -1,0 +1,11 @@
+[1] Loading Excel profile...
+  [INFO] Auto-generated 5 Language Elective Groups:
+    - EG-LCA-Y1_B.Tech-AI-Sec-A: ['26LCA1003J_Y1_B.Tech-AI_Sec_A', '26LCA1004J_Y1_B.Tech-AI_Sec_A', '26LCA1005J_Y1_B.Tech-AI_Sec_A'] (hours=3, contiguous=1)
+    - EG-LCA-Y1_B.Tech-AIML-Sec-A: ['26LCA1003J_Y1_B.Tech-AIML_Sec_A', '26LCA1004J_Y1_B.Tech-AIML_Sec_A', '26LCA1005J_Y1_B.Tech-AIML_Sec_A'] (hours=3, contiguous=1)
+    - EG-LCA-Y1_B.Tech-AIML-Sec-B: ['26LCA1003J_Y1_B.Tech-AIML_Sec_B', '26LCA1004J_Y1_B.Tech-AIML_Sec_B', '26LCA1005J_Y1_B.Tech-AIML_Sec_B'] (hours=3, contiguous=1)
+    - EG-LCA-Y1_B.Tech-CS-Sec-A: ['26LCA1003J_Y1_B.Tech-CS_Sec_A', '26LCA1004J_Y1_B.Tech-CS_Sec_A', '26LCA1005J_Y1_B.Tech-CS_Sec_A'] (hours=3, contiguous=1)
+    - EG-LCA-Y1_Cloud Computing-Sec-A: ['26LCA1003J_Y1_B.Tech-BDA_Sec_A', '26LCA1003J_Y1_Cloud Computing_Sec_A', '26LCA1004J_Y1_B.Tech-BDA_Sec_A', '26LCA1004J_Y1_Cloud Computing_Sec_A', '26LCA1005J_Y1_B.Tech-BDA_Sec_A', '26LCA1005J_Y1_Cloud Computing_Sec_A'] (hours=3, contiguous=1)
+[2] Converting to graph...
+Loaded 470 event instances.
+[3] Detecting current conflicts...
+No conflicts detected! Saved assignments are already clean.

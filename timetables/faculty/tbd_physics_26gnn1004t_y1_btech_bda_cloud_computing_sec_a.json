@@ -1,0 +1,42 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 2,
+  "grid_data": {
+    "30": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_0",
+        "course_code": "26GNN1004T",
+        "course_name": "National Service Scheme",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_1",
+        "course_code": "26GNN1004T",
+        "course_name": "National Service Scheme",
+        "room_assigned": "DW304",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

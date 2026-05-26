@@ -1,0 +1,465 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 27,
+  "grid_data": {
+    "0": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE295T",
+        "course_name": "Statistical Data Analytics and Interpretation",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE295T",
+        "course_name": "Statistical Data Analytics and Interpretation",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE295T",
+        "course_name": "Statistical Data Analytics and Interpretation",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE423T",
+        "course_name": "Big Data Visualization",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE423T",
+        "course_name": "Big Data Visualization",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE423T",
+        "course_name": "Big Data Visualization",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. R. Gayathri"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE425T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE425T",
+        "course_name": "Advanced Machine Leaning",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE425T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE425T",
+        "course_name": "Advanced Machine Leaning",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE425T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE425T",
+        "course_name": "Advanced Machine Leaning",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE426T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE426T",
+        "course_name": "Financial Machine Learning",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE426T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE426T",
+        "course_name": "Financial Machine Learning",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE426T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE426T",
+        "course_name": "Financial Machine Learning",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE428T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE428T",
+        "course_name": "Healthcare Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "30": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE428T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE428T",
+        "course_name": "Healthcare Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE428T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE428T",
+        "course_name": "Healthcare Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE429T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE429T",
+        "course_name": "Data Science for Internet of Things",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE429T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE429T",
+        "course_name": "Data Science for Internet of Things",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE429T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE429T",
+        "course_name": "Data Science for Internet of Things",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

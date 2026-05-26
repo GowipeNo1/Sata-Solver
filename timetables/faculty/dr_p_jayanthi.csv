@@ -1,0 +1,7 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,7,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
+Tuesday,2,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
+Thursday,3,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
+Thursday,4,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
+Friday,2,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
+Friday,4,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO

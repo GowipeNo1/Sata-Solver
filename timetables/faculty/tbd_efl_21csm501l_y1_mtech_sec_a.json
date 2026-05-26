@@ -1,0 +1,23 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 1,
+  "grid_data": {
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21CSM501L_Y1_M.Tech_Sec_A_occ_0",
+        "course_code": "21CSM501L",
+        "course_name": "PROFESSIONAL SOFT SKILLS-I",
+        "room_assigned": "DW301",
+        "instructors": [
+          "TBD_EFL_21CSM501L_Y1_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

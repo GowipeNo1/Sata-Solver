@@ -1,0 +1,5 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,26MAB1001T,"Calculus and Linear Algebra",CW107,"TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Tuesday,3,26MAB1001T,"Calculus and Linear Algebra",BW206,"TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Thursday,4,26MAB1001T,"Calculus and Linear Algebra",BW202,"TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Friday,1,26MAB1001T,"Calculus and Linear Algebra",CW102,"TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO

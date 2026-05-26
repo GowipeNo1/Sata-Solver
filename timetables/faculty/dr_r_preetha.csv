@@ -1,0 +1,17 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,2,21CSS201T,"Computer Organization and Architecture",BW207,"Dr. R. Preetha",NO,NO
+Monday,3,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Tuesday,1,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Tuesday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Tuesday,2,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Tuesday,4,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Wednesday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Wednesday,3,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Thursday,1,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Thursday,2,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Thursday,2,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Thursday,6,21CSS201T,"Computer Organization and Architecture",BW207,"Dr. R. Preetha",NO,NO
+Friday,1,21CSS201T,"Computer Organization and Architecture",DW304,"Dr. R. Preetha",NO,NO
+Friday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Friday,2,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Friday,3,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO

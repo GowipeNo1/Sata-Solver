@@ -1,0 +1,13 @@
+{
+    "status": "INFEASIBLE",
+    "unsat_core_size": 1,
+    "diagnostics": [
+        {
+            "constraint": "RoomCapacity",
+            "section": "SEC-A",
+            "room": "ROOM-MINI",
+            "details": "Section capacity (50) exceeds room capacity (20)"
+        }
+    ],
+    "reasons_extracted": 1
+}

@@ -1,0 +1,15 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,4,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Monday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Monday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,NO
+Monday,7,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Tuesday,1,21CSC201J,"Data Structures and Algorithms",BW307,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Tuesday,2,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Wednesday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Wednesday,6,21CSC201J,"Data Structures and Algorithms",BW206,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Thursday,2,21CSC201J,"Data Structures and Algorithms",BW207,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Thursday,2,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,NO
+Thursday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Thursday,4,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Friday,4,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Friday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,NO

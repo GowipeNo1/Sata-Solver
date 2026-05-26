@@ -1,0 +1,2872 @@
+{
+  "academic_year": "2025-2026",
+  "semester_type": "ODD",
+  "calendar": {
+    "days_per_week": 5,
+    "periods_per_day": 8,
+    "lunch_period_index": 4
+  },
+  "rooms": [
+    {
+      "room_id": "BW202",
+      "name": "Room BW202",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW204",
+      "name": "Room BW204",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW206",
+      "name": "Room BW206",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW207",
+      "name": "Room BW207",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW302",
+      "name": "Room BW302",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW304",
+      "name": "Room BW304",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW305",
+      "name": "Room BW305",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW307",
+      "name": "Room BW307",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "CW102",
+      "name": "Room CW102",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "CW105",
+      "name": "Room CW105",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "CW106",
+      "name": "Room CW106",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "DW302",
+      "name": "Room DW302",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "DW303",
+      "name": "Room DW303",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW208",
+      "name": "Room BW208",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "DW304",
+      "name": "Room DW304",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "DW301",
+      "name": "Room DW301",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "CW107",
+      "name": "Elective Room CW107",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW202_Y4",
+      "name": "Room BW202 (IV Year Fast-Track)",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW204_Y4",
+      "name": "Room BW204 (IV Year Fast-Track)",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW206_Y4",
+      "name": "Room BW206 (IV Year Fast-Track)",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "BW207_Y4",
+      "name": "Room BW207 (IV Year Fast-Track)",
+      "type": "LECTURE_HALL",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-1",
+      "name": "Computer Lab 1",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-2",
+      "name": "Computer Lab 2",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-3",
+      "name": "Computer Lab 3",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-4",
+      "name": "Computer Lab 4",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-5",
+      "name": "Computer Lab 5",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-6",
+      "name": "Computer Lab 6",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-7",
+      "name": "Computer Lab 7",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    },
+    {
+      "room_id": "LAB-8",
+      "name": "Computer Lab 8",
+      "type": "LABORATORY",
+      "capacity": 60,
+      "building": "Vadapalani"
+    }
+  ],
+  "subjects": [
+    {
+      "course_code": "21CSC201J",
+      "course_name": "Data Structures and Algorithms",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSC202J",
+      "course_name": "Operating Systems",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSC203P",
+      "course_name": "Advanced Programming Practice",
+      "type": "LAB",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSC206P",
+      "course_name": "Advanced Object Oriented Programming",
+      "type": "LAB",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSC301T",
+      "course_name": "FORMAL LANGUAGE AND AUTOMATA",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSC302J",
+      "course_name": "COMPUTER NETWORKS",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSC305P",
+      "course_name": "MACHINE LEARNING",
+      "type": "LAB",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSC307P",
+      "course_name": "Machine Learning for Data Analytics",
+      "type": "LAB",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSC308T",
+      "course_name": "Security Risk Management Principles",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSC401J",
+      "course_name": "Deep Learning Techniques",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSC402P",
+      "course_name": "Report Writing",
+      "type": "LAB",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "21CSC528J",
+      "course_name": "Applied Machine Learning Algorithms",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSC534J",
+      "course_name": "Python for Data Science",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSC536J",
+      "course_name": "Principles of Data Engineering",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSE295T",
+      "course_name": "Statistical Data Analytics and Interpretation",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE321T",
+      "course_name": "Data Warehousing and Data Mining",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE326T",
+      "course_name": "ARTIFICIAL NEURAL NETWORKS",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE375T",
+      "course_name": "Computational Neuro Science",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE377T",
+      "course_name": "INFORMATION RETRIEVAL",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE383T",
+      "course_name": "Security Governance, Risk and compliance",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE399J",
+      "course_name": "Comprehensive Linux For All",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE414T",
+      "course_name": "IoT Concepts and applications",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE415T",
+      "course_name": "Fuzzy Loginc and its applications",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE419T",
+      "course_name": "Usability Design of Software Applications",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE420T",
+      "course_name": "IT Workshop using Scilab",
+      "type": "LAB",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE421T",
+      "course_name": "Business Intelligence and Analytics",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE423T",
+      "course_name": "Big Data Visualization",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE424T",
+      "course_name": "Deep Learning for Data Analytics",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE425T",
+      "course_name": "Advanced Machine Leaning",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE426T",
+      "course_name": "Financial Machine Learning",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE428T",
+      "course_name": "Healthcare Analytics",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE429T",
+      "course_name": "Data Science for Internet of Things",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE453T",
+      "course_name": "Speech Recognition",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE454T",
+      "course_name": "Computer Vision",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE458T",
+      "course_name": "Wireless and Mobile Communication",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE548T",
+      "course_name": "Spatial and Temporal Computing",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE591T",
+      "course_name": "Advanced Data Visualization",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE600T",
+      "course_name": "JOURNAL PUBLICATION",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSE647T",
+      "course_name": "Artificial Intelligence for Ambient Systems",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21CSM501L",
+      "course_name": "PROFESSIONAL SOFT SKILLS-I",
+      "type": "THEORY",
+      "weekly_hours": 1
+    },
+    {
+      "course_code": "21CSS201T",
+      "course_name": "Computer Organization and Architecture",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21CSS202T",
+      "course_name": "Fundamentals of Data Science",
+      "type": "THEORY",
+      "weekly_hours": 5
+    },
+    {
+      "course_code": "21DCS201P",
+      "course_name": "Design Thinking and Methodology",
+      "type": "LAB",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21ECO550T",
+      "course_name": "Applying Machine learning in imaging systems",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21EEO302T",
+      "course_name": "WEARABLE TECHNOLOGY",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21GNH401T",
+      "course_name": "Behavorial Psychology",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21GNP301L",
+      "course_name": "COMMUNITY CONNECT",
+      "type": "THEORY",
+      "weekly_hours": 1
+    },
+    {
+      "course_code": "21IPC501J",
+      "course_name": "Research Methodology",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21LEM201T",
+      "course_name": "Professional Ethics",
+      "type": "THEORY",
+      "weekly_hours": 1
+    },
+    {
+      "course_code": "21LEM301T",
+      "course_name": "INDIAN ART FORM",
+      "type": "THEORY",
+      "weekly_hours": 1
+    },
+    {
+      "course_code": "21MAB201T",
+      "course_name": "Transforms and Boundary Value Problems",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21MAB206T",
+      "course_name": "Numerical Methods and Analysis",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21MAB210T",
+      "course_name": "Statistical Modeling",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21MAB302T",
+      "course_name": "DISCRETE MATHEMATICS",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21MAC505T",
+      "course_name": "Linear Algebra and Statistical Methods",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "21MEO106T",
+      "course_name": "INTRODUCTION TO ROBOTICS",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21MEO110T",
+      "course_name": "Energy Systems for Sustainable Buildings",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21MGH201T",
+      "course_name": "Human Resource Management",
+      "type": "THEORY",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "21MGH202T",
+      "course_name": "Financial Management",
+      "type": "THEORY",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "21MGH401T",
+      "course_name": "Entrepreneurship and Family Business Management",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21MGH402T",
+      "course_name": "Services Science and Service Operations Management",
+      "type": "THEORY",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "21PDM201L",
+      "course_name": "Verbal Reasoning",
+      "type": "THEORY",
+      "weekly_hours": 1
+    },
+    {
+      "course_code": "21PDM301L",
+      "course_name": "ANALYTICAL AND LOGICAL THINKING SKILLS",
+      "type": "THEORY",
+      "weekly_hours": 1
+    },
+    {
+      "course_code": "26BTB1001T",
+      "course_name": "Introduction to Computational Biology",
+      "type": "THEORY",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "26CSE1001J",
+      "course_name": "Programming for Problem Solving",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "26CSE1002J",
+      "course_name": "Programming for Problem Solving",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "26CYB1002J",
+      "course_name": "Chemistry for Computer Science",
+      "type": "JOINT",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "26GNN1004T",
+      "course_name": "National Service Scheme",
+      "type": "THEORY",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "26GNN1005L",
+      "course_name": "National Cadet Corps",
+      "type": "THEORY",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "26GNN1007J",
+      "course_name": "Physical and Mental Health using Yoga",
+      "type": "JOINT",
+      "weekly_hours": 2
+    },
+    {
+      "course_code": "26LCA1003J",
+      "course_name": "French",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "26LCA1004J",
+      "course_name": "German",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "26LCA1005J",
+      "course_name": "Japanese",
+      "type": "JOINT",
+      "weekly_hours": 3
+    },
+    {
+      "course_code": "26MAB1001T",
+      "course_name": "Calculus and Linear Algebra",
+      "type": "THEORY",
+      "weekly_hours": 4
+    },
+    {
+      "course_code": "26MEE1001L",
+      "course_name": "Workshop Practice",
+      "type": "LAB",
+      "weekly_hours": 2
+    }
+  ],
+  "faculties": [
+    {
+      "faculty_id": "Dr. B. Dhiyanesh",
+      "name": "Dr. B. Dhiyanesh",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. C. Mahesh",
+      "name": "Dr. C. Mahesh",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. J. Arun Nehru",
+      "name": "Dr. J. Arun Nehru",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. Jayalakshmi S",
+      "name": "Dr. Jayalakshmi S",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. Jessy Sujana G",
+      "name": "Dr. Jessy Sujana G",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. K. Meenakshi",
+      "name": "Dr. K. Meenakshi",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. M. Ulagammai",
+      "name": "Dr. M. Ulagammai",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. N. Bharathi Gopalsamy",
+      "name": "Dr. N. Bharathi Gopalsamy",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. Neelam Sanjeev Kumar",
+      "name": "Dr. Neelam Sanjeev Kumar",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. P. Chitra",
+      "name": "Dr. P. Chitra",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. P. Jayanthi",
+      "name": "Dr. P. Jayanthi",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. R. Dayana",
+      "name": "Dr. R. Dayana",
+      "department": "GENERAL"
+    },
+    {
+      "faculty_id": "Dr. R. Gayathri",
+      "name": "Dr. R. Gayathri",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. R. Preetha",
+      "name": "Dr. R. Preetha",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. S. Bharathi",
+      "name": "Dr. S. Bharathi",
+      "department": "GENERAL"
+    },
+    {
+      "faculty_id": "Dr. Theresa Cenate C F",
+      "name": "Dr. Theresa Cenate C F",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Mr. M. Rajavel",
+      "name": "Mr. M. Rajavel",
+      "department": "GENERAL"
+    },
+    {
+      "faculty_id": "Ms. A. Vishnu Priya",
+      "name": "Ms. A. Vishnu Priya",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Ms. J. Nivitha",
+      "name": "Ms. J. Nivitha",
+      "department": "GENERAL"
+    },
+    {
+      "faculty_id": "Ms. Lakshmi SVV",
+      "name": "Ms. Lakshmi SVV",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Ms. M. Kavitha",
+      "name": "Ms. M. Kavitha",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Ms. R. Praba",
+      "name": "Ms. R. Praba",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Ms. S. Dhivya",
+      "name": "Ms. S. Dhivya",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Ms. Sowmiya V",
+      "name": "Ms. Sowmiya V",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "NF-1",
+      "name": "NF-1",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "NF-3",
+      "name": "NF-3",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "NF-4",
+      "name": "NF-4",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "NF-5",
+      "name": "NF-5",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "NF-7",
+      "name": "NF-7",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_A",
+      "name": "TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_B",
+      "name": "TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_B",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM201L_Y2_B.Tech-BDA_Sec_A",
+      "name": "TBD_CDC_21PDM201L_Y2_B.Tech-BDA_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM201L_Y2_B.Tech-CSBS_Sec_A",
+      "name": "TBD_CDC_21PDM201L_Y2_B.Tech-CSBS_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A",
+      "name": "TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM301L_Y3_B.Tech-AIML_Sec_A",
+      "name": "TBD_CDC_21PDM301L_Y3_B.Tech-AIML_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM301L_Y3_B.Tech-AIML_Sec_B",
+      "name": "TBD_CDC_21PDM301L_Y3_B.Tech-AIML_Sec_B",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM301L_Y3_B.Tech-BDA_Sec_A",
+      "name": "TBD_CDC_21PDM301L_Y3_B.Tech-BDA_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CDC_21PDM301L_Y3_B.Tech-CS_Sec_A",
+      "name": "TBD_CDC_21PDM301L_Y3_B.Tech-CS_Sec_A",
+      "department": "CDC"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_B",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "name": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-CS_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "name": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A",
+      "department": "CHEMISTRY"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_B",
+      "name": "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_B",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A",
+      "name": "TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",
+      "name": "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",
+      "name": "TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",
+      "department": "ECE"
+    },
+    {
+      "faculty_id": "TBD_ECE_21EEO302T_Y3_B.Tech-AIML_Sec_A",
+      "name": "TBD_ECE_21EEO302T_Y3_B.Tech-AIML_Sec_A",
+      "department": "ECE"
+    },
+    {
+      "faculty_id": "TBD_ECE_21EEO302T_Y3_B.Tech-AIML_Sec_B",
+      "name": "TBD_ECE_21EEO302T_Y3_B.Tech-AIML_Sec_B",
+      "department": "ECE"
+    },
+    {
+      "faculty_id": "TBD_EFL_21CSM501L_Y1_M.Tech_Sec_A",
+      "name": "TBD_EFL_21CSM501L_Y1_M.Tech_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_A",
+      "name": "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B",
+      "name": "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",
+      "name": "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_A",
+      "name": "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_B",
+      "name": "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_B",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A",
+      "name": "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_B",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26GNN1007J_Y1_B.Tech-BDA_Sec_A",
+      "name": "TBD_EFL_26GNN1007J_Y1_B.Tech-BDA_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26GNN1007J_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_EFL_26GNN1007J_Y1_B.Tech-CS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26GNN1007J_Y1_Cloud Computing_Sec_A",
+      "name": "TBD_EFL_26GNN1007J_Y1_Cloud Computing_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1003J_Y1_B.Tech-BDA_Sec_A",
+      "name": "TBD_EFL_26LCA1003J_Y1_B.Tech-BDA_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",
+      "name": "TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",
+      "name": "TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",
+      "name": "TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A",
+      "name": "TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_EFL_26LCA1005J_Y1_Cloud Computing_Sec_A",
+      "name": "TBD_EFL_26LCA1005J_Y1_Cloud Computing_Sec_A",
+      "department": "EFL"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",
+      "name": "TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",
+      "name": "TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB201T_Y2_B.Tech-BDA_Sec_A",
+      "name": "TBD_MATHS_21MAB201T_Y2_B.Tech-BDA_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",
+      "name": "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",
+      "name": "TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB302T_Y3_B.Tech-AIML_Sec_A",
+      "name": "TBD_MATHS_21MAB302T_Y3_B.Tech-AIML_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB302T_Y3_B.Tech-AIML_Sec_B",
+      "name": "TBD_MATHS_21MAB302T_Y3_B.Tech-AIML_Sec_B",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB302T_Y3_B.Tech-BDA_Sec_A",
+      "name": "TBD_MATHS_21MAB302T_Y3_B.Tech-BDA_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A",
+      "name": "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",
+      "name": "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "name": "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MATHS_26MAB1001T_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_MATHS_26MAB1001T_Y1_B.Tech-CS_Sec_A",
+      "department": "MATHS"
+    },
+    {
+      "faculty_id": "TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A",
+      "name": "TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A",
+      "department": "MBA"
+    },
+    {
+      "faculty_id": "TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A",
+      "name": "TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A",
+      "department": "MBA"
+    },
+    {
+      "faculty_id": "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",
+      "name": "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",
+      "department": "MBA"
+    },
+    {
+      "faculty_id": "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",
+      "name": "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",
+      "department": "MBA"
+    },
+    {
+      "faculty_id": "TBD_MECH_21MEO106T_Y3_B.Tech-BDA_Sec_A",
+      "name": "TBD_MECH_21MEO106T_Y3_B.Tech-BDA_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_21MEO106T_Y3_B.Tech-CS_Sec_A",
+      "name": "TBD_MECH_21MEO106T_Y3_B.Tech-CS_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",
+      "name": "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",
+      "name": "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",
+      "name": "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "name": "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_B",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-CS_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_B",
+      "name": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_B",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-CS_Sec_A",
+      "name": "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-CS_Sec_A",
+      "department": "PHYSICS"
+    },
+    {
+      "faculty_id": "Ullagammi",
+      "name": "Ullagammi",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "mba",
+      "name": "mba",
+      "department": "CSE-ETECH"
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "name": "Y1_B.Tech-AI-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW208"
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "name": "Y1_B.Tech-AIML-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW202"
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "name": "Y1_B.Tech-AIML-Sec-B",
+      "student_count": 30,
+      "home_room_id": "BW204"
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "name": "Y1_B.Tech-BDA-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW207"
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "name": "Y1_B.Tech-CS-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW206"
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "name": "Y1_Cloud Computing-Sec-A",
+      "student_count": 30,
+      "home_room_id": "DW304"
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "name": "Y1_M.Tech-Sec-A",
+      "student_count": 30,
+      "home_room_id": "DW301"
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "name": "Y2_B.Tech-AIML-Sec-A",
+      "student_count": 30,
+      "home_room_id": "CW102"
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "name": "Y2_B.Tech-AIML-Sec-B",
+      "student_count": 30,
+      "home_room_id": "CW105"
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "name": "Y2_B.Tech-BDA-Sec-A",
+      "student_count": 30,
+      "home_room_id": "CW106"
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "name": "Y2_B.Tech-CS-Sec-A",
+      "student_count": 30,
+      "home_room_id": "DW302"
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "name": "Y2_B.Tech-CSBS-Sec-A",
+      "student_count": 30,
+      "home_room_id": "DW303"
+    },
+    {
+      "cohort_id": "Y2_M.Tech-Sec-A",
+      "name": "Y2_M.Tech-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW208"
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "name": "Y3_B.Tech-AIML-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW302"
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "name": "Y3_B.Tech-AIML-Sec-B",
+      "student_count": 30,
+      "home_room_id": "BW304"
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "name": "Y3_B.Tech-BDA-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW307"
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "name": "Y3_B.Tech-CS-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW305"
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "name": "Y4_B.Tech-AIML-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW202_Y4"
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "name": "Y4_B.Tech-AIML-Sec-B",
+      "student_count": 30,
+      "home_room_id": "BW204_Y4"
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "name": "Y4_B.Tech-BDA-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW206_Y4"
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "name": "Y4_B.Tech-CSBS-Sec-A",
+      "student_count": 30,
+      "home_room_id": "BW207_Y4"
+    }
+  ],
+  "teachings": [
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26BTB1001T",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26CSE1002J",
+      "assigned_faculty_ids": [
+        "NF-1",
+        "NF-3"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26CYB1002J",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26GNN1004T",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26GNN1005L",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26GNN1007J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26GNN1007J_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26LCA1003J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26LCA1004J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26LCA1005J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26MAB1001T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_26MAB1001T_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AI-Sec-A",
+      "course_code": "26MEE1001L",
+      "assigned_faculty_ids": [
+        "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26BTB1001T",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26CSE1002J",
+      "assigned_faculty_ids": [
+        "Dr. Theresa Cenate C F",
+        "Ms. Sowmiya V",
+        "Ms. A. Vishnu Priya"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26CYB1002J",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26GNN1004T",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26GNN1005L",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26GNN1007J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26LCA1003J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26LCA1004J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26LCA1005J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26MAB1001T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-A",
+      "course_code": "26MEE1001L",
+      "assigned_faculty_ids": [
+        "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26BTB1001T",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26CSE1002J",
+      "assigned_faculty_ids": [
+        "Dr. Theresa Cenate C F",
+        "Ms. Sowmiya V",
+        "Ms. A. Vishnu Priya"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26CYB1002J",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26GNN1004T",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26GNN1005L",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26GNN1007J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26LCA1003J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26LCA1004J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26LCA1005J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26MAB1001T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-AIML-Sec-B",
+      "course_code": "26MEE1001L",
+      "assigned_faculty_ids": [
+        "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26BTB1001T",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26CSE1001J",
+      "assigned_faculty_ids": [
+        "Ms. A. Vishnu Priya",
+        "Dr. Theresa Cenate C F"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26CYB1002J",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26GNN1004T",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26GNN1005L",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26GNN1007J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26GNN1007J_Y1_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26LCA1003J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1003J_Y1_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26LCA1004J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26LCA1005J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26MAB1001T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-BDA-Sec-A",
+      "course_code": "26MEE1001L",
+      "assigned_faculty_ids": [
+        "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26BTB1001T",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26CSE1001J",
+      "assigned_faculty_ids": [
+        "Ms. R. Praba",
+        "Ms. Sowmiya V"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26CYB1002J",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26GNN1004T",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26GNN1005L",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26GNN1007J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26GNN1007J_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26LCA1003J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26LCA1004J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26LCA1005J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26MAB1001T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_26MAB1001T_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_B.Tech-CS-Sec-A",
+      "course_code": "26MEE1001L",
+      "assigned_faculty_ids": [
+        "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26BTB1001T",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26CSE1001J",
+      "assigned_faculty_ids": [
+        "Ms. A. Vishnu Priya",
+        "Dr. Theresa Cenate C F"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26CYB1002J",
+      "assigned_faculty_ids": [
+        "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26GNN1004T",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26GNN1005L",
+      "assigned_faculty_ids": [
+        "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26GNN1007J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26GNN1007J_Y1_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26LCA1003J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26LCA1004J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26LCA1005J",
+      "assigned_faculty_ids": [
+        "TBD_EFL_26LCA1005J_Y1_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26MAB1001T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_Cloud Computing-Sec-A",
+      "course_code": "26MEE1001L",
+      "assigned_faculty_ids": [
+        "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21CSC528J",
+      "assigned_faculty_ids": [
+        "Dr. M. Ulagammai"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21CSC534J",
+      "assigned_faculty_ids": [
+        "Dr. P. Jayanthi"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21CSC536J",
+      "assigned_faculty_ids": [
+        "Dr. K. Meenakshi"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21CSE591T",
+      "assigned_faculty_ids": [
+        "NF-1"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21CSM501L",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21CSM501L_Y1_M.Tech_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21IPC501J",
+      "assigned_faculty_ids": [
+        "Dr. Jessy Sujana G"
+      ]
+    },
+    {
+      "cohort_id": "Y1_M.Tech-Sec-A",
+      "course_code": "21MAC505T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC201J",
+      "assigned_faculty_ids": [
+        "Dr. B. Dhiyanesh",
+        "Dr. Jayalakshmi S"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC202J",
+      "assigned_faculty_ids": [
+        "Dr. K. Meenakshi"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC203P",
+      "assigned_faculty_ids": [
+        "Ms. M. Kavitha",
+        "NF-4"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21CSS201T",
+      "assigned_faculty_ids": [
+        "Dr. R. Preetha"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21DCS201P",
+      "assigned_faculty_ids": [
+        "Dr. Neelam Sanjeev Kumar"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21LEM201T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21MAB201T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-A",
+      "course_code": "21PDM201L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC201J",
+      "assigned_faculty_ids": [
+        "Dr. B. Dhiyanesh",
+        "Dr. Jayalakshmi S"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC202J",
+      "assigned_faculty_ids": [
+        "Dr. K. Meenakshi"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC203P",
+      "assigned_faculty_ids": [
+        "Ms. M. Kavitha",
+        "NF-4"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21CSS201T",
+      "assigned_faculty_ids": [
+        "Dr. R. Preetha"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21DCS201P",
+      "assigned_faculty_ids": [
+        "Dr. Neelam Sanjeev Kumar"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21LEM201T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21MAB201T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-AIML-Sec-B",
+      "course_code": "21PDM201L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21CSC201J",
+      "assigned_faculty_ids": [
+        "Dr. C. Mahesh"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21CSC202J",
+      "assigned_faculty_ids": [
+        "Dr. S. Bharathi"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21CSC206P",
+      "assigned_faculty_ids": [
+        "Dr. P. Chitra"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21CSS202T",
+      "assigned_faculty_ids": [
+        "Dr. R. Dayana"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21DCS201P",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21LEM201T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21MAB201T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB201T_Y2_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-BDA-Sec-A",
+      "course_code": "21PDM201L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM201L_Y2_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21CSC201J",
+      "assigned_faculty_ids": [
+        "Dr. C. Mahesh"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21CSC202J",
+      "assigned_faculty_ids": [
+        "Dr. S. Bharathi"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21CSC203P",
+      "assigned_faculty_ids": [
+        "NF-4"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21CSS201T",
+      "assigned_faculty_ids": [
+        "Ms. R. Praba"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21DCS201P",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21LEM201T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21MAB206T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CS-Sec-A",
+      "course_code": "21PDM201L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSC201J",
+      "assigned_faculty_ids": [
+        "Dr. B. Dhiyanesh",
+        "Dr. Jayalakshmi S"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSC202J",
+      "assigned_faculty_ids": [
+        "Dr. K. Meenakshi"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSS201T",
+      "assigned_faculty_ids": [
+        "Dr. R. Preetha"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21DCS201P",
+      "assigned_faculty_ids": [
+        "Dr. Neelam Sanjeev Kumar"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21LEM201T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21MAB210T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21MGH201T",
+      "assigned_faculty_ids": [
+        "TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21MGH202T",
+      "assigned_faculty_ids": [
+        "TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_B.Tech-CSBS-Sec-A",
+      "course_code": "21PDM201L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM201L_Y2_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_M.Tech-Sec-A",
+      "course_code": "21CSE548T",
+      "assigned_faculty_ids": [
+        "Dr. C. Mahesh"
+      ]
+    },
+    {
+      "cohort_id": "Y2_M.Tech-Sec-A",
+      "course_code": "21CSE600T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE600T_Y2_M.Tech_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y2_M.Tech-Sec-A",
+      "course_code": "21CSE647T",
+      "assigned_faculty_ids": [
+        "Dr. R. Dayana"
+      ]
+    },
+    {
+      "cohort_id": "Y2_M.Tech-Sec-A",
+      "course_code": "21ECO550T",
+      "assigned_faculty_ids": [
+        "TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC301T",
+      "assigned_faculty_ids": [
+        "Ms. Lakshmi SVV",
+        "Ms. Lakshmi SVV"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC302J",
+      "assigned_faculty_ids": [
+        "Dr. N. Bharathi Gopalsamy"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC305P",
+      "assigned_faculty_ids": [
+        "Dr. R. Dayana",
+        "Ms. S. Dhivya"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE326T",
+      "assigned_faculty_ids": [
+        "Ms. M. Kavitha",
+        "Ms. M. Kavitha"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE375T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE377T",
+      "assigned_faculty_ids": [
+        "Ms. Sowmiya V"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21EEO302T",
+      "assigned_faculty_ids": [
+        "TBD_ECE_21EEO302T_Y3_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21GNP301L",
+      "assigned_faculty_ids": [
+        "Ms. M. Kavitha",
+        "Ms. S. Dhivya"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21LEM301T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21MAB302T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB302T_Y3_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-A",
+      "course_code": "21PDM301L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM301L_Y3_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC301T",
+      "assigned_faculty_ids": [
+        "Ms. Lakshmi SVV",
+        "Ms. Lakshmi SVV"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC302J",
+      "assigned_faculty_ids": [
+        "Dr. N. Bharathi Gopalsamy"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC305P",
+      "assigned_faculty_ids": [
+        "Dr. R. Dayana",
+        "Ms. S. Dhivya"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE326T",
+      "assigned_faculty_ids": [
+        "Ms. M. Kavitha",
+        "Ms. M. Kavitha"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE375T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE377T",
+      "assigned_faculty_ids": [
+        "Ms. Sowmiya V"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21EEO302T",
+      "assigned_faculty_ids": [
+        "TBD_ECE_21EEO302T_Y3_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21GNP301L",
+      "assigned_faculty_ids": [
+        "Ms. M. Kavitha",
+        "Ms. S. Dhivya"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21LEM301T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM301T_Y3_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21MAB302T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB302T_Y3_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-AIML-Sec-B",
+      "course_code": "21PDM301L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM301L_Y3_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21CSC301T",
+      "assigned_faculty_ids": [
+        "NF-7"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21CSC302J",
+      "assigned_faculty_ids": [
+        "Mr. M. Rajavel"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21CSC307P",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE321T",
+      "assigned_faculty_ids": [
+        "Dr. R. Gayathri"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE326T",
+      "assigned_faculty_ids": [
+        "NF-3"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21GNP301L",
+      "assigned_faculty_ids": [
+        "Mr. M. Rajavel"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21LEM301T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21MAB302T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB302T_Y3_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21MEO106T",
+      "assigned_faculty_ids": [
+        "TBD_MECH_21MEO106T_Y3_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-BDA-Sec-A",
+      "course_code": "21PDM301L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM301L_Y3_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21CSC301T",
+      "assigned_faculty_ids": [
+        "NF-7"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21CSC302J",
+      "assigned_faculty_ids": [
+        "Mr. M. Rajavel"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21CSC308T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21CSE383T",
+      "assigned_faculty_ids": [
+        "Ms. J. Nivitha"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21CSE399J",
+      "assigned_faculty_ids": [
+        "NF-5"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21GNP301L",
+      "assigned_faculty_ids": [
+        "Mr. M. Rajavel"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21LEM301T",
+      "assigned_faculty_ids": [
+        "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21MAB302T",
+      "assigned_faculty_ids": [
+        "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21MEO106T",
+      "assigned_faculty_ids": [
+        "TBD_MECH_21MEO106T_Y3_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y3_B.Tech-CS-Sec-A",
+      "course_code": "21PDM301L",
+      "assigned_faculty_ids": [
+        "TBD_CDC_21PDM301L_Y3_B.Tech-CS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC401J",
+      "assigned_faculty_ids": [
+        "Ms. A. Vishnu Priya",
+        "Dr. R. Preetha"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21CSC402P",
+      "assigned_faculty_ids": [
+        "Dr. Theresa Cenate C F",
+        "Dr. Neelam Sanjeev Kumar"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE414T",
+      "assigned_faculty_ids": [
+        "Ms. S. Dhivya"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE415T",
+      "assigned_faculty_ids": [
+        "Dr. B. Dhiyanesh"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE421T",
+      "assigned_faculty_ids": [
+        "mba"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21CSE454T",
+      "assigned_faculty_ids": [
+        "Ullagammi",
+        "Dr. S. Bharathi"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21GNH401T",
+      "assigned_faculty_ids": [
+        "Dr. R. Dayana",
+        "Ms. J. Nivitha"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-A",
+      "course_code": "21MEO110T",
+      "assigned_faculty_ids": [
+        "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC401J",
+      "assigned_faculty_ids": [
+        "Ms. A. Vishnu Priya",
+        "Dr. R. Preetha"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21CSC402P",
+      "assigned_faculty_ids": [
+        "Dr. Theresa Cenate C F",
+        "Dr. Neelam Sanjeev Kumar"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE414T",
+      "assigned_faculty_ids": [
+        "Ms. S. Dhivya"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE415T",
+      "assigned_faculty_ids": [
+        "Dr. B. Dhiyanesh"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE421T",
+      "assigned_faculty_ids": [
+        "mba"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21CSE454T",
+      "assigned_faculty_ids": [
+        "Ullagammi",
+        "Dr. S. Bharathi"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21GNH401T",
+      "assigned_faculty_ids": [
+        "Dr. R. Dayana",
+        "Ms. J. Nivitha"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-AIML-Sec-B",
+      "course_code": "21MEO110T",
+      "assigned_faculty_ids": [
+        "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE295T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE421T",
+      "assigned_faculty_ids": [
+        "mba"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE423T",
+      "assigned_faculty_ids": [
+        "Dr. R. Gayathri"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE424T",
+      "assigned_faculty_ids": [
+        "Dr. P. Jayanthi"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE425T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE426T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE428T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21CSE429T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21GNH401T",
+      "assigned_faculty_ids": [
+        "Mr. M. Rajavel"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
+      "course_code": "21MEO110T",
+      "assigned_faculty_ids": [
+        "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSE419T",
+      "assigned_faculty_ids": [
+        "Dr. Jessy Sujana G"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSE420T",
+      "assigned_faculty_ids": [
+        "Dr. J. Arun Nehru"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSE421T",
+      "assigned_faculty_ids": [
+        "mba"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSE424T",
+      "assigned_faculty_ids": [
+        "Dr. Jayalakshmi S"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSE453T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21CSE458T",
+      "assigned_faculty_ids": [
+        "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21GNH401T",
+      "assigned_faculty_ids": [
+        "Dr. S. Bharathi"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21MGH401T",
+      "assigned_faculty_ids": [
+        "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+      ]
+    },
+    {
+      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
+      "course_code": "21MGH402T",
+      "assigned_faculty_ids": [
+        "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+      ]
+    }
+  ]
+}

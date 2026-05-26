@@ -1,0 +1,7 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Tuesday,6,21CSE321T,"Data Warehousing and Data Mining",BW307,"Dr. R. Gayathri",NO,NO
+Wednesday,3,21CSE321T,"Data Warehousing and Data Mining",BW307,"Dr. R. Gayathri",NO,NO
+Wednesday,7,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
+Thursday,6,21CSE321T,"Data Warehousing and Data Mining",BW307,"Dr. R. Gayathri",NO,NO
+Thursday,6,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
+Friday,4,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO

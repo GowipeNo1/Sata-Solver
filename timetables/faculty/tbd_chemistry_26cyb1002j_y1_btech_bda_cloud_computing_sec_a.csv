@@ -1,0 +1,5 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Tuesday,1,26CYB1002J,"Chemistry for Computer Science",CW102,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Wednesday,1,26CYB1002J,"Chemistry for Computer Science",CW106,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Thursday,1,26CYB1002J,"Chemistry for Computer Science",BW207,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Friday,2,26CYB1002J,"Chemistry for Computer Science",DW302,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO

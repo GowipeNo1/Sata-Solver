@@ -1,0 +1,12 @@
+{
+    "status": "INFEASIBLE",
+    "unsat_core_size": 1,
+    "diagnostics": [
+        {
+            "constraint": "IntervalOverflow",
+            "subject": "CS201L",
+            "details": "Weekly contiguous duration requirement (6) exceeds calendar day limits (4)"
+        }
+    ],
+    "reasons_extracted": 1
+}

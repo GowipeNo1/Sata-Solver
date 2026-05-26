@@ -1,0 +1,4 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,4,26LCA1004J,"German",BW202,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A",NO,NO
+Tuesday,2,26LCA1004J,"German",DW304,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A",NO,NO
+Friday,1,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A",NO,NO

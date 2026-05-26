@@ -1,0 +1,78 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 4,
+  "grid_data": {
+    "10": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_0",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "BW206",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_1",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_2",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "CW102",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_3",
+        "course_code": "26MAB1001T",
+        "course_name": "Calculus and Linear Algebra",
+        "room_assigned": "BW202",
+        "instructors": [
+          "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 4,
+  "grid_data": {
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "21MAB302T",
+        "course_name": "DISCRETE MATHEMATICS",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "21MAB302T",
+        "course_name": "DISCRETE MATHEMATICS",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "21MAB302T",
+        "course_name": "DISCRETE MATHEMATICS",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_3",
+        "course_code": "21MAB302T",
+        "course_name": "DISCRETE MATHEMATICS",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_MATHS_21MAB302T_Y3_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

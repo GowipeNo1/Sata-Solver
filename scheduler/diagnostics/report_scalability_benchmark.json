@@ -1,0 +1,71 @@
+[
+    {
+        "stage": "Stage A (Micro-Scale)",
+        "generation_time_sec": 0.003376999986357987,
+        "variables_count": 434,
+        "constraints_count": 464,
+        "telemetry": {
+            "status": "OPTIMAL",
+            "wall_time": 0.023336299986112863,
+            "deterministic_time": 0.0029538785245497527,
+            "branches_explored": 461,
+            "conflicts_encountered": 0,
+            "restarts": 0,
+            "restart_frequency_per_sec": 0.0,
+            "integer_propagations": 118,
+            "boolean_propagations": 0,
+            "total_propagations": 118,
+            "propagation_rate_per_sec": 5056.499962299949,
+            "branching_rate_per_sec": 19754.631208646413,
+            "conflict_density_ratio": 0.0,
+            "propagation_density": 0.2559652928416486,
+            "pruning_effectiveness": 1.0
+        }
+    },
+    {
+        "stage": "Stage B (Mid-Scale)",
+        "generation_time_sec": 0.01629890000913292,
+        "variables_count": 1906,
+        "constraints_count": 2037,
+        "telemetry": {
+            "status": "INFEASIBLE",
+            "wall_time": 0.13962370000081137,
+            "deterministic_time": 0.08923155612261446,
+            "branches_explored": 1422,
+            "conflicts_encountered": 0,
+            "restarts": 0,
+            "restart_frequency_per_sec": 0.0,
+            "integer_propagations": 21273,
+            "boolean_propagations": 0,
+            "total_propagations": 21273,
+            "propagation_rate_per_sec": 152359.52062491095,
+            "branching_rate_per_sec": 10184.517384883344,
+            "conflict_density_ratio": 0.0,
+            "propagation_density": 14.959915611814345,
+            "pruning_effectiveness": 1.0
+        }
+    },
+    {
+        "stage": "Stage C (Institutional)",
+        "generation_time_sec": 0.10554850002517924,
+        "variables_count": 11622,
+        "constraints_count": 11990,
+        "telemetry": {
+            "status": "UNKNOWN",
+            "wall_time": 15.05853479995858,
+            "deterministic_time": 28.08178132651165,
+            "branches_explored": 165781,
+            "conflicts_encountered": 27952,
+            "restarts": 77,
+            "restart_frequency_per_sec": 5.113379291072316,
+            "integer_propagations": 1203801,
+            "boolean_propagations": 0,
+            "total_propagations": 1203801,
+            "propagation_rate_per_sec": 79941.44290872915,
+            "branching_rate_per_sec": 11009.105613678696,
+            "conflict_density_ratio": 0.16860798282070924,
+            "propagation_density": 7.261393042628528,
+            "pruning_effectiveness": 0.8313920171792908
+        }
+    }
+]

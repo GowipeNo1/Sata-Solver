@@ -1,0 +1,14 @@
+{
+    "status": "INFEASIBLE",
+    "unsat_core_size": 1,
+    "diagnostics": [
+        {
+            "constraint": "LunchProtection",
+            "section": "SEC-A",
+            "conflicts": [
+                "Mon P2"
+            ]
+        }
+    ],
+    "reasons_extracted": 1
+}

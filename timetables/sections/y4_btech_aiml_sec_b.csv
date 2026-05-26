@@ -1,0 +1,25 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
+Monday,2,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,NO
+Monday,3,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Monday,4,21GNH401T,"Behavorial Psychology",BW204,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Monday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,NO
+Tuesday,1,21GNH401T,"Behavorial Psychology",BW204,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Tuesday,2,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Tuesday,3,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,NO
+Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW204,"mba",NO,NO
+Tuesday,6,21CSE454T,"Computer Vision",BW204,"Ullagammi; Dr. S. Bharathi",NO,NO
+Wednesday,1,21GNH401T,"Behavorial Psychology",BW204,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Wednesday,2,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
+Wednesday,3,21CSC402P,"Report Writing",LAB-1,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",YES,NO
+Wednesday,4,21CSC402P,"Report Writing",LAB-1,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",YES,NO
+Wednesday,6,21CSE421T,"Business Intelligence and Analytics",BW204,"mba",NO,NO
+Thursday,1,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Thursday,2,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,NO
+Thursday,3,21CSE454T,"Computer Vision",BW204,"Ullagammi; Dr. S. Bharathi",NO,NO
+Thursday,4,21CSE421T,"Business Intelligence and Analytics",BW204,"mba",NO,NO
+Friday,1,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,NO
+Friday,2,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
+Friday,3,21CSC401J,"Deep Learning Techniques",BW204,"Ms. A. Vishnu Priya; Dr. R. Preetha",NO,NO
+Friday,4,21CSE454T,"Computer Vision",BW204,"Ullagammi; Dr. S. Bharathi",NO,NO
+Friday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,NO

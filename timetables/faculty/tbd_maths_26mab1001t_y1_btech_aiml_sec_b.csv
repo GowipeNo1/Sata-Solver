@@ -1,0 +1,5 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,3,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
+Tuesday,4,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
+Thursday,1,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
+Friday,6,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO

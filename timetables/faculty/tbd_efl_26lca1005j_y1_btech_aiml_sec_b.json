@@ -1,0 +1,57 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 3,
+  "grid_data": {
+    "10": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "BW307",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "CW106",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "BW305",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

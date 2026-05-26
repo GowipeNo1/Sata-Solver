@@ -1,0 +1,53 @@
+{
+    "checkpoint_id": "mid_unsat_relaxed",
+    "timestamp": 1779648784.545411,
+    "data": {
+        "SEC-A": {
+            "SUB-M0": [
+                {
+                    "block_idx": 0,
+                    "presence": 1,
+                    "start_slot": 5,
+                    "duration": 1,
+                    "room_id": "ROOM-LEC"
+                }
+            ],
+            "SUB-M1": [
+                {
+                    "block_idx": 0,
+                    "presence": 1,
+                    "start_slot": 2,
+                    "duration": 1,
+                    "room_id": "ROOM-LEC"
+                }
+            ],
+            "SUB-M2": [
+                {
+                    "block_idx": 0,
+                    "presence": 1,
+                    "start_slot": 4,
+                    "duration": 1,
+                    "room_id": "ROOM-LEC"
+                }
+            ],
+            "SUB-M3": [
+                {
+                    "block_idx": 0,
+                    "presence": 1,
+                    "start_slot": 1,
+                    "duration": 1,
+                    "room_id": "ROOM-LEC"
+                }
+            ],
+            "SUB-M4": [
+                {
+                    "block_idx": 0,
+                    "presence": 1,
+                    "start_slot": 0,
+                    "duration": 1,
+                    "room_id": "ROOM-LEC"
+                }
+            ]
+        }
+    }
+}

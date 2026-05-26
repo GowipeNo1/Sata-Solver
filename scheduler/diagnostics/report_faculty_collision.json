@@ -1,0 +1,16 @@
+{
+    "status": "INFEASIBLE",
+    "unsat_core_size": 1,
+    "diagnostics": [
+        {
+            "constraint": "FacultyOverlap",
+            "faculty": "FAC-SMITH",
+            "conflicts": [
+                "Mon P1",
+                "Mon P2",
+                "Mon P3"
+            ]
+        }
+    ],
+    "reasons_extracted": 1
+}

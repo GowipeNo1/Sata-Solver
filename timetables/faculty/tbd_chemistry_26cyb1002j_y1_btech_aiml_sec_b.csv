@@ -1,0 +1,5 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
+Tuesday,2,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
+Wednesday,1,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
+Thursday,3,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO

@@ -1,0 +1,57 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 3,
+  "grid_data": {
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21MGH402T",
+        "course_name": "Services Science and Service Operations Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21MGH402T",
+        "course_name": "Services Science and Service Operations Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21MGH402T",
+        "course_name": "Services Science and Service Operations Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

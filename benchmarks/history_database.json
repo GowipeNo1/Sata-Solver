@@ -1,0 +1,107 @@
+[
+    {
+        "run_id": 1,
+        "timestamp": "2026-05-25T00:17:58",
+        "profiles": {
+            "MICRO": {
+                "solve_status": "OPTIMAL",
+                "solve_time_sec": 0.01669760001823306,
+                "variables": 296,
+                "assertions": 325,
+                "branches": 321,
+                "conflicts": 0,
+                "restarts": 0,
+                "propagation_density": 0.0,
+                "pruning_effectiveness": 1.0,
+                "sync_integrity": 1.0,
+                "health_score": 100.0
+            },
+            "MID": {
+                "solve_status": "INFEASIBLE",
+                "solve_time_sec": 0.12350469996454194,
+                "variables": 1906,
+                "assertions": 2033,
+                "branches": 1498,
+                "conflicts": 0,
+                "restarts": 0,
+                "propagation_density": 15.505340453938585,
+                "pruning_effectiveness": 1.0,
+                "sync_integrity": 1.0,
+                "health_score": 60.0
+            },
+            "INSTITUTIONAL": {
+                "solve_status": "UNKNOWN",
+                "solve_time_sec": 15.068074099952355,
+                "variables": 11622,
+                "assertions": 11975,
+                "branches": 114495,
+                "conflicts": 20799,
+                "restarts": 57,
+                "propagation_density": 12.089610900039302,
+                "pruning_effectiveness": 0.8183414122887462,
+                "sync_integrity": 1.0,
+                "health_score": 52.73
+            }
+        },
+        "matrix_best_config": null
+    },
+    {
+        "run_id": 2,
+        "timestamp": "2026-05-25T00:19:04",
+        "profiles": {
+            "MICRO": {
+                "solve_status": "OPTIMAL",
+                "solve_time_sec": 0.022886899998411536,
+                "variables": 296,
+                "assertions": 325,
+                "branches": 314,
+                "conflicts": 0,
+                "restarts": 0,
+                "propagation_density": 0.0,
+                "pruning_effectiveness": 1.0,
+                "sync_integrity": 1.0,
+                "health_score": 100.0
+            },
+            "MID": {
+                "solve_status": "INFEASIBLE",
+                "solve_time_sec": 0.10724359995219857,
+                "variables": 1906,
+                "assertions": 2033,
+                "branches": 1498,
+                "conflicts": 0,
+                "restarts": 0,
+                "propagation_density": 15.505340453938585,
+                "pruning_effectiveness": 1.0,
+                "sync_integrity": 1.0,
+                "health_score": 60.0
+            },
+            "INSTITUTIONAL": {
+                "solve_status": "UNKNOWN",
+                "solve_time_sec": 15.046328000025824,
+                "variables": 11622,
+                "assertions": 11975,
+                "branches": 118064,
+                "conflicts": 21399,
+                "restarts": 64,
+                "propagation_density": 12.030966255590188,
+                "pruning_effectiveness": 0.8187508469982383,
+                "sync_integrity": 1.0,
+                "health_score": 52.75
+            },
+            "ENTERPRISE": {
+                "solve_status": "INFEASIBLE",
+                "solve_time_sec": 0.07091250002849847,
+                "variables": 55026,
+                "assertions": 54164,
+                "branches": 0,
+                "conflicts": 0,
+                "restarts": 0,
+                "propagation_density": 0.0,
+                "pruning_effectiveness": 1.0,
+                "sync_integrity": 1.0,
+                "health_score": 60.0
+            }
+        },
+        "matrix_best_config": null
+    }
+]

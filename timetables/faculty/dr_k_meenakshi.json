@@ -1,0 +1,214 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 12,
+  "grid_data": {
+    "2": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_0",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "CW106",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_1",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "BW307",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_2",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "BW207",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_3",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "CW106",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_0",
+        "course_code": "21CSC536J",
+        "course_name": "Principles of Data Engineering",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_1",
+        "course_code": "21CSC536J",
+        "course_name": "Principles of Data Engineering",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_2",
+        "course_code": "21CSC536J",
+        "course_name": "Principles of Data Engineering",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_3",
+        "course_code": "21CSC536J",
+        "course_name": "Principles of Data Engineering",
+        "room_assigned": "DW301",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_3",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. K. Meenakshi"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

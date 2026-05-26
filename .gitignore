@@ -1,0 +1,83 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script run during development
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Environments
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.example.*
+!.env.example
+
+# Next.js build and dependency logs
+timetables/next-app/.next/
+timetables/next-app/out/
+timetables/next-app/node_modules/
+timetables/next-app/.env.local
+timetables/next-app/.env.development.local
+timetables/next-app/.env.test.local
+timetables/next-app/.env.production.local
+timetables/next-app/tsconfig.tsbuildinfo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQLite or other temporary db files
+*.db
+*.sqlite
+
+# Keep templates/default configs but ignore local test PDF dumps in root
+test_direct.pdf
+test_sample.pdf
+*.bak

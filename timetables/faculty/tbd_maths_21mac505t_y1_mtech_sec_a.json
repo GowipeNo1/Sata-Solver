@@ -1,0 +1,74 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 4,
+  "grid_data": {
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_0",
+        "course_code": "21MAC505T",
+        "course_name": "Linear Algebra and Statistical Methods",
+        "room_assigned": "DW301",
+        "instructors": [
+          "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_1",
+        "course_code": "21MAC505T",
+        "course_name": "Linear Algebra and Statistical Methods",
+        "room_assigned": "DW301",
+        "instructors": [
+          "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_2",
+        "course_code": "21MAC505T",
+        "course_name": "Linear Algebra and Statistical Methods",
+        "room_assigned": "DW301",
+        "instructors": [
+          "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_3",
+        "course_code": "21MAC505T",
+        "course_name": "Linear Algebra and Statistical Methods",
+        "room_assigned": "DW301",
+        "instructors": [
+          "TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_M.Tech-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

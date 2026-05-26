@@ -1,0 +1,247 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 14,
+  "grid_data": {
+    "33": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_3",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "30": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_0",
+        "course_code": "26GNN1004T",
+        "course_name": "National Service Scheme",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1005L_occ_0",
+        "course_code": "26GNN1005L",
+        "course_name": "National Cadet Corps",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A",
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_Cloud Computing_Sec_A_occ_2",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_Cloud Computing-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "21CSS201T",
+        "course_name": "Computer Organization and Architecture",
+        "room_assigned": "DW302",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "21CSS201T",
+        "course_name": "Computer Organization and Architecture",
+        "room_assigned": "DW302",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "21CSS201T",
+        "course_name": "Computer Organization and Architecture",
+        "room_assigned": "DW302",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_3",
+        "course_code": "21CSS201T",
+        "course_name": "Computer Organization and Architecture",
+        "room_assigned": "DW302",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "21MAB206T",
+        "course_name": "Numerical Methods and Analysis",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "21MAB206T",
+        "course_name": "Numerical Methods and Analysis",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_2",
+        "course_code": "21MAB206T",
+        "course_name": "Numerical Methods and Analysis",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_3",
+        "course_code": "21MAB206T",
+        "course_name": "Numerical Methods and Analysis",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-CS-Sec-A_21PDM201L_Y2_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "21PDM201L",
+        "course_name": "Verbal Reasoning",
+        "room_assigned": "DW302",
+        "instructors": [
+          "TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

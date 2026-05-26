@@ -1,0 +1,1541 @@
+import os
+import sys
+import json
+import time
+import pandas as pd
+from typing import Optional, List, Set, Dict, Tuple
+
+# Ensure parent directory is in Python path
+sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
+
+from scheduler.domain_models.enums import SubjectType, RoomType, SubjectPriority
+from scheduler.domain_models.models import (
+    Subject, Faculty, Room, Section, TimeSlot, AcademicCalendar,
+    CohortGroup, SharedTeachingBlock, ElectiveGroup
+)
+from scheduler.normalization.graph_converter import GraphConverter
+from scheduler.optimization.graph_solver import GraphSolverEngine
+from scheduler.domain_models.institutional_event import InstitutionalEvent, InstitutionalEventRegistry
+from scheduler.occupancy.event_occupancy_index import EventOccupancyIndex, EventOccupancyRecord
+from scheduler.occupancy.event_assignment_pipeline import EventAssignmentPipeline
+from scheduler.rendering.projection_builders import (
+    SectionProjectionBuilder, FacultyProjectionBuilder, RoomProjectionBuilder, InstitutionalProjectionBuilder
+)
+from scheduler.rendering.timetable_renderer_new import TimetableRenderer
+from scheduler.semantic_validation.semantic_validator import SemanticValidator
+from scheduler.semantic_validation.projection_consistency_validator import ProjectionConsistencyValidator
+from backend.config import config
+
+def clean_name(val):
+    if pd.isna(val) or str(val).strip().lower() in ["nan", "none", ""]:
+        return None
+    return str(val).strip()
+
+# ── Rooms-sheet → section_id normalisation ────────────────────────────────────
+_YEAR_ROMAN = {"I": "Y1", "II": "Y2", "III": "Y3", "IV": "Y4"}
+
+def normalise_branch_name(branch_str: str) -> str:
+    b = branch_str.strip()
+    b_upper = b.upper()
+    if b_upper in ["CS", "B.TECH-CS", "B.TECH CSE", "B.TECH. CSE", "B.TECH CSE (CS)", "B.TECH. CSE (CS)", "B.TECH. CSE(CS)", "CSE (CS)", "CSE(CS)", "B.TECH CSE(CS)"]:
+        return "B.Tech-CS"
+    if b_upper in ["AIML", "B.TECH-AIML", "B.TECH CSE (AIML)", "B.TECH. CSE (AIML)", "B.TECH. CSE(AIML)", "B.TECH CSE(AIML)"]:
+        return "B.Tech-AIML"
+    if b_upper in ["BDA", "B.TECH-BDA", "B.TECH CSE (BDA)", "B.TECH. CSE (BDA)", "B.TECH. CSE(BDA)", "B.TECH CSE(BDA)", "B.TECH. BDA", "B.TECH CSE (BDS)", "B.TECH. CSE (BDS)"]:
+        return "B.Tech-BDA"
+    if b_upper in ["CSBS", "B.TECH-CSBS", "B.TECH CSBS", "B.TECH. CSBS", "B.TECH CSE (CSBS)", "B.TECH. CSE (CSBS)"]:
+        return "B.Tech-CSBS"
+    if b_upper in ["AI", "B.TECH-AI", "B.TECH. AI"]:
+        return "B.Tech-AI"
+    if b_upper in ["CLOUD COMPUTING", "B.TECH-CLOUD COMPUTING", "B.TECH. (CC)", "B.TECH (CC)", "B.TECH CC", "B.TECH. CC"]:
+        return "Cloud Computing"
+    if b_upper in ["M.TECH", "M.TECH.", "M.TECH CSE(AIML)", "M.TECH. CSE(AIML)", "M.TECH CSE (AIML)", "M.TECH. CSE (AIML)", "M TECH CSE(AIML)", "M. TECH. CSE(AIML)", "M. TECH. CSE (AIML)", "M. TECH CSE(AIML)", "M. TECH CSE (AIML)"]:
+        return "M.Tech"
+    return b
+
+def split_and_normalise_branches(branch_raw: str, year_prefix: Optional[str] = None) -> list[str]:
+    cleaned = branch_raw.replace("&", ",").replace(" and ", ",")
+    parts = [p.strip() for p in cleaned.split(",") if p.strip()]
+    has_btech = any(p.upper().startswith("B.TECH") for p in parts)
+    
+    normalized_parts = []
+    for p in parts:
+        if has_btech and not p.upper().startswith("B.TECH") and not p.upper().startswith("M.TECH"):
+            p_full = f"B.Tech-{p}"
+        else:
+            p_full = p
+        norm = normalise_branch_name(p_full)
+        normalized_parts.append(norm)
+    return normalized_parts
+
+def get_joint_sections(year_prefix: str, branches: list[str], sn: str) -> frozenset[str]:
+    """
+    Computes the section IDs for a cohort, handling asymmetrical joint classes
+    such as the II CSE AIML Section B and CSBS joint class.
+    """
+    normalized_branches = sorted(list(branches))
+    if year_prefix == "Y2" and normalized_branches == ["B.Tech-AIML", "B.Tech-CSBS"]:
+        if sn == "A":
+            return frozenset(["Y2_B.Tech-AIML-Sec-A"])
+        elif sn == "B":
+            return frozenset(["Y2_B.Tech-AIML-Sec-B", "Y2_B.Tech-CSBS-Sec-A"])
+    return frozenset(f"{year_prefix}_{b}-Sec-{sn}" for b in branches)
+
+def _normalise_branch(raw: str, year_prefix: Optional[str] = None) -> tuple[str, Optional[str]]:
+    """Turn 'B.Tech. CSE (AIML)-A' into the branch token used in section IDs and the section letter."""
+    raw = raw.strip()
+    # Extract trailing section letter if present (e.g. '-A', '-B')
+    section_letter = None
+    if raw.endswith("-A") or raw.endswith("-B") or raw.endswith("-C") or raw.endswith("-D"):
+        section_letter = raw[-1]   # 'A', 'B', …
+        raw = raw[:-2].strip()      # strip the '-A'
+    
+    token = normalise_branch_name(raw)
+    return token, section_letter
+
+def build_section_home_rooms(rooms_df) -> tuple[dict, Optional[str]]:
+    """
+    Parses the 'rooms' sheet and returns:
+        { section_id: room_id }
+    where section_id matches the IDs generated by load_srm_excel_profile.
+    """
+    mapping = {}
+    elective_room = None
+    for _, row in rooms_df.iterrows():
+        year_raw = clean_name(row.iloc[0])
+        branch_raw = clean_name(row.iloc[1])
+        room_id = clean_name(row.iloc[2])
+        if not room_id:
+            continue
+        if not branch_raw:
+            continue
+        if branch_raw.upper() == "ELECTIVE":
+            elective_room = room_id
+            continue
+        year_prefix = _YEAR_ROMAN.get(str(year_raw).strip().upper()) if year_raw else None
+        if not year_prefix:
+            continue
+        token, sec_letter = _normalise_branch(branch_raw, year_prefix)
+        # Default section letter when no suffix on branch name is 'A'
+        if sec_letter is None:
+            sec_letter = "A"
+        sec_id = f"{year_prefix}_{token}-Sec-{sec_letter}"
+        mapping[sec_id] = room_id
+
+    # Build aliases: some parser branch tokens omit the "B.Tech-" prefix
+    # e.g. parser produces "Y2_CS-Sec-A" but rooms sheet maps "Y2_B.Tech-CS-Sec-A"
+    aliases = {}
+    for sec_id, room_id in mapping.items():
+        # Strip known prefixes to get the bare alias
+        for prefix in ("B.Tech-", "M.Tech-"):
+            if f"_{prefix}" in sec_id:
+                alias = sec_id.replace(f"_{prefix}", "_")
+                if alias not in mapping:
+                    aliases[alias] = room_id
+                break
+    mapping.update(aliases)
+
+    return mapping, elective_room
+
+def clean_faculty_name(val):
+    """Like clean_name but also rejects purely numeric values (serial numbers, not faculty)."""
+    name = clean_name(val)
+    if name is None:
+        return None
+    try:
+        float(name)
+        return None  # It's a number, not a faculty name
+    except ValueError:
+        pass
+    if name.upper() in ["LA", "NF"]:
+        return None
+    return name
+
+import re
+SUBJECT_CODE_RE = re.compile(r'\b(2[1-9][A-Z]{3,4}\d{3,4}[A-Z]?)\b', re.IGNORECASE)
+
+def extract_subject_code(subject_str: str) -> str:
+    m = SUBJECT_CODE_RE.search(subject_str)
+    if m:
+        return m.group(1).upper()
+    subject_str = subject_str.replace("–", "-")
+    if "-" in subject_str:
+        return subject_str.split("-", 1)[0].strip()
+    return subject_str.strip()[:9]
+
+def clean_subject_name(subject_str: str, code: str) -> str:
+    subject_str = subject_str.replace("–", "-")
+    code_idx = subject_str.upper().find(code.upper())
+    if code_idx != -1:
+        name_part = subject_str[code_idx + len(code):].strip()
+    else:
+        if "-" in subject_str:
+            name_part = subject_str.split("-", 1)[1].strip()
+        else:
+            name_part = subject_str
+    name_part = name_part.strip("-").strip()
+    return name_part
+
+def get_year_prefix(sem_str):
+    sem_str = str(sem_str).strip()
+    if sem_str == "I/I":
+        return "Y1"
+    elif sem_str == "II/III":
+        return "Y2"
+    elif sem_str == "III/V":
+        return "Y3"
+    elif sem_str == "IV/VII":
+        return "Y4"
+    return sem_str.replace("/", "_")
+
+def load_srm_excel_profile(excel_path):
+    # 1. Initialize Academic Calendar: 5 Days, 8 Periods per Day = 40 slots
+    slots = []
+    slot_id = 0
+    for day in range(5):
+        for period in range(8):
+            energy = 100.0 if period < 4 else 50.0
+            if period == 4: # Lunch slot
+                energy = -100.0
+            slots.append(TimeSlot(id=slot_id, day=day, period=period, energy_score=energy))
+            slot_id += 1
+            
+    calendar = AcademicCalendar(
+        id="CAL-SRM-INST",
+        name="SRM University Institutional Calendar",
+        days_per_week=5,
+        periods_per_day=8,
+        time_slots=slots
+    )
+
+    # 2. Parse ETECH SUB and SUB LIST sheets into offerings
+    xl = pd.ExcelFile(excel_path)
+    df_etech = xl.parse("ETECH SUB")
+    
+    try:
+        df_sub = xl.parse("SUB LIST")
+    except Exception as e:
+        print("  [WARN] Could not load SUB LIST sheet:", e)
+        df_sub = pd.DataFrame()
+
+    # Dictionary of parsed offerings
+    # Key: (code, sec_ids)
+    # Value: dict containing code, name, year_prefix, branches, section_letter, faculties, weekly_hours, dept, source
+    offerings = {}
+
+    header_idx_etech = 1
+    for idx, r in df_etech.iterrows():
+        if str(r.iloc[1]).strip().lower() in ["year/sem", "year_sem"]:
+            header_idx_etech = idx
+            break
+
+    # Pass 0: Collect all active sections declared with actual faculty assignments in ETECH SUB
+    etech_sections = set()
+    for idx in range(header_idx_etech + 1, len(df_etech)):
+        row = df_etech.iloc[idx]
+        if pd.isna(row.iloc[1]) or str(row.iloc[1]).strip().lower() in ["nan", "total", "year/sem"]:
+            continue
+        if pd.isna(row.iloc[3]) or str(row.iloc[3]).strip().lower() in ["nan", ""]:
+            continue
+        sem = str(row.iloc[1]).strip()
+        branch_raw = str(row.iloc[2]).strip()
+        no_sections_val = row.iloc[4]
+        
+        year_prefix = get_year_prefix(sem)
+        branches = split_and_normalise_branches(branch_raw, year_prefix)
+        
+        try:
+            num_sec = int(float(no_sections_val))
+        except:
+            num_sec = 1
+            
+        _sec_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        sec_numbers = [_sec_letters[i] for i in range(num_sec)] if num_sec > 1 else ["A"]
+        
+        for sn in sec_numbers:
+            sec_ids = get_joint_sections(year_prefix, branches, sn)
+            etech_sections.update(sec_ids)
+
+    def get_active_section_letters(year_prefix: str, branch: str) -> list[str]:
+        letters = []
+        for l in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            sec_id = f"{year_prefix}_{branch}-Sec-{l}"
+            if sec_id in etech_sections:
+                letters.append(l)
+        return letters if letters else ["A"]
+
+    for idx in range(header_idx_etech + 1, len(df_etech)):
+        row = df_etech.iloc[idx]
+        if pd.isna(row.iloc[1]) or str(row.iloc[1]).strip().lower() in ["nan", "total", "year/sem"]:
+            continue
+        if pd.isna(row.iloc[3]) or str(row.iloc[3]).strip().lower() in ["nan", ""]:
+            continue
+            
+        sem = str(row.iloc[1]).strip()
+        branch_raw = str(row.iloc[2]).strip()
+        subject_str = str(row.iloc[3]).strip()
+        no_sections_val = row.iloc[4]
+        dept = str(row.iloc[5]).strip()
+        weekly_hours_val = row.iloc[6]
+        
+        fac1 = clean_faculty_name(row.iloc[8])
+        fac2 = clean_faculty_name(row.iloc[9])
+        fac3 = clean_faculty_name(row.iloc[10])
+        fac_list = [f for f in [fac1, fac2, fac3] if f]
+        
+        code = extract_subject_code(subject_str)
+        name = clean_subject_name(subject_str, code)
+        year_prefix = get_year_prefix(sem)
+        branches = split_and_normalise_branches(branch_raw, year_prefix)
+        
+        try:
+            weekly_hours = int(float(weekly_hours_val))
+            if weekly_hours <= 0:
+                weekly_hours = 1
+        except:
+            weekly_hours = 3
+            
+        try:
+            num_sec = int(float(no_sections_val))
+        except:
+            num_sec = 1
+            
+        # Section Letter Expansion: Override num_sec if branch has multiple active sections
+        max_sec_letters = ["A"]
+        for b in branches:
+            letters = get_active_section_letters(year_prefix, b)
+            if len(letters) > len(max_sec_letters):
+                max_sec_letters = letters
+                
+        _sec_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        if num_sec < len(max_sec_letters):
+            sec_numbers = max_sec_letters
+        else:
+            sec_numbers = [_sec_letters[i] for i in range(num_sec)] if num_sec > 1 else ["A"]
+        
+        for sn in sec_numbers:
+            sec_ids = get_joint_sections(year_prefix, branches, sn)
+            key = (code, sec_ids)
+            
+            offerings[key] = {
+                'code': code,
+                'name': name,
+                'year_prefix': year_prefix,
+                'branches': branches,
+                'section_letter': sn,
+                'sec_ids': sec_ids,
+                'faculties': fac_list,
+                'weekly_hours': weekly_hours,
+                'dept': dept,
+                'source': 'etech'
+            }
+
+    header_idx_sub = 1
+    if not df_sub.empty:
+        for idx, r in df_sub.iterrows():
+            if str(r.iloc[1]).strip().lower() in ["year/sem", "year_sem"]:
+                header_idx_sub = idx
+                break
+
+        for idx in range(header_idx_sub + 1, len(df_sub)):
+            row = df_sub.iloc[idx]
+            if pd.isna(row.iloc[1]) or str(row.iloc[1]).strip().lower() in ["nan", "total", "year/sem"]:
+                continue
+            if pd.isna(row.iloc[3]) or str(row.iloc[3]).strip().lower() in ["nan", ""]:
+                continue
+                
+            sem = str(row.iloc[1]).strip()
+            branch_raw = str(row.iloc[2]).strip()
+            sub_code = str(row.iloc[3]).strip().upper()
+            sub_name = str(row.iloc[4]).strip()
+            no_sections_val = row.iloc[5]
+            dept = str(row.iloc[6]).strip() if not pd.isna(row.iloc[6]) else "Engineering"
+            weekly_hours_val = row.iloc[7]
+            
+            year_prefix = get_year_prefix(sem)
+            branches = split_and_normalise_branches(branch_raw, year_prefix)
+            
+            try:
+                weekly_hours = int(float(weekly_hours_val))
+                if weekly_hours <= 0:
+                    weekly_hours = 1
+            except:
+                weekly_hours = 3
+                
+            try:
+                num_sec = int(float(no_sections_val))
+            except:
+                num_sec = 1
+                
+            # Section Letter Expansion: Override num_sec if branch has multiple active sections
+            max_sec_letters = ["A"]
+            for b in branches:
+                letters = get_active_section_letters(year_prefix, b)
+                if len(letters) > len(max_sec_letters):
+                    max_sec_letters = letters
+                    
+            _sec_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+            if num_sec < len(max_sec_letters):
+                sec_numbers = max_sec_letters
+            else:
+                sec_numbers = [_sec_letters[i] for i in range(num_sec)] if num_sec > 1 else ["A"]
+            
+            for sn in sec_numbers:
+                sec_ids = get_joint_sections(year_prefix, branches, sn)
+                key = (sub_code, sec_ids)
+                
+                if key in offerings:
+                    # Merge: use cleaner name from sub_list
+                    offerings[key]['name'] = sub_name
+                    # If hours differ, update
+                    offerings[key]['weekly_hours'] = weekly_hours
+                    # If etech didn't have department, update
+                    if not offerings[key]['dept'] or offerings[key]['dept'] == "nan":
+                        offerings[key]['dept'] = dept
+                else:
+                    # Filter sec_ids to only those that do not already have an offering for this sub_code
+                    uncovered_sec_ids = []
+                    for sec in sec_ids:
+                        already_covered = False
+                        for existing_key, existing_offering in offerings.items():
+                            existing_code, existing_sec_ids = existing_key
+                            if existing_code == sub_code and sec in existing_sec_ids:
+                                already_covered = True
+                                break
+                        if not already_covered:
+                            uncovered_sec_ids.append(sec)
+                    
+                    if uncovered_sec_ids:
+                        # Only add if all remaining sections are real sections from ETECH SUB
+                        if all(sec in etech_sections for sec in uncovered_sec_ids):
+                            new_sec_ids = frozenset(uncovered_sec_ids)
+                            new_key = (sub_code, new_sec_ids)
+                            if new_key in offerings:
+                                offerings[new_key]['name'] = sub_name
+                                offerings[new_key]['weekly_hours'] = weekly_hours
+                                if not offerings[new_key]['dept'] or offerings[new_key]['dept'] == "nan":
+                                    offerings[new_key]['dept'] = dept
+                            else:
+                                offerings[new_key] = {
+                                    'code': sub_code,
+                                    'name': sub_name,
+                                    'year_prefix': year_prefix,
+                                    'branches': branches,
+                                    'section_letter': sn,
+                                    'sec_ids': new_sec_ids,
+                                    'faculties': [],
+                                    'weekly_hours': weekly_hours,
+                                    'dept': dept,
+                                    'source': 'sub_list'
+                                }
+
+    # 3. Instantiate Subject and Faculty Models
+    subject_catalog = {}
+    faculties_set = set()
+    faculty_departments = {}
+    sections_set = set()
+    cohort_groups = []
+    shared_blocks = []
+    
+    # Store section -> list of subject IDs assigned to it
+    section_cores = {}
+
+    for (code, sec_ids), o in offerings.items():
+        year_prefix = o['year_prefix']
+        branches = o['branches']
+        sn = o['section_letter']
+        fac_list = o['faculties']
+        weekly_hours = o['weekly_hours']
+        dept = o['dept']
+        name = o['name']
+        
+        # Build a unique subject ID for this offering
+        clean_branch = "_".join(sorted(list(branches)))
+        sub_id = f"{code}_{year_prefix}_{clean_branch}_Sec_{sn}"
+        
+        # Generate unique placeholder faculty name if none are assigned
+        if not fac_list:
+            fac_placeholder = f"TBD_{dept}_{code}_{year_prefix}_{clean_branch}_Sec_{sn}"
+            fac_list = [fac_placeholder]
+
+        # Register faculties
+        for f in fac_list:
+            faculties_set.add(f)
+            faculty_departments[f] = dept
+
+        # Determine Subject Type and Contiguous Requirement
+        if "LCA" in code.upper():
+            sub_type = SubjectType.JOINT
+            sync_group = f"SYNC-LCA-{year_prefix}"
+            requires_lab = False
+            contiguous_required = 1
+        elif code.endswith("J") or "joint" in name.lower() or "j-" in code.lower():
+            sub_type = SubjectType.JOINT
+            sync_group = f"SYNC-{code}"
+            requires_lab = False
+            contiguous_required = 1
+        elif code.endswith("P") or "lab" in name.lower() or "practice" in name.lower():
+            sub_type = SubjectType.LAB
+            sync_group = None
+            requires_lab = True
+            contiguous_required = 2
+        else:
+            sub_type = SubjectType.THEORY
+            sync_group = None
+            requires_lab = False
+            contiguous_required = 1
+
+        # Determine Subject Priority
+        name_lower = name.lower()
+        code_lower = code.lower()
+        keywords = ['library', 'seminar', 'project', 'placement', 'career', 'guidance', 'connect', 'reasoning', 'skill', 'ethics', 'art', 'nss', 'ncc', 'yoga']
+        if any(kw in name_lower or kw in code_lower for kw in keywords):
+            priority = SubjectPriority.SUPPORTING
+        else:
+            priority = SubjectPriority.CORE
+
+        # Instantiate Subject
+        subject_catalog[sub_id] = Subject(
+            id=sub_id,
+            code=code,
+            name=name,
+            type=sub_type,
+            priority=priority,
+            weekly_hours=weekly_hours,
+            contiguous_required=contiguous_required,
+            requires_lab=requires_lab,
+            sync_group=sync_group,
+            faculty_ids=fac_list
+        )
+
+        # Register sections and associate subject
+        for sec_name in sec_ids:
+            sections_set.add(sec_name)
+            if sec_name not in section_cores:
+                section_cores[sec_name] = set()
+            section_cores[sec_name].add(sub_id)
+
+        # Create CohortGroup and SharedTeachingBlock if multiple branches share this offering
+        if len(branches) > 1:
+            sec_ids_list = sorted(list(sec_ids))
+            cohort_id = f"CG-{year_prefix}_{clean_branch}-Sec-{sn}-{code}"
+            cohort_name = f"Cohort of {' and '.join(branches)} Sec {sn} for {code}"
+            cg = CohortGroup(id=cohort_id, name=cohort_name, section_ids=sec_ids_list)
+            cohort_groups.append(cg)
+
+            sb = SharedTeachingBlock(
+                id=f"SB-{cohort_id}",
+                cohort_group_id=cohort_id,
+                subject_id=sub_id,
+                faculty_ids=fac_list,
+                weekly_hours=weekly_hours,
+                contiguous_required=contiguous_required,
+                requires_lab=requires_lab
+            )
+            shared_blocks.append(sb)
+
+    # Instantiate Faculty models
+    faculties = []
+    for f_id in sorted(list(faculties_set)):
+        faculties.append(Faculty(
+            id=f_id,
+            name=f_id,
+            department=faculty_departments.get(f_id, "Engineering"),
+            max_daily_load=4,
+            max_weekly_load=16
+        ))
+
+    # Instantiate Section models
+    sections = []
+    for sec_id in sorted(list(sections_set)):
+        sections.append(Section(
+            id=sec_id,
+            name=sec_id,
+            student_count=30,
+            core_subject_ids=sorted(list(section_cores[sec_id]))
+        ))
+
+    # 4. Rooms and Home Rooms Mapping
+    rooms_df = pd.read_excel(excel_path, sheet_name="rooms", header=None)
+    section_home_rooms_raw, elective_room_id = build_section_home_rooms(rooms_df)
+
+    # Map section home rooms directly from the rooms sheet without forcing unique rooms (except Year 4 isolation)
+    section_home_rooms = {}
+    for sec_id in sorted(list(sections_set)):
+        preferred_room = section_home_rooms_raw.get(sec_id)
+        if preferred_room:
+            # If it's a Year 4 section, use the _Y4 suffix so it doesn't conflict with Year 1
+            if sec_id.startswith("Y4_"):
+                y4_room = f"{preferred_room}_Y4"
+                section_home_rooms[sec_id] = y4_room
+            else:
+                section_home_rooms[sec_id] = preferred_room
+        else:
+            virtual_room = f"CR-{sec_id.replace('_', '-').replace('Sec-', '')}"
+            section_home_rooms[sec_id] = virtual_room
+
+    rooms = []
+    room_ids_seen = set()
+    for _, r_row in rooms_df.iterrows():
+        r_id = clean_name(r_row.iloc[2])
+        branch_raw = clean_name(r_row.iloc[1])
+        if r_id and r_id not in room_ids_seen:
+            if branch_raw and branch_raw.upper() == "ELECTIVE":
+                rooms.append(Room(id=r_id, name=f"Elective Room {r_id}", type=RoomType.LECTURE_HALL, capacity=60, building="Vadapalani"))
+            else:
+                rooms.append(Room(id=r_id, name=f"Room {r_id}", type=RoomType.LECTURE_HALL, capacity=60, building="Vadapalani"))
+            room_ids_seen.add(r_id)
+
+    # Add virtual/suffix rooms to physical rooms list so they are fully registered!
+    for sec_id, r_id in section_home_rooms.items():
+        if r_id not in room_ids_seen:
+            if r_id.endswith("_Y4"):
+                base_r_id = r_id[:-3]
+                rooms.append(Room(id=r_id, name=f"Room {base_r_id} (IV Year Fast-Track)", type=RoomType.LECTURE_HALL, capacity=60, building="Vadapalani"))
+            else:
+                rooms.append(Room(id=r_id, name=f"Classroom {r_id}", type=RoomType.LECTURE_HALL, capacity=60, building="Vadapalani"))
+            room_ids_seen.add(r_id)
+
+    # Add laboratory rooms
+    for r in range(8):
+        lab_id = f"LAB-{r+1}"
+        rooms.append(Room(id=lab_id, name=f"Computer Lab {r+1}", type=RoomType.LABORATORY, capacity=60, building="Vadapalani"))
+
+    # Debug: print which sections got home rooms mapped
+    unmatched = [s for s in sections_set if s not in section_home_rooms]
+    if unmatched:
+        print(f"  [WARN] {len(unmatched)} sections have no home room mapped: {unmatched}")
+
+    # 5. Build ElectiveGroups for Language Electives (French, German, Japanese starting with 26LCA)
+    sections_with_lca = []
+    for sec_id in sorted(list(sections_set)):
+        lca_subs = [sub_id for sub_id in section_cores[sec_id] if sub_id.split("_")[0].startswith("26LCA")]
+        if len(lca_subs) > 1:
+            sections_with_lca.append((sec_id, lca_subs))
+
+    # Group sections if they share any CohortGroup (they sit together for some class, hence are cohort classes)
+    parent = {sec_id: sec_id for sec_id, _ in sections_with_lca}
+    
+    def find(i):
+        if parent[i] == i:
+            return i
+        parent[i] = find(parent[i])
+        return parent[i]
+        
+    def union(i, j):
+        root_i = find(i)
+        root_j = find(j)
+        if root_i != root_j:
+            parent[root_i] = root_j
+
+    for cg in cohort_groups:
+        lca_secs_in_cg = [s for s in cg.section_ids if s in parent]
+        for i in range(len(lca_secs_in_cg) - 1):
+            union(lca_secs_in_cg[i], lca_secs_in_cg[i+1])
+
+    # Aggregate by root
+    groups = {}
+    for sec_id, lca_subs in sections_with_lca:
+        root = find(sec_id)
+        if root not in groups:
+            groups[root] = []
+        groups[root].append((sec_id, lca_subs))
+
+    elective_groups = []
+    for root, sec_tuples in sorted(groups.items()):
+        all_subs = []
+        for sec_id, lca_subs in sec_tuples:
+            all_subs.extend(lca_subs)
+        
+        # Determine weekly hours and contiguous required
+        first_sub = subject_catalog[all_subs[0]]
+        weekly_hours = first_sub.weekly_hours
+        contiguous_required = first_sub.contiguous_required
+        
+        # Name the group
+        sec_names = [s.replace("Y1_", "").replace("Y2_", "").replace("Y3_", "").replace("Y4_", "") for s, _ in sec_tuples]
+        group_id = f"EG-LCA-{root}"
+        group_name = f"Language Elective Group for {', '.join(sec_names)}"
+        
+        eg = ElectiveGroup(
+            id=group_id,
+            name=group_name,
+            subject_ids=sorted(all_subs),
+            weekly_hours=weekly_hours,
+            contiguous_required=contiguous_required
+        )
+        elective_groups.append(eg)
+
+    if elective_groups:
+        print(f"  [INFO] Auto-generated {len(elective_groups)} Language Elective Groups:")
+        for eg in elective_groups:
+            print(f"    - {eg.id}: {eg.subject_ids} (hours={eg.weekly_hours}, contiguous={eg.contiguous_required})")
+
+    return list(subject_catalog.values()), faculties, rooms, sections, calendar, cohort_groups, shared_blocks, [], elective_groups, section_home_rooms
+
+def load_json_academic_profile(json_path: str):
+    with open(json_path, "r", encoding="utf-8") as fh:
+        profile = json.load(fh)
+        
+    # 1. Build Academic Calendar
+    calendar_cfg = profile["calendar"]
+    slots = []
+    slot_id = 0
+    for day in range(calendar_cfg["days_per_week"]):
+        for period in range(calendar_cfg["periods_per_day"]):
+            energy = 100.0 if period < 4 else 50.0
+            if period == calendar_cfg["lunch_period_index"]:
+                energy = -100.0
+            slots.append(TimeSlot(id=slot_id, day=day, period=period, energy_score=energy))
+            slot_id += 1
+            
+    calendar = AcademicCalendar(
+        id="CAL-SRM-INST",
+        name="SRM University Institutional Calendar",
+        days_per_week=calendar_cfg["days_per_week"],
+        periods_per_day=calendar_cfg["periods_per_day"],
+        time_slots=slots
+    )
+    
+    # 2. Build Rooms
+    rooms = []
+    for r in profile["rooms"]:
+        rooms.append(Room(
+            id=r["room_id"],
+            name=r["name"],
+            type=RoomType(r["type"]),
+            capacity=r["capacity"],
+            building=r["building"]
+        ))
+        
+    # 3. Build Faculties
+    faculties = []
+    for f in profile["faculties"]:
+        faculties.append(Faculty(
+            id=f["faculty_id"],
+            name=f["name"],
+            department=f["department"],
+            max_daily_load=4,
+            max_weekly_load=16
+        ))
+        
+    # 4. Map subjects catalog details
+    subjects_info = {s["course_code"]: s for s in profile["subjects"]}
+    
+    # 5. Build section core subjects and teachings
+    sections_list = []
+    subject_catalog = {}
+    section_cores = {}
+    section_home_rooms = {}
+    
+    cohort_cfgs = {c["cohort_id"]: c for c in profile["cohorts"]}
+    for c_id, c in cohort_cfgs.items():
+        section_home_rooms[c_id] = c["home_room_id"]
+        section_cores[c_id] = set()
+        
+    # Group teachings by cohort_id
+    cohort_teachings = {}
+    for t in profile["teachings"]:
+        c_id = t["cohort_id"]
+        cohort_teachings.setdefault(c_id, []).append(t)
+        
+    for c_id, teachings in cohort_teachings.items():
+        c_cfg = cohort_cfgs.get(c_id)
+        if not c_cfg:
+            continue
+            
+        for t in teachings:
+            code = t["course_code"]
+            fac_list = t["assigned_faculty_ids"]
+            
+            sub_info = subjects_info.get(code)
+            if not sub_info:
+                continue
+                
+            parts = c_id.split("_", 1)
+            year_prefix = parts[0]
+            rest = parts[1] if len(parts) > 1 else c_id
+            
+            if "-Sec-" in rest:
+                branch, sn = rest.split("-Sec-", 1)
+            else:
+                branch, sn = rest, "A"
+                
+            sub_id = f"{code}_{year_prefix}_{branch}_Sec_{sn}"
+            name = sub_info["course_name"]
+            weekly_hours = sub_info["weekly_hours"]
+            
+            # Determine Subject Type and Contiguous Requirement
+            if "LCA" in code.upper():
+                sub_type = SubjectType.JOINT
+                sync_group = f"SYNC-LCA-{year_prefix}"
+                requires_lab = False
+                contiguous_required = 1
+            elif code.endswith("J") or "joint" in name.lower() or "j-" in code.lower():
+                sub_type = SubjectType.JOINT
+                sync_group = f"SYNC-{code}"
+                requires_lab = False
+                contiguous_required = 1
+            elif code.endswith("P") or "lab" in name.lower() or "practice" in name.lower():
+                sub_type = SubjectType.LAB
+                sync_group = None
+                requires_lab = True
+                contiguous_required = 2
+            else:
+                sub_type = SubjectType.THEORY
+                sync_group = None
+                requires_lab = False
+                contiguous_required = 1
+                
+            # Determine Subject Priority
+            name_lower = name.lower()
+            code_lower = code.lower()
+            keywords = ['library', 'seminar', 'project', 'placement', 'career', 'guidance', 'connect', 'reasoning', 'skill', 'ethics', 'art', 'nss', 'ncc', 'yoga']
+            priority = SubjectPriority.SUPPORTING if any(kw in name_lower or kw in code_lower for kw in keywords) else SubjectPriority.CORE
+            
+            subject_catalog[sub_id] = Subject(
+                id=sub_id,
+                code=code,
+                name=name,
+                type=sub_type,
+                priority=priority,
+                weekly_hours=weekly_hours,
+                contiguous_required=contiguous_required,
+                requires_lab=requires_lab,
+                sync_group=sync_group,
+                faculty_ids=fac_list
+            )
+            
+            section_cores[c_id].add(sub_id)
+            
+    # Build CohortGroups and SharedTeachingBlocks for joint classes
+    cohort_groups = []
+    shared_blocks = []
+    joint_map = {}
+    for c_id, teachings in cohort_teachings.items():
+        parts = c_id.split("_", 1)
+        year_prefix = parts[0]
+        rest = parts[1] if len(parts) > 1 else c_id
+        if "-Sec-" in rest:
+            branch, sn = rest.split("-Sec-", 1)
+        else:
+            branch, sn = rest, "A"
+            
+        for t in teachings:
+            code = t["course_code"]
+            fac_tuple = tuple(sorted(t["assigned_faculty_ids"]))
+            key = (code, year_prefix, sn, fac_tuple)
+            joint_map.setdefault(key, []).append((c_id, branch, t["assigned_faculty_ids"]))
+            
+    for key, items in joint_map.items():
+        if len(items) > 1:
+            code, year_prefix, sn, fac_tuple = key
+            sec_ids_list = sorted([item[0] for item in items])
+            branches_list = sorted([item[1] for item in items])
+            fac_list = items[0][2]
+            
+            clean_branch = "_".join(branches_list)
+            sub_id = f"{code}_{year_prefix}_{clean_branch}_Sec_{sn}"
+            
+            # Clean section-specific subjects and replace with shared ones
+            for c_id, branch, _ in items:
+                old_sub_id = f"{code}_{year_prefix}_{branch}_Sec_{sn}"
+                if old_sub_id in subject_catalog:
+                    del subject_catalog[old_sub_id]
+                if old_sub_id in section_cores[c_id]:
+                    section_cores[c_id].remove(old_sub_id)
+                section_cores[c_id].add(sub_id)
+                
+            sub_info = subjects_info[code]
+            name = sub_info["course_name"]
+            weekly_hours = sub_info["weekly_hours"]
+            
+            if "LCA" in code.upper():
+                sub_type = SubjectType.JOINT
+                sync_group = f"SYNC-LCA-{year_prefix}"
+                requires_lab = False
+                contiguous_required = 1
+            elif code.endswith("J") or "joint" in name.lower() or "j-" in code.lower():
+                sub_type = SubjectType.JOINT
+                sync_group = f"SYNC-{code}"
+                requires_lab = False
+                contiguous_required = 1
+            elif code.endswith("P") or "lab" in name.lower() or "practice" in name.lower():
+                sub_type = SubjectType.LAB
+                sync_group = None
+                requires_lab = True
+                contiguous_required = 2
+            else:
+                sub_type = SubjectType.THEORY
+                sync_group = None
+                requires_lab = False
+                contiguous_required = 1
+                
+            name_lower = name.lower()
+            code_lower = code.lower()
+            keywords = ['library', 'seminar', 'project', 'placement', 'career', 'guidance', 'connect', 'reasoning', 'skill', 'ethics', 'art', 'nss', 'ncc', 'yoga']
+            priority = SubjectPriority.SUPPORTING if any(kw in name_lower or kw in code_lower for kw in keywords) else SubjectPriority.CORE
+            
+            subject_catalog[sub_id] = Subject(
+                id=sub_id,
+                code=code,
+                name=name,
+                type=sub_type,
+                priority=priority,
+                weekly_hours=weekly_hours,
+                contiguous_required=contiguous_required,
+                requires_lab=requires_lab,
+                sync_group=sync_group,
+                faculty_ids=fac_list
+            )
+            
+            cohort_id = f"CG-{year_prefix}_{clean_branch}-Sec-{sn}-{code}"
+            cohort_name = f"Cohort of {' and '.join(branches_list)} Sec {sn} for {code}"
+            cg = CohortGroup(id=cohort_id, name=cohort_name, section_ids=sec_ids_list)
+            cohort_groups.append(cg)
+            
+            sb = SharedTeachingBlock(
+                id=f"SB-{cohort_id}",
+                cohort_group_id=cohort_id,
+                subject_id=sub_id,
+                faculty_ids=fac_list,
+                weekly_hours=weekly_hours,
+                contiguous_required=contiguous_required,
+                requires_lab=requires_lab
+            )
+            shared_blocks.append(sb)
+            
+    # Build Sections List
+    for c_id, c_cfg in cohort_cfgs.items():
+        sections_list.append(Section(
+            id=c_id,
+            name=c_cfg["name"],
+            student_count=c_cfg.get("student_count", 30),
+            core_subject_ids=sorted(list(section_cores[c_id])),
+            elective_subject_ids=[]
+        ))
+        
+    # Build ElectiveGroups for Language Electives (French, German, Japanese starting with 26LCA)
+    sections_with_lca = []
+    for c_id in sorted(cohort_cfgs.keys()):
+        lca_subs = [sub_id for sub_id in section_cores[c_id] if sub_id.split("_")[0].startswith("26LCA")]
+        if len(lca_subs) > 1:
+            sections_with_lca.append((c_id, lca_subs))
+
+    parent = {c_id: c_id for c_id, _ in sections_with_lca}
+    def find(i):
+        if parent[i] == i:
+            return i
+        parent[i] = find(parent[i])
+        return parent[i]
+        
+    def union(i, j):
+        root_i = find(i)
+        root_j = find(j)
+        if root_i != root_j:
+            parent[root_i] = root_j
+
+    for cg in cohort_groups:
+        lca_secs_in_cg = [s for s in cg.section_ids if s in parent]
+        for i in range(len(lca_secs_in_cg) - 1):
+            union(lca_secs_in_cg[i], lca_secs_in_cg[i+1])
+
+    groups = {}
+    for sec_id, lca_subs in sections_with_lca:
+        root = find(sec_id)
+        if root not in groups:
+            groups[root] = []
+        groups[root].append((sec_id, lca_subs))
+
+    elective_groups = []
+    for root, sec_tuples in sorted(groups.items()):
+        all_subs = []
+        for sec_id, lca_subs in sec_tuples:
+            all_subs.extend(lca_subs)
+        # Deduplicate to prevent multiple copies of joint subjects in the same elective group
+        all_subs = sorted(list(set(all_subs)))
+            
+        first_sub = subject_catalog[all_subs[0]]
+        weekly_hours = first_sub.weekly_hours
+        contiguous_required = first_sub.contiguous_required
+        
+        sec_names = [s.replace("Y1_", "").replace("Y2_", "").replace("Y3_", "").replace("Y4_", "") for s, _ in sec_tuples]
+        group_id = f"EG-LCA-{root}"
+        group_name = f"Language Elective Group for {', '.join(sec_names)}"
+        
+        eg = ElectiveGroup(
+            id=group_id,
+            name=group_name,
+            subject_ids=sorted(all_subs),
+            weekly_hours=weekly_hours,
+            contiguous_required=contiguous_required
+        )
+        elective_groups.append(eg)
+
+    if elective_groups:
+        print(f"  [INFO] Auto-generated {len(elective_groups)} Language Elective Groups:")
+        for eg in elective_groups:
+            print(f"    - {eg.id}: {eg.subject_ids} (hours={eg.weekly_hours}, contiguous={eg.contiguous_required})")
+
+    return list(subject_catalog.values()), faculties, rooms, sections_list, calendar, cohort_groups, shared_blocks, [], elective_groups, section_home_rooms
+
+def render_timetables():
+    print("=" * 80)
+    print("         TIMETABLE ARCHITECTURE RESOLVER & RENDER PIPELINE")
+    print("=" * 80 + "\n")
+
+    # 1. Load Profile
+    json_path = config.get_academic_profile_path()
+    if os.path.exists(json_path):
+        print(f"[1/6] Loading Academic Profile from JSON: {json_path}")
+        subjects, faculties, rooms, sections, calendar, cohort_groups, shared_blocks, sync_clusters, elective_groups, section_home_rooms = load_json_academic_profile(json_path)
+    else:
+        print("[1/6] Loading Academic Profile from Excel...")
+        excel_path = config.EXCEL_PATH
+        subjects, faculties, rooms, sections, calendar, cohort_groups, shared_blocks, sync_clusters, elective_groups, section_home_rooms = load_srm_excel_profile(excel_path)
+        
+    print(f"      Loaded: {len(sections)} sections, {len(subjects)} subjects, {len(faculties)} faculty, {len(rooms)} rooms.")
+    print(f"      Home-room assignments: {len(section_home_rooms)}/{len(sections)} sections mapped.")
+
+    # 2. Convert to Graph
+    print("[2/6] Converting profile to Institutional Event Graph...")
+    graph_data = GraphConverter.convert_to_graph(
+        sections=sections,
+        subjects=subjects,
+        faculties=faculties,
+        rooms=rooms,
+        cohort_groups=cohort_groups,
+        shared_blocks=shared_blocks,
+        elective_groups=elective_groups
+    )
+    
+    cohorts_graph = graph_data["cohorts"]
+    faculties_graph = graph_data["faculties"]
+    rooms_graph = graph_data["rooms"]
+    events_graph = graph_data["events"]
+    instances_graph = graph_data["instances"]
+    
+    # 3. Solve timetable or load saved assignments
+    saved_assignments_path = config.get_saved_assignments_path()
+    assignments = None
+    bypass_solver = False
+
+    if os.path.exists(saved_assignments_path):
+        try:
+            with open(saved_assignments_path, "r", encoding="utf-8") as f:
+                saved_data = json.load(f)
+            graph_instance_ids = {inst.id for inst in instances_graph}
+            saved_instance_ids = set(saved_data.keys())
+            if graph_instance_ids == saved_instance_ids:
+                print("      Found valid saved assignments. Bypassing CP-SAT solver...")
+                assignments = saved_data
+                solve_duration = 0.0
+                bypass_solver = True
+            else:
+                print("      [WARN] Saved assignments mismatch with Excel graph instances. Re-solving via CP-SAT...")
+        except Exception as e:
+            print("      [WARN] Error loading saved assignments:", e)
+
+    if not bypass_solver:
+        print("[3/6] Invoking GraphSolverEngine to compute timetable variables...")
+        solver_engine = GraphSolverEngine(
+            cohorts=cohorts_graph,
+            faculties=faculties_graph,
+            rooms=rooms_graph,
+            events=events_graph,
+            instances=instances_graph,
+            calendar=calendar,
+            elective_groups=elective_groups,
+            home_rooms=section_home_rooms
+        )
+        solver_engine.build_variables()
+        solver_engine.apply_constraints()
+        
+        start_time = time.time()
+        # Larger timeout for the real dataset solve
+        assignments = solver_engine.solve(timeout_seconds=60.0)
+        solve_duration = time.time() - start_time
+        
+        if not assignments:
+            print("[ERROR] Timetable optimization failed: UNSAT.")
+            sys.exit(1)
+            
+        print(f"      Solver Status: FEASIBLE (Time: {solve_duration:.4f}s)")
+        print(f"      Total Scheduled Instances: {len(assignments)}")
+        
+        # Save baseline to disk
+        try:
+            os.makedirs(os.path.dirname(saved_assignments_path), exist_ok=True)
+            with open(saved_assignments_path, "w", encoding="utf-8") as f:
+                json.dump(assignments, f, indent=2)
+            print("      Saved baseline assignments to disk.")
+        except Exception as e:
+            print("      [WARN] Could not save baseline assignments:", e)
+
+    # 4. Initialize Canonical Event Registry & Event Occupancy Index
+    print("[4/6] Registering solved event assignments atomically...")
+    registry = InstitutionalEventRegistry()
+    index = EventOccupancyIndex()
+    
+    pipeline = EventAssignmentPipeline(
+        registry=registry,
+        occupancy_index=index,
+        periods_per_day=calendar.periods_per_day,
+        total_slots=len(calendar.time_slots)
+    )
+    
+    # Map graph nodes for lookup
+    events_by_id = {e.id: e for e in events_graph}
+    instances_by_id = {i.id: i for i in instances_graph}
+    
+    # Build canonical InstitutionalEvent definitions for each instance
+    for inst_id, assign in assignments.items():
+        inst = instances_by_id[inst_id]
+        evt_node = events_by_id[inst.parent_event_id]
+        
+        is_elective = evt_node.id.startswith("elective_evt_")
+        event_def = InstitutionalEvent(
+            event_id=inst_id,
+            course_code=evt_node.subject_code,
+            course_name=evt_node.name,
+            participating_cohorts=list(evt_node.required_cohort_ids),
+            faculty_ids=list(evt_node.required_faculty_ids),
+            duration_slots=inst.duration_periods,
+            required_room_type=str(evt_node.required_room_type),
+            requires_lab=(evt_node.subject_type == "LAB"),
+            session_type="LAB" if evt_node.subject_type == "LAB" else "LECTURE",
+            recurrence_pattern=f"OCCURRENCE_{inst.instance_index}",
+            metadata={"elective": is_elective or (evt_node.subject_type == "LAB")}
+        )
+        registry.register(event_def)
+        
+    # Commit assignments atomically via transition pipeline
+    commit_list = [
+        {
+            "event_id": inst_id,
+            "assigned_timeslot": assign["start_slot"],
+            "assigned_room": assign["room_id"]
+        }
+        for inst_id, assign in assignments.items()
+    ]
+    pipeline.commit_assignments(commit_list)
+    print("      Committed successfully. Occupancy registered in index.")
+
+    # 5. Run Semantic Integrity Validators
+    print("[5/6] Running Semantic and Projection validation checks...")
+    validator = SemanticValidator()
+    val_assignments = {
+        inst_id: {"start_slot": assign["start_slot"], "end_slot": assign["end_slot"], "room_id": assign["room_id"]}
+        for inst_id, assign in assignments.items()
+    }
+    validator.validate_integrity(registry, index, val_assignments)
+    
+    # Generate all view projections
+    section_views = {}
+    for c in cohorts_graph:
+        section_views[c.id] = SectionProjectionBuilder.build_projection(c.id, index, registry)
+        
+    faculty_views = {}
+    for f in faculties_graph:
+        faculty_views[f.id] = FacultyProjectionBuilder.build_projection(f.id, index, registry)
+        
+    room_views = {}
+    for r in rooms_graph:
+        room_views[r.id] = RoomProjectionBuilder.build_projection(r.id, index, registry)
+        
+    # Check projection consistency validator
+    orig_hash = ProjectionConsistencyValidator.calculate_projection_hash({
+        "sections": section_views,
+        "faculties": faculty_views,
+        "rooms": room_views
+    })
+    ProjectionConsistencyValidator.validate_projection_integrity(index, section_views, faculty_views, room_views, orig_hash)
+    print("      Semantic integrity checked. Diagnostics clean.")
+
+    # ── 6. Render Timetables to Files ──────────────────────────────────────────
+    print("[6/6] Rendering and writing timetables to project directory...")
+
+    base_dir = config.DATA_DIR
+    sec_dir  = os.path.join(base_dir, "sections")
+    fac_dir  = os.path.join(base_dir, "faculty")
+    room_dir = os.path.join(base_dir, "rooms")
+    for d in [base_dir, sec_dir, fac_dir, room_dir]:
+        os.makedirs(d, exist_ok=True)
+
+    # Remove old flat timetable files from the project root (cleanup)
+    for old in os.listdir(os.path.dirname(os.path.abspath(__file__))):
+        if old.startswith("timetable_") and (old.endswith(".html") or old.endswith(".csv") or
+                                              old.endswith(".pdf") or old.endswith(".json")):
+            try:
+                os.remove(os.path.join(os.path.dirname(os.path.abspath(__file__)), old))
+            except Exception:
+                pass
+
+    # Remove old files in the target subdirectories (cleanup)
+    for d in [sec_dir, fac_dir, room_dir]:
+        for old in os.listdir(d):
+            if old.endswith(".html") or old.endswith(".csv") or old.endswith(".pdf") or old.endswith(".json"):
+                try:
+                    os.remove(os.path.join(d, old))
+                except Exception:
+                    pass
+
+    rendered_manifest = {"sections": {}, "faculties": {}, "rooms": {}, "institutional": {}}
+
+    def safe(name: str) -> str:
+        return name.lower().replace("-", "_").replace(" ", "_").replace(".", "")
+
+    def human_section(sid: str) -> str:
+        """Y4_B.Tech-AIML-Sec-A  →  IV Year · B.Tech AIML · Section A"""
+        year_map = {"Y1": "I Year", "Y2": "II Year", "Y3": "III Year", "Y4": "IV Year"}
+        parts = sid.split("_", 1)
+        yr = year_map.get(parts[0], parts[0])
+        rest = parts[1] if len(parts) > 1 else sid
+        rest = rest.replace("-Sec-", " · Section ")
+        rest = rest.replace("B.Tech-", "B.Tech ").replace("M.Tech-", "M.Tech ")
+        return f"{yr} · {rest}"
+
+    # ── Sections ──────────────────────────────────────────────────────────────
+    print(f"      Writing {len(section_views)} section timetables...")
+    for cohort_id, proj in section_views.items():
+        sid = safe(cohort_id)
+        fname_html = f"{sid}.html"
+        fname_csv  = f"{sid}.csv"
+        fname_pdf  = f"{sid}.pdf"
+        rel_back   = "../index.html"
+
+        display_home_room = section_home_rooms.get(cohort_id, 'N/A').replace("_Y4", "")
+        TimetableRenderer.render_pdf(
+            proj,
+            output_path=os.path.join(sec_dir, fname_pdf),
+            title=human_section(cohort_id),
+            subtitle=f"Home classroom: {display_home_room} · Academic Year 2025–26",
+            badge="Section Timetable"
+        )
+        html_out  = TimetableRenderer.render_html(
+            proj,
+            title    = human_section(cohort_id),
+            subtitle = f"Home classroom: {display_home_room} · Academic Year 2025–26",
+            badge    = "Section Timetable",
+            back_link= rel_back,
+        )
+        csv_out   = TimetableRenderer.render_excel(proj)
+        dto_out   = TimetableRenderer.render_dashboard_dto(proj)
+
+        with open(os.path.join(sec_dir, fname_html), "w", encoding="utf-8") as fh:
+            fh.write(html_out)
+        with open(os.path.join(sec_dir, fname_csv), "w", encoding="utf-8") as fh:
+            fh.write(csv_out)
+        with open(os.path.join(sec_dir, f"{sid}.json"), "w", encoding="utf-8") as fh:
+            json.dump(dto_out, fh, indent=2)
+
+        rendered_manifest["sections"][cohort_id] = {
+            "safe_id":   sid,
+            "label":     human_section(cohort_id),
+            "home_room": section_home_rooms.get(cohort_id, "").replace("_Y4", ""),
+            "dto":       dto_out,
+            "files": {
+                "html": f"sections/{fname_html}",
+                "csv":  f"sections/{fname_csv}",
+                "pdf":  f"sections/{fname_pdf}",
+            }
+        }
+
+    # ── Faculty ───────────────────────────────────────────────────────────────
+    print(f"      Writing {len(faculty_views)} faculty timetables...")
+    for fac_id, proj in faculty_views.items():
+        sid = safe(fac_id)
+        fname_html = f"{sid}.html"
+        fname_csv  = f"{sid}.csv"
+        fname_pdf  = f"{sid}.pdf"
+
+        TimetableRenderer.render_pdf(
+            proj,
+            output_path=os.path.join(fac_dir, fname_pdf),
+            title=fac_id,
+            subtitle="Faculty Teaching Schedule · Academic Year 2025–26",
+            badge="Faculty Timetable"
+        )
+        html_out  = TimetableRenderer.render_html(
+            proj,
+            title    = fac_id,
+            subtitle = "Faculty Teaching Schedule · Academic Year 2025–26",
+            badge    = "Faculty Timetable",
+            back_link= "../index.html",
+        )
+        csv_out   = TimetableRenderer.render_excel(proj)
+        dto_out   = TimetableRenderer.render_dashboard_dto(proj)
+
+        with open(os.path.join(fac_dir, fname_html), "w", encoding="utf-8") as fh:
+            fh.write(html_out)
+        with open(os.path.join(fac_dir, fname_csv), "w", encoding="utf-8") as fh:
+            fh.write(csv_out)
+        with open(os.path.join(fac_dir, f"{sid}.json"), "w", encoding="utf-8") as fh:
+            json.dump(dto_out, fh, indent=2)
+
+        rendered_manifest["faculties"][fac_id] = {
+            "safe_id": sid,
+            "label":   fac_id,
+            "dto":     dto_out,
+            "files": {
+                "html": f"faculty/{fname_html}",
+                "csv":  f"faculty/{fname_csv}",
+                "pdf":  f"faculty/{fname_pdf}",
+            }
+        }
+
+    # ── Rooms ─────────────────────────────────────────────────────────────────
+    print(f"      Writing {len(room_views)} room timetables...")
+    for room_id, proj in room_views.items():
+        sid = safe(room_id)
+        fname_html = f"{sid}.html"
+        fname_csv  = f"{sid}.csv"
+        fname_pdf  = f"{sid}.pdf"
+
+        display_room_title = room_id
+        if room_id.endswith("_Y4"):
+            display_room_title = f"{room_id[:-3]} (IV Year Fast-Track)"
+
+        TimetableRenderer.render_pdf(
+            proj,
+            output_path=os.path.join(room_dir, fname_pdf),
+            title=f"Room {display_room_title}",
+            subtitle="Room Occupancy Schedule · Academic Year 2025–26",
+            badge="Room Schedule"
+        )
+        html_out  = TimetableRenderer.render_html(
+            proj,
+            title    = f"Room {display_room_title}",
+            subtitle = "Room Occupancy Schedule · Academic Year 2025–26",
+            badge    = "Room Schedule",
+            back_link= "../index.html",
+        )
+        csv_out   = TimetableRenderer.render_excel(proj)
+        dto_out   = TimetableRenderer.render_dashboard_dto(proj)
+
+        with open(os.path.join(room_dir, fname_html), "w", encoding="utf-8") as fh:
+            fh.write(html_out)
+        with open(os.path.join(room_dir, fname_csv), "w", encoding="utf-8") as fh:
+            fh.write(csv_out)
+        with open(os.path.join(room_dir, f"{sid}.json"), "w", encoding="utf-8") as fh:
+            json.dump(dto_out, fh, indent=2)
+
+        rendered_manifest["rooms"][room_id] = {
+            "safe_id": sid,
+            "label":   display_room_title,
+            "dto":     dto_out,
+            "files": {
+                "html": f"rooms/{fname_html}",
+                "csv":  f"rooms/{fname_csv}",
+                "pdf":  f"rooms/{fname_pdf}",
+            }
+        }
+
+    # ── Master data JSON ──────────────────────────────────────────────────────
+    with open(os.path.join(base_dir, "timetable_data.json"), "w", encoding="utf-8") as fh:
+        json.dump(rendered_manifest, fh, indent=2)
+    print(f"      -> Saved timetable_data.json")
+
+    # ── Master index.html ─────────────────────────────────────────────────────
+    _write_master_index(rendered_manifest, base_dir)
+    print(f"      -> Saved master index:  timetables/index.html")
+
+    print("\n" + "=" * 80)
+    print(f" [SUCCESS] Timetables written to:  {base_dir}")
+    print("=" * 80 + "\n")
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Master index page
+# ──────────────────────────────────────────────────────────────────────────────
+def _write_master_index(manifest: dict, base_dir: str):
+    """Writes a beautiful master index.html linking all timetables."""
+
+    def _card_row(label, html_href, pdf_href="", meta=""):
+        meta_html = f"<span class='card-meta'>{meta}</span>" if meta else ""
+        pdf_link = f"<a class='pdf-btn' href='{pdf_href}' title='Download PDF' download>PDF ⬇</a>" if pdf_href else ""
+        return (
+            f"<div class='card-row'>"
+            f"  <a class='card' href='{html_href}'>"
+            f"    <span class='card-label'>{label}</span>"
+            f"    {meta_html}"
+            f"    <span class='arrow'>→</span>"
+            f"  </a>"
+            f"  {pdf_link}"
+            f"</div>"
+        )
+
+    # Build section cards grouped by year
+    year_order = ["Y1", "Y2", "Y3", "Y4"]
+    by_year: dict = {y: [] for y in year_order}
+    for cid, info in sorted(manifest["sections"].items()):
+        yr = cid.split("_")[0]
+        by_year.setdefault(yr, []).append((cid, info))
+
+    year_labels = {"Y1": "I Year", "Y2": "II Year", "Y3": "III Year", "Y4": "IV Year"}
+
+    sec_html = ""
+    for yr in year_order:
+        entries = by_year.get(yr, [])
+        if not entries:
+            continue
+        sec_html += f"<h3 class='year-label'>{year_labels.get(yr, yr)}</h3><div class='card-grid'>"
+        for cid, info in entries:
+            room = info.get("home_room", "")
+            sec_html += _card_row(info["label"], info["files"]["html"],
+                                   pdf_href=info["files"].get("pdf", ""),
+                                   meta=f"Room {room}" if room else "")
+        sec_html += "</div>"
+
+    fac_html = "<div class='card-grid'>"
+    for fid, info in sorted(manifest["faculties"].items()):
+        fac_html += _card_row(info["label"], info["files"]["html"], pdf_href=info["files"].get("pdf", ""))
+    fac_html += "</div>"
+
+    room_html = "<div class='card-grid'>"
+    for rid, info in sorted(manifest["rooms"].items()):
+        room_html += _card_row(info["label"], info["files"]["html"], pdf_href=info["files"].get("pdf", ""))
+    room_html += "</div>"
+
+    n_sec = len(manifest["sections"])
+    n_fac = len(manifest["faculties"])
+    n_room = len(manifest["rooms"])
+
+    html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRM University – SATA Timetable Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {{
+  --bg: #0F172A; --surface: #1E293B; --border: #334155;
+  --text: #F1F5F9; --subtext: #94A3B8; --accent: #6366F1;
+  --accent2: #22D3EE; --green: #10B981; --radius: 12px;
+}}
+* {{ box-sizing: border-box; margin: 0; padding: 0; }}
+body {{ font-family: 'Inter', system-ui, sans-serif; background: var(--bg);
+  color: var(--text); min-height: 100vh; }}
+
+/* Hero */
+.hero {{ background: linear-gradient(135deg, #1E293B 0%, #0F172A 60%, #1a0533 100%);
+  padding: 56px 48px 40px; border-bottom: 1px solid var(--border); }}
+.hero-badge {{ display: inline-flex; align-items: center; gap: 8px;
+  font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent2); background: rgba(34,211,238,.1); padding: 4px 12px;
+  border-radius: 999px; border: 1px solid rgba(34,211,238,.2); margin-bottom: 20px; }}
+.hero h1 {{ font-size: 2.4rem; font-weight: 800; letter-spacing: -.03em;
+  background: linear-gradient(135deg, #F1F5F9 30%, var(--accent2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; }}
+.hero-sub {{ font-size: .95rem; color: var(--subtext); margin-top: 8px; }}
+.stats {{ display: flex; gap: 32px; margin-top: 32px; flex-wrap: wrap; }}
+.stat {{ display: flex; flex-direction: column; gap: 2px; }}
+.stat-num {{ font-size: 2rem; font-weight: 800; color: var(--accent2); }}
+.stat-label {{ font-size: .75rem; color: var(--subtext); text-transform: uppercase;
+  letter-spacing: .06em; }}
+
+/* Tabs */
+.tabs {{ display: flex; gap: 0; padding: 0 48px;
+  border-bottom: 1px solid var(--border); background: var(--surface); }}
+.tab {{ padding: 14px 20px; font-size: .875rem; font-weight: 600; cursor: pointer;
+  color: var(--subtext); border-bottom: 2px solid transparent;
+  transition: color .15s, border-color .15s; user-select: none; }}
+.tab.active {{ color: var(--text); border-color: var(--accent); }}
+.tab:hover {{ color: var(--text); }}
+
+/* Content */
+.content {{ padding: 36px 48px; max-width: 1400px; }}
+.panel {{ display: none; }}
+.panel.active {{ display: block; }}
+
+/* Year label */
+.year-label {{ font-size: .8rem; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--subtext); margin: 24px 0 12px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border); }}
+.year-label:first-child {{ margin-top: 0; }}
+
+/* Cards */
+.card-grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px; margin-bottom: 8px; }}
+a.card {{ display: flex; align-items: center; padding: 14px 16px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  text-decoration: none; color: var(--text); gap: 12px;
+  transition: border-color .15s, background .15s, transform .1s; }}
+a.card:hover {{ border-color: var(--accent); background: #263349; transform: translateY(-1px); }}
+.card-label {{ flex: 1; font-size: .85rem; font-weight: 600; }}
+.card-meta {{ font-size: .72rem; color: var(--subtext); white-space: nowrap; }}
+.arrow {{ font-size: .9rem; color: var(--subtext); }}
+
+.card-row {{ display: flex; align-items: center; gap: 8px; width: 100%; }}
+.card-row a.card {{ flex: 1; }}
+.pdf-btn {{
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px 16px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); text-decoration: none; color: var(--accent2);
+  font-size: .8rem; font-weight: 700; transition: border-color .15s, background .15s;
+  white-space: nowrap;
+}}
+.pdf-btn:hover {{ border-color: var(--accent2); background: #263349; }}
+
+@media (max-width: 700px) {{
+  .hero {{ padding: 32px 20px 24px; }}
+  .hero h1 {{ font-size: 1.6rem; }}
+  .tabs, .content {{ padding-left: 20px; padding-right: 20px; }}
+  .card-grid {{ grid-template-columns: 1fr; }}
+  .card-row {{ flex-direction: column; align-items: stretch; }}
+  .pdf-btn {{ text-align: center; }}
+}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">⚡ SATA Auto-Scheduler</div>
+  <h1>SRM University Timetables</h1>
+  <p class="hero-sub">Automatically generated academic schedule · Academic Year 2025–26</p>
+  <div class="stats">
+    <div class="stat"><span class="stat-num">{n_sec}</span><span class="stat-label">Sections</span></div>
+    <div class="stat"><span class="stat-num">{n_fac}</span><span class="stat-label">Faculty</span></div>
+    <div class="stat"><span class="stat-num">{n_room}</span><span class="stat-label">Rooms</span></div>
+  </div>
+</div>
+
+<div class="tabs">
+  <div class="tab active" onclick="showTab('sections')">📚 Sections</div>
+  <div class="tab" onclick="showTab('faculty')">👤 Faculty</div>
+  <div class="tab" onclick="showTab('rooms')">🏫 Rooms</div>
+</div>
+
+<div class="content">
+  <div class="panel active" id="panel-sections">
+    {sec_html}
+  </div>
+  <div class="panel" id="panel-faculty">
+    {fac_html}
+  </div>
+  <div class="panel" id="panel-rooms">
+    {room_html}
+  </div>
+</div>
+
+<script>
+function showTab(name) {{
+  document.querySelectorAll('.tab').forEach((t,i) => t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  const tabs = document.querySelectorAll('.tab');
+  const order = ['sections','faculty','rooms'];
+  tabs[order.indexOf(name)].classList.add('active');
+  document.getElementById('panel-' + name).classList.add('active');
+}}
+</script>
+</body>
+</html>"""
+
+    with open(os.path.join(base_dir, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(html)
+
+
+if __name__ == "__main__":
+    render_timetables()

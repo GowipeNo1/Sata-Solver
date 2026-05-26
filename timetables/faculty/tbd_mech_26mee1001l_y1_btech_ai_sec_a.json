@@ -1,0 +1,40 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 2,
+  "grid_data": {
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-1",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

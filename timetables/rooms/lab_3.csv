@@ -1,0 +1,7 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Tuesday,6,26MEE1001L,"Workshop Practice",LAB-3,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",NO,NO
+Tuesday,7,26MEE1001L,"Workshop Practice",LAB-3,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",NO,NO
+Wednesday,6,21CSC402P,"Report Writing",LAB-3,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",NO,NO
+Wednesday,7,21CSC402P,"Report Writing",LAB-3,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",NO,NO
+Thursday,3,21DCS201P,"Design Thinking and Methodology",LAB-3,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO
+Thursday,4,21DCS201P,"Design Thinking and Methodology",LAB-3,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO

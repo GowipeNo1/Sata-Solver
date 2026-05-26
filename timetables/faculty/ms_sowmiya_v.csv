@@ -1,0 +1,16 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,3,21CSE377T,"INFORMATION RETRIEVAL",BW304,"Ms. Sowmiya V",NO,NO
+Monday,6,26CSE1002J,"Programming for Problem Solving",BW202,"Dr. Theresa Cenate C F; Ms. Sowmiya V; Ms. A. Vishnu Priya",NO,NO
+Tuesday,1,26CSE1002J,"Programming for Problem Solving",BW204,"Dr. Theresa Cenate C F; Ms. Sowmiya V; Ms. A. Vishnu Priya",NO,NO
+Tuesday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
+Wednesday,1,21CSE377T,"INFORMATION RETRIEVAL",BW302,"Ms. Sowmiya V",NO,NO
+Wednesday,2,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
+Wednesday,4,26CSE1002J,"Programming for Problem Solving",BW202,"Dr. Theresa Cenate C F; Ms. Sowmiya V; Ms. A. Vishnu Priya",NO,NO
+Wednesday,6,26CSE1002J,"Programming for Problem Solving",BW204,"Dr. Theresa Cenate C F; Ms. Sowmiya V; Ms. A. Vishnu Priya",NO,NO
+Thursday,2,21CSE377T,"INFORMATION RETRIEVAL",BW302,"Ms. Sowmiya V",NO,NO
+Thursday,6,21CSE377T,"INFORMATION RETRIEVAL",BW304,"Ms. Sowmiya V",NO,NO
+Thursday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
+Friday,1,26CSE1002J,"Programming for Problem Solving",BW204,"Dr. Theresa Cenate C F; Ms. Sowmiya V; Ms. A. Vishnu Priya",NO,NO
+Friday,4,26CSE1002J,"Programming for Problem Solving",BW202,"Dr. Theresa Cenate C F; Ms. Sowmiya V; Ms. A. Vishnu Priya",NO,NO
+Friday,6,21CSE377T,"INFORMATION RETRIEVAL",BW302,"Ms. Sowmiya V",NO,NO
+Friday,7,21CSE377T,"INFORMATION RETRIEVAL",BW304,"Ms. Sowmiya V",NO,NO

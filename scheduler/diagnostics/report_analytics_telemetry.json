@@ -1,0 +1,71 @@
+{
+    "timestamp": "2026-05-24T22:33:09",
+    "status": "OPTIMAL",
+    "total_solve_time": 0.43669539998518303,
+    "has_solution": true,
+    "search_statistics": {
+        "status": "OPTIMAL",
+        "wall_time_sec": 0.43669539998518303,
+        "deterministic_time": 0.3522010349960033,
+        "branches_explored": 6118,
+        "conflicts_encountered": 1197,
+        "integer_propagations": 33009,
+        "boolean_propagations": 0,
+        "total_propagations": 33009,
+        "propagation_rate_per_sec": 75588.15595749345,
+        "branching_rate_per_sec": 14009.765159439698,
+        "conflict_density": 0.1956521739130435,
+        "pruning_effectiveness": 0.8043478260869565
+    },
+    "core_metrics": {
+        "student_idle_gaps": 0,
+        "student_gap_ratio": 0.0,
+        "faculty_workload_variance": 0.816496580927726,
+        "cognitive_energy_score": 1956.0,
+        "synchronization_integrity": 1.0
+    },
+    "utilization_metrics": {
+        "average_spatial_utilization": 1.2272727272727273,
+        "average_temporal_utilization": 0.3055555555555556,
+        "room_reports": {
+            "ROOM-LAB": {
+                "name": "CS Lab Room",
+                "type": "LABORATORY",
+                "capacity": 40,
+                "temporal_utilization": 0.2222222222222222,
+                "average_spatial_utilization": 1.125,
+                "occupied_hours": 4
+            },
+            "ROOM-LEC": {
+                "name": "Lecture Room 1",
+                "type": "LECTURE_HALL",
+                "capacity": 40,
+                "temporal_utilization": 0.3888888888888889,
+                "average_spatial_utilization": 1.2857142857142858,
+                "occupied_hours": 7
+            }
+        }
+    },
+    "phases": {
+        "COMPACTNESS": {
+            "status": "OPTIMAL",
+            "solve_time": 0.09153289999812841,
+            "objective_value": 0.0
+        },
+        "ENERGY_MATRIX": {
+            "status": "OPTIMAL",
+            "solve_time": 0.09348139999201521,
+            "objective_value": 203600.0
+        },
+        "FACULTY_COMFORT": {
+            "status": "OPTIMAL",
+            "solve_time": 0.1097721999976784,
+            "objective_value": -600.0
+        },
+        "WEEKLY_BALANCE": {
+            "status": "OPTIMAL",
+            "solve_time": 0.14035950001562014,
+            "objective_value": 2400.0
+        }
+    }
+}

@@ -1,0 +1,112 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "26": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21DCS201P_occ_0",
+        "course_code": "21DCS201P",
+        "course_name": "Design Thinking and Methodology",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21DCS201P_occ_0",
+        "course_code": "21DCS201P",
+        "course_name": "Design Thinking and Methodology",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MEE1001L_Y1_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MEE1001L_Y1_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "26MEE1001L",
+        "course_name": "Workshop Practice",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "LAB-3",
+        "instructors": [
+          "Dr. Theresa Cenate C F",
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

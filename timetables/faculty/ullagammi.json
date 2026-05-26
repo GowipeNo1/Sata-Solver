@@ -1,0 +1,114 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi",
+          "Dr. S. Bharathi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi",
+          "Dr. S. Bharathi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi",
+          "Dr. S. Bharathi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ullagammi",
+          "Dr. S. Bharathi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ullagammi",
+          "Dr. S. Bharathi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ullagammi",
+          "Dr. S. Bharathi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

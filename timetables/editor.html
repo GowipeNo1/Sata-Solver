@@ -1,0 +1,2014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Timetable Rescheduling Editor</title>
+    <!-- Modern Outfitted font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: rgba(22, 27, 34, 0.8);
+            --border-color: rgba(48, 54, 61, 0.6);
+            --text-main: #c9d1d9;
+            --text-heading: #f0f6fc;
+            --primary: #58a6ff;
+            --success: #3fb950;
+            --danger: #f85149;
+            --warning: #db6d28;
+            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(22, 27, 34, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-left h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-heading);
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-left p {
+            font-size: 13px;
+            color: #8b949e;
+            margin: 4px 0 0 0;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .btn {
+            font-family: 'Outfit', sans-serif;
+            background-color: #21262d;
+            color: #c9d1d9;
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn:hover {
+            background-color: #30363d;
+            border-color: #8b949e;
+        }
+
+        .btn-primary {
+            background-color: #238636;
+            color: #ffffff;
+            border-color: rgba(240, 246, 252, 0.1);
+        }
+
+        .btn-primary:hover {
+            background-color: #2ea043;
+            border-color: rgba(240, 246, 252, 0.2);
+        }
+
+        .btn-primary:disabled {
+            background-color: rgba(35, 134, 54, 0.4);
+            color: rgba(255, 255, 255, 0.5);
+            cursor: not-allowed;
+        }
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .sidebar {
+            width: 300px;
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            box-shadow: var(--glass-shadow);
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .control-group label {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-heading);
+        }
+
+        select {
+            font-family: 'Outfit', sans-serif;
+            background-color: #0d1117;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 10px;
+            font-size: 14px;
+            width: 100%;
+            cursor: pointer;
+            outline: none;
+        }
+
+        select:focus {
+            border-color: var(--primary);
+        }
+
+        .stats-panel {
+            background-color: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            padding: 15px;
+            border: 1px solid rgba(48, 54, 61, 0.3);
+        }
+
+        .stats-panel h3 {
+            font-size: 16px;
+            margin-top: 0;
+            color: var(--text-heading);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .stat-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .stat-label {
+            color: #8b949e;
+        }
+
+        .stat-value {
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .pending-box {
+            border: 1px dashed var(--warning);
+            background-color: rgba(219, 109, 40, 0.05);
+            border-radius: 8px;
+            padding: 15px;
+            display: none;
+        }
+
+        .pending-box.active {
+            display: block;
+        }
+
+        .pending-title {
+            color: var(--warning);
+            font-size: 14px;
+            font-weight: 600;
+            margin: 0 0 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .changes-list {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 12px;
+            color: #8b949e;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+
+        .editor-workspace {
+            flex: 1;
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--glass-shadow);
+            overflow-x: auto;
+        }
+
+        .grid-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        .grid-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-heading);
+            margin: 0;
+        }
+
+        .grid-legend {
+            display: flex;
+            gap: 15px;
+            font-size: 12px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 3px;
+        }
+
+        .timetable-table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            min-width: 800px;
+        }
+
+        .timetable-table th, .timetable-table td {
+            border: 1px solid var(--border-color);
+            text-align: center;
+            padding: 6px;
+            position: relative;
+        }
+
+        .timetable-table th {
+            background-color: rgba(22, 27, 34, 0.9);
+            color: var(--text-heading);
+            font-weight: 500;
+            font-size: 13px;
+            height: 40px;
+        }
+
+        .timetable-table th.day-col {
+            width: 90px;
+        }
+
+        .timetable-table td.day-label {
+            background-color: rgba(22, 27, 34, 0.6);
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--text-heading);
+        }
+
+        .grid-cell {
+            height: 90px;
+            transition: all 0.2s ease;
+            background-color: rgba(22, 27, 34, 0.2);
+        }
+
+        .grid-cell.drag-over-valid {
+            background-color: rgba(63, 185, 80, 0.15) !important;
+            box-shadow: inset 0 0 10px rgba(63, 185, 80, 0.4);
+        }
+
+        .grid-cell.drag-over-invalid {
+            background-color: rgba(248, 81, 73, 0.15) !important;
+            box-shadow: inset 0 0 10px rgba(248, 81, 73, 0.4);
+            cursor: no-drop;
+        }
+
+        .cell-free {
+            color: #30363d;
+            font-size: 11px;
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            user-select: none;
+            border: 1px dashed rgba(48, 54, 61, 0.4);
+            border-radius: 4px;
+        }
+
+        .cell-lunch {
+            background-color: rgba(22, 27, 34, 0.8) !important;
+            color: #8b949e;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 500;
+            text-transform: uppercase;
+            writing-mode: vertical-lr;
+            transform: rotate(180deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            user-select: none;
+        }
+
+        .class-card {
+            border-radius: 6px;
+            padding: 8px;
+            text-align: left;
+            font-size: 11px;
+            cursor: grab;
+            user-select: none;
+            height: calc(100% - 18px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            position: relative;
+        }
+
+        .class-card:active {
+            cursor: grabbing;
+            transform: scale(0.96);
+        }
+
+        .class-card.dragging {
+            opacity: 0.4;
+            border: 2px dashed #ffffff;
+        }
+
+        .card-code {
+            font-weight: 700;
+            font-size: 10px;
+            margin-bottom: 3px;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-name {
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 5px;
+            flex-grow: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 500;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 4px;
+            margin-top: auto;
+        }
+
+        .card-room {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 1px 4px;
+            border-radius: 3px;
+        }
+
+        /* Color maps for subjects */
+        .color-theory { background: linear-gradient(135deg, #4f46e5, #3b82f6); color: #fff; }
+        .color-lab { background: linear-gradient(135deg, #1e293b, #0f172a); border-left: 4px solid var(--primary); color: #e2e8f0; }
+        .color-joint { background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff; }
+        .color-namesake { background: linear-gradient(135deg, #15803d, #166534); color: #fff; }
+
+        .toast-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .toast {
+            background: rgba(22, 27, 34, 0.95);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(12px);
+            border-radius: 8px;
+            padding: 12px 20px;
+            color: var(--text-main);
+            font-size: 13px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transform: translateY(100px);
+            opacity: 0;
+            animation: slideIn 0.3s forwards;
+            max-width: 350px;
+        }
+
+        .toast.success { border-left: 4px solid var(--success); }
+        .toast.error { border-left: 4px solid var(--danger); }
+        .toast.warning { border-left: 4px solid var(--warning); }
+
+        @keyframes slideIn {
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .toast.fade-out {
+            animation: slideOut 0.3s forwards;
+        }
+
+        @keyframes slideOut {
+            to { transform: translateY(100px); opacity: 0; }
+        }
+
+        .conflict-popover {
+            position: absolute;
+            background: rgba(22, 27, 34, 0.98);
+            border: 1px solid var(--danger);
+            border-radius: 6px;
+            padding: 10px 14px;
+            color: #ff7b72;
+            font-size: 11px;
+            bottom: 105%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 220px;
+            z-index: 10;
+            box-shadow: var(--glass-shadow);
+            pointer-events: none;
+            display: none;
+        }
+
+        .conflict-popover::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 6px;
+            border-style: solid;
+            border-color: rgba(22, 27, 34, 0.98) transparent transparent transparent;
+        }
+
+        .has-conflict:hover .conflict-popover {
+            display: block;
+        }
+        
+        .conflict-badge {
+            background-color: var(--danger);
+            color: white;
+            font-size: 8px;
+            font-weight: 700;
+            padding: 1px 3px;
+            border-radius: 3px;
+            margin-left: 4px;
+        }
+
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-left">
+        <h1>🗓️ Timetable Rescheduler Editor</h1>
+        <p>Drag and drop classes in real time with instant conflict checking, backtracking cascades, and automated room occupancy validation.</p>
+    </div>
+    <div class="header-right">
+        <a href="setup.html" class="btn">⚙️ Go to Workload Setup</a>
+        <a href="index.html" class="btn">← Back to Dashboard</a>
+        <button id="saveBtn" class="btn btn-primary" disabled>💾 Save Rescheduled Plan</button>
+    </div>
+</header>
+
+<!-- Main Rescheduling Workspace -->
+<div class="main-container">
+    <div class="sidebar">
+        <div class="control-group">
+            <label for="sectionSelector">Select Cohort Section</label>
+            <select id="sectionSelector">
+                <option value="">-- Loading Sections --</option>
+            </select>
+        </div>
+
+        <div class="stats-panel">
+            <h3>Section Information</h3>
+            <div class="stat-row">
+                <span class="stat-label">Home Classroom</span>
+                <span class="stat-value" id="infoHomeRoom">-</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Total Teaching Hours</span>
+                <span class="stat-value" id="infoHours">-</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Reschedule Status</span>
+                <span class="stat-value" id="infoStatus">Ready</span>
+            </div>
+            <div class="stat-row" id="conflictRow" style="display: none;">
+                <span class="stat-label" style="color: var(--danger);">Active Conflicts</span>
+                <span class="stat-value" id="infoConflicts" style="color: var(--danger); font-weight: 600;">0</span>
+            </div>
+        </div>
+
+        <div id="pendingBox" class="pending-box">
+            <div class="pending-title">⚠️ Rescheduled Moves Pending</div>
+            <ul id="changesList" class="changes-list"></ul>
+            <button id="resetBtn" class="btn" style="width:100%; margin-top:10px; font-size:12px;">Reset All Pending Reschedules</button>
+        </div>
+    </div>
+
+    <div class="editor-workspace">
+        <div class="grid-header">
+            <h2 class="grid-title" id="gridTitle">Select a cohort from the left to edit</h2>
+            <div class="grid-legend">
+                <div class="legend-item">
+                    <div class="legend-dot color-theory"></div>
+                    <span>Theory</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-dot color-lab"></div>
+                    <span>Lab Course</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-dot color-joint"></div>
+                    <span>Joint Elective</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-dot color-namesake"></div>
+                    <span>Namesake / Yoga</span>
+                </div>
+            </div>
+        </div>
+
+        <table class="timetable-table">
+            <thead>
+                <tr>
+                    <th class="day-col">Day</th>
+                    <th>8:00-8:50<br>P1</th>
+                    <th>8:50-9:40<br>P2</th>
+                    <th>9:40-10:00<br>BREAK</th>
+                    <th>10:00-10:50<br>P3</th>
+                    <th>10:50-11:40<br>P4</th>
+                    <th>11:40-12:30<br>LUNCH</th>
+                    <th>12:30-1:15<br>P5</th>
+                    <th>1:15-2:00<br>P6</th>
+                    <th>2:00-2:45<br>P7</th>
+                </tr>
+            </thead>
+            <tbody id="timetableBody">
+                <!-- Will be dynamically populated -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+    // Days of the week constant
+    const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+
+    // State Variables
+    let database = null; // Full timetable_data.json
+    let instances = {}; // inst_id -> instance details
+    let originalAssignments = {}; // Backup of assignments for resetting
+    let currentAssignments = {}; // Active working assignments state
+    let pendingMoves = []; // List of changes made in this session
+
+    // Occupancy indexes for validation
+    // key: slot_id -> list of instance_ids or inst_id
+    let sectionOccupancy = {};
+    let facultyOccupancy = {};
+    let roomOccupancy = {};
+
+
+
+    // Load timetable data
+    document.addEventListener("DOMContentLoaded", () => {
+        fetch("timetable_data.json?t=" + new Date().getTime())
+            .then(res => res.json())
+            .then(data => {
+                database = data;
+                initDatabase();
+                populateSectionSelector();
+            })
+            .catch(err => {
+                showToast("Failed to load timetable database.", "error");
+                console.error("Database load error:", err);
+            });
+
+        // Bind events
+        document.getElementById("sectionSelector").addEventListener("change", (e) => {
+            renderTimetable(e.target.value);
+        });
+
+        document.getElementById("saveBtn").addEventListener("click", saveRescheduledTimetable);
+        document.getElementById("resetBtn").addEventListener("click", resetReschedules);
+    });
+
+    // Reconstruct event instances from section grid data
+    function initDatabase() {
+        instances = {};
+        
+        // Scan all sections to gather scheduled instances
+        for (let secId in database.sections) {
+            let grid = database.sections[secId].dto.grid_data;
+            for (let slotStr in grid) {
+                let slot = parseInt(slotStr);
+                let evts = grid[slotStr];
+                for (let ev of evts) {
+                    if (!ev || !ev.event_id) continue;
+                    let id = ev.event_id;
+                    if (!instances[id]) {
+                        instances[id] = {
+                            id: id,
+                            slots: [],
+                            room_id: ev.room_assigned,
+                            course_code: ev.course_code,
+                            course_name: ev.course_name,
+                            instructors: [],
+                            cohorts: [],
+                            is_elective: ev.is_elective || false
+                        };
+                    }
+                    if (!instances[id].slots.includes(slot)) {
+                        instances[id].slots.push(slot);
+                    }
+                    // Accumulate cohorts and instructors
+                    if (ev.cohorts) {
+                        ev.cohorts.forEach(c => {
+                            if (!instances[id].cohorts.includes(c)) {
+                                instances[id].cohorts.push(c);
+                            }
+                        });
+                    } else if (!instances[id].cohorts.includes(secId)) {
+                        instances[id].cohorts.push(secId);
+                    }
+                    if (ev.instructors) {
+                        ev.instructors.forEach(f => {
+                            if (!instances[id].instructors.includes(f)) {
+                                instances[id].instructors.push(f);
+                            }
+                        });
+                    }
+                }
+            }
+        }
+
+        // Sort slot arrays and calculate start_slot and duration
+        for (let id in instances) {
+            let inst = instances[id];
+            inst.slots.sort((a, b) => a - b);
+            inst.start_slot = inst.slots[0];
+            inst.duration = inst.slots.length;
+            
+            // Backup original assignments
+            originalAssignments[id] = {
+                start_slot: inst.start_slot,
+                end_slot: inst.start_slot + inst.duration,
+                room_id: inst.room_id
+            };
+        }
+
+        // Clone to current assignments
+        currentAssignments = JSON.parse(JSON.stringify(originalAssignments));
+        
+        // Build initial occupancy maps
+        rebuildOccupancyMaps();
+
+        // Print initial conflicts to console
+        console.log("=== Initial conflicts detected by editor ===");
+        let conflictCount = 0;
+        for (let id in instances) {
+            let assign = currentAssignments[id];
+            if (assign) {
+                let conflicts = checkConflictsForCard(id, assign.start_slot);
+                if (conflicts.length > 0) {
+                    console.log(`Instance ${id} at slot ${assign.start_slot} has conflicts:`, conflicts);
+                    conflictCount++;
+                }
+            }
+        }
+        console.log(`Total conflict-heavy instances: ${conflictCount}`);
+    }
+
+    // Build indexing lists for section, faculty, and room check validations
+    function rebuildOccupancyMaps() {
+        sectionOccupancy = {};
+        facultyOccupancy = {};
+        roomOccupancy = {};
+
+        for (let id in instances) {
+            let inst = instances[id];
+            let assign = currentAssignments[id];
+            if (!assign) continue;
+
+            let start = assign.start_slot;
+            let dur = inst.duration;
+
+            for (let s = start; s < start + dur; s++) {
+                // Section indexing
+                inst.cohorts.forEach(c => {
+                    if (!sectionOccupancy[c]) sectionOccupancy[c] = {};
+                    if (!sectionOccupancy[c][s]) sectionOccupancy[c][s] = [];
+                    sectionOccupancy[c][s].push(id);
+                });
+
+                // Faculty indexing
+                inst.instructors.forEach(f => {
+                    if (!facultyOccupancy[f]) facultyOccupancy[f] = {};
+                    if (!facultyOccupancy[f][s]) facultyOccupancy[f][s] = [];
+                    facultyOccupancy[f][s].push(id);
+                });
+
+                // Room indexing
+                let r = assign.room_id;
+                if (r) {
+                    if (!roomOccupancy[r]) roomOccupancy[r] = {};
+                    if (!roomOccupancy[r][s]) roomOccupancy[r][s] = [];
+                    roomOccupancy[r][s].push(id);
+                }
+            }
+        }
+    }
+
+    function populateSectionSelector() {
+        let selector = document.getElementById("sectionSelector");
+        selector.innerHTML = '<option value="">-- Choose a Section --</option>';
+
+        // Sort sections alphabetically
+        let sortedKeys = Object.keys(database.sections).sort();
+        sortedKeys.forEach(secId => {
+            let label = database.sections[secId].label || secId;
+            let opt = document.createElement("option");
+            opt.value = secId;
+            opt.textContent = label;
+            selector.appendChild(opt);
+        });
+    }
+
+    // Render the grid for the selected section
+    function renderTimetable(secId) {
+        let tbody = document.getElementById("timetableBody");
+        tbody.innerHTML = "";
+
+        if (!secId) {
+            document.getElementById("gridTitle").textContent = "Select a cohort from the left to edit";
+            document.getElementById("infoHomeRoom").textContent = "-";
+            document.getElementById("infoHours").textContent = "-";
+            return;
+        }
+
+        let section = database.sections[secId];
+        document.getElementById("gridTitle").textContent = section.label;
+        document.getElementById("infoHomeRoom").textContent = section.home_room || "N/A";
+        document.getElementById("infoHours").textContent = `${section.dto.total_active_periods} hours/week`;
+
+        // Render Monday-Friday rows
+        for (let d = 0; d < 5; d++) {
+            let tr = document.createElement("tr");
+            
+            // Day label cell
+            let tdDay = document.createElement("td");
+            tdDay.className = "day-label";
+            tdDay.textContent = DAYS[d].substring(0, 3).toUpperCase();
+            tr.appendChild(tdDay);
+
+            // Period cells: 8 periods per day
+            for (let p = 0; p < 8; p++) {
+                // Check if break column fits here
+                if (p === 2) {
+                    // P1, P2 are rendered, now render Break column on Monday row (using rowspan=5)
+                    if (d === 0) {
+                        let tdBreak = document.createElement("td");
+                        tdBreak.className = "day-label";
+                        tdBreak.rowSpan = 5;
+                        tdBreak.style.width = "40px";
+                        tdBreak.style.fontSize = "10px";
+                        tdBreak.style.letterSpacing = "2px";
+                        tdBreak.style.writingMode = "vertical-lr";
+                        tdBreak.style.transform = "rotate(180deg)";
+                        tdBreak.textContent = "BREAK";
+                        tr.appendChild(tdBreak);
+                    }
+                }
+
+                // If lunch slot (index 4)
+                if (p === 4) {
+                    // Lunch breaks are blocked and cannot accept drag events
+                    if (d === 0) {
+                        let tdLunch = document.createElement("td");
+                        tdLunch.className = "day-label";
+                        tdLunch.rowSpan = 5;
+                        tdLunch.style.width = "45px";
+                        tdLunch.style.fontSize = "10px";
+                        tdLunch.style.letterSpacing = "3px";
+                        tdLunch.style.writingMode = "vertical-lr";
+                        tdLunch.style.transform = "rotate(180deg)";
+                        tdLunch.textContent = "LUNCH BREAK";
+                        tr.appendChild(tdLunch);
+                    }
+                    continue; // Skip standard cell rendering for lunch
+                }
+
+                let slotId = d * 8 + p;
+                let td = document.createElement("td");
+                td.className = "grid-cell";
+                td.dataset.slotId = slotId;
+
+                // Handle drag and drop listeners on drop targets
+                td.addEventListener("dragover", handleDragOver);
+                td.addEventListener("dragleave", handleDragLeave);
+                td.addEventListener("drop", handleDrop);
+
+                // Find if an event is scheduled here for this section
+                let cellEvents = getSectionEventsAtSlot(secId, slotId);
+                
+                if (cellEvents.length > 0) {
+                    let container = document.createElement("div");
+                    container.style.display = "flex";
+                    container.style.flexDirection = "column";
+                    container.style.gap = "4px";
+                    container.style.height = "100%";
+                    
+                    cellEvents.forEach(instId => {
+                        let card = createClassCard(instId);
+                        container.appendChild(card);
+                    });
+                    
+                    td.appendChild(container);
+                } else {
+                    td.appendChild(createFreeCell());
+                }
+
+                tr.appendChild(td);
+            }
+            tbody.appendChild(tr);
+        }
+        updateSaveButtonState();
+    }
+
+    function getSectionEventsAtSlot(secId, slotId) {
+        return (sectionOccupancy[secId] && sectionOccupancy[secId][slotId]) || [];
+    }
+
+    function createFreeCell() {
+        let div = document.createElement("div");
+        div.className = "cell-free";
+        div.textContent = "FREE";
+        return div;
+    }
+
+    // Generate color class based on subject code/type
+    function getColorClass(inst) {
+        let code = inst.course_code.toUpperCase();
+        let name = inst.course_name.toLowerCase();
+
+        let keywords = ['library', 'seminar', 'project', 'placement', 'career', 'guidance', 'connect', 'reasoning', 'skill', 'ethics', 'art', 'nss', 'ncc', 'yoga'];
+        if (keywords.some(kw => name.includes(kw) || code.includes(kw.toUpperCase()))) {
+            return "color-namesake";
+        }
+        if (code.endsWith("J") || name.includes("joint") || name.includes("j-")) {
+            return "color-joint";
+        }
+        if (code.endsWith("P") || name.includes("lab") || name.includes("practice")) {
+            return "color-lab";
+        }
+        return "color-theory";
+    }
+
+    function createClassCard(instId) {
+        let inst = instances[instId];
+        let assign = currentAssignments[instId];
+
+        let card = document.createElement("div");
+        card.className = "class-card " + getColorClass(inst);
+        card.draggable = true;
+        card.dataset.instId = instId;
+
+        // Visual conflict marking
+        let conflicts = checkConflictsForCard(instId, assign.start_slot);
+        if (conflicts.length > 0) {
+            card.classList.add("has-conflict");
+            card.style.border = "2px solid var(--danger)";
+            
+            let popover = document.createElement("div");
+            popover.className = "conflict-popover";
+            popover.innerHTML = "<strong>Schedule Conflict Alert:</strong><br>" + conflicts.join("<br>");
+            card.appendChild(popover);
+        }
+
+        // Card Header (Code & conflict indicator)
+        let header = document.createElement("div");
+        header.className = "card-code";
+        header.innerHTML = `<span>${inst.course_code}</span>`;
+        if (conflicts.length > 0) {
+            header.innerHTML += `<span class="conflict-badge">CONFLICT</span>`;
+        }
+        card.appendChild(header);
+
+        // Card Title (Name)
+        let name = document.createElement("div");
+        name.className = "card-name";
+        name.textContent = inst.course_name;
+        card.appendChild(name);
+
+        // Card Footer (Instructors & Room)
+        let footer = document.createElement("div");
+        footer.className = "card-footer";
+        
+        let instrText = inst.instructors.map(i => {
+            // Trim TBD placeholders to be readable
+            if (i.startsWith("TBD_")) {
+                let parts = i.split("_");
+                return parts[1] || "TBD";
+            }
+            return i;
+        }).join(", ");
+        
+        let instr = document.createElement("span");
+        instr.textContent = instrText;
+        instr.style.maxWidth = "70%";
+        instr.style.overflow = "hidden";
+        instr.style.textOverflow = "ellipsis";
+        instr.style.whiteSpace = "nowrap";
+        footer.appendChild(instr);
+
+        let room = document.createElement("span");
+        room.className = "card-room";
+        room.textContent = (assign.room_id || "No Room").replace("_Y4", "");
+        footer.appendChild(room);
+
+        card.appendChild(footer);
+
+        // Drag events listeners
+        card.addEventListener("dragstart", handleDragStart);
+        card.addEventListener("dragend", handleDragEnd);
+
+        return card;
+    }
+
+    // Drag Start
+    function handleDragStart(e) {
+        e.dataTransfer.setData("text/plain", e.target.dataset.instId);
+        e.target.classList.add("dragging");
+        
+        // Hide card preview while dragging
+        setTimeout(() => {
+            e.target.style.visibility = "hidden";
+        }, 0);
+    }
+
+    // Drag End
+    function handleDragEnd(e) {
+        e.target.classList.remove("dragging");
+        e.target.style.visibility = "visible";
+    }
+
+    // Drag Over Drop Target
+    function handleDragOver(e) {
+        e.preventDefault();
+        
+        let cell = e.currentTarget;
+        let slotId = parseInt(cell.dataset.slotId);
+        
+        // Find what card is being dragged
+        let draggingCard = document.querySelector(".class-card.dragging");
+        if (!draggingCard) return;
+        
+        let instId = draggingCard.dataset.instId;
+        
+        // Run collision check
+        let { hardErrors, warnings } = checkMoveConflicts(instId, slotId);
+        
+        if (hardErrors.length === 0) {
+            cell.classList.add("drag-over-valid");
+            cell.classList.remove("drag-over-invalid");
+        } else {
+            cell.classList.add("drag-over-invalid");
+            cell.classList.remove("drag-over-valid");
+        }
+    }
+
+    // Drag Leave
+    function handleDragLeave(e) {
+        e.currentTarget.classList.remove("drag-over-valid", "drag-over-invalid");
+    }
+
+    // Drop Action
+    function handleDrop(e) {
+        e.preventDefault();
+        let cell = e.currentTarget;
+        cell.classList.remove("drag-over-valid", "drag-over-invalid");
+
+        let instId = e.dataTransfer.getData("text/plain");
+        let slotId = parseInt(cell.dataset.slotId);
+
+        let { hardErrors, warnings } = checkMoveConflicts(instId, slotId);
+        
+        if (hardErrors.length > 0) {
+            showToast("Cannot reschedule here:<br>" + hardErrors.join("<br>"), "error");
+            return;
+        }
+
+        if (warnings.length > 0) {
+            // Try full cascading global resolution first
+            let result = cascadeResolveGlobal(instId, slotId);
+            if (result) {
+                // Commit cascade result
+                let { workingAssignments, allMoves } = result;
+                for (let id in workingAssignments) {
+                    currentAssignments[id] = workingAssignments[id];
+                }
+                // Log net changes (vs originalAssignments baseline)
+                let loggedIds = new Set();
+                for (let { id, newSlot } of allMoves) {
+                    if (loggedIds.has(id)) continue;
+                    loggedIds.add(id);
+                    let orig = originalAssignments[id].start_slot;
+                    if (newSlot !== orig) logMove(id, orig, newSlot);
+                }
+                rebuildOccupancyMaps();
+                renderTimetable(document.getElementById("sectionSelector").value);
+                updateSaveButtonState();
+                let primaryInst = instances[instId];
+                let dayName = DAYS[Math.floor(slotId / 8)];
+                let pNum = (slotId % 8) + 1;
+                let movedCount = new Set(allMoves.map(m => m.id)).size - getRelatedInstances(instId).length;
+                showToast(
+                    `✨ Cascade resolved: <strong>${primaryInst.course_code}</strong> → ${dayName} P${pNum}` +
+                    (movedCount > 0 ? `<br>Auto-relocated <strong>${movedCount}</strong> conflicting class(es) globally.` : ""),
+                    "success"
+                );
+                return;
+            }
+
+            // Cascade failed — try simple single-swap fallback
+            let vacatingSlot = currentAssignments[instId].start_slot;
+            let swapped = tryAutoResolveConflicts(instId, slotId, vacatingSlot);
+            if (swapped) return;
+        }
+
+        // No conflicts, or all resolution paths failed — plain move with soft badge
+        applyMove(instId, slotId);
+    }
+
+    // Transitively find all related parallel electives and joint classes
+    function getRelatedInstances(startInstId) {
+        let queue = [startInstId];
+        let related = [startInstId];
+        let startInst = instances[startInstId];
+        let originalStartSlot = originalAssignments[startInstId].start_slot;
+        let originalStartDay = Math.floor(originalStartSlot / 8);
+        let originalStartPeriod = originalStartSlot % 8;
+
+        while (queue.length > 0) {
+            let currentId = queue.shift();
+            let currentInst = instances[currentId];
+            let currentOrigSlot = originalAssignments[currentId].start_slot;
+            let currentOrigDay = Math.floor(currentOrigSlot / 8);
+            let currentOrigPeriod = currentOrigSlot % 8;
+            
+            for (let otherId in instances) {
+                if (related.includes(otherId)) continue;
+                let other = instances[otherId];
+                let otherOrigSlot = originalAssignments[otherId].start_slot;
+                let otherOrigDay = Math.floor(otherOrigSlot / 8);
+                let otherOrigPeriod = otherOrigSlot % 8;
+                
+                // Only sync if they were originally scheduled at the exact same slot day/period
+                let isSameOrigTime = (otherOrigDay === currentOrigDay && otherOrigPeriod === currentOrigPeriod);
+                
+                if (isSameOrigTime) {
+                    let isSameCourse = (other.course_code === currentInst.course_code);
+                    
+                    let isParallelElective = false;
+                    if (currentId.startsWith("inst_elective_evt_") && otherId.startsWith("inst_elective_evt_")) {
+                        let shareCohort = currentInst.cohorts.some(c => other.cohorts.includes(c));
+                        if (shareCohort) {
+                            isParallelElective = true;
+                        }
+                    }
+                    
+                    let isLCA = currentInst.course_code.startsWith("26LCA") && other.course_code.startsWith("26LCA");
+                    
+                    if (isSameCourse || isParallelElective || isLCA) {
+                        related.push(otherId);
+                        queue.push(otherId);
+                    }
+                }
+            }
+        }
+        return related;
+    }
+
+    // Check if moving event instance to target slot creates any scheduling conflict
+    function checkMoveConflicts(instId, targetStartSlot) {
+        let inst = instances[instId];
+        let dur = inst.duration;
+        let hardErrors = [];
+        let warnings = [];
+
+        // 1. Check day boundary: All periods must belong to the same day
+        let targetDay = Math.floor(targetStartSlot / 8);
+        for (let s = targetStartSlot; s < targetStartSlot + dur; s++) {
+            if (Math.floor(s / 8) !== targetDay) {
+                hardErrors.push("Reschedule crosses day boundaries.");
+                return { hardErrors, warnings }; // Terminate early
+            }
+        }
+
+        // 2. Check Lunch break (Period index 4)
+        for (let s = targetStartSlot; s < targetStartSlot + dur; s++) {
+            if (s % 8 === 4) {
+                hardErrors.push("Reschedule overlaps with the blocked Lunch Period.");
+                return { hardErrors, warnings };
+            }
+        }
+
+        // 2b. Check Morning break (between Period index 1 and 2)
+        let startPeriod = targetStartSlot % 8;
+        if (startPeriod <= 1 && startPeriod + dur - 1 >= 2) {
+            hardErrors.push("Reschedule crosses the morning break. Lab/workshop periods must be scheduled together continuously.");
+            return { hardErrors, warnings };
+        }
+
+        // 3. Resource collision audit (warnings)
+        for (let s = targetStartSlot; s < targetStartSlot + dur; s++) {
+            // A. Cohort Double Booking Checks
+            inst.cohorts.forEach(c => {
+                let busy = sectionOccupancy[c] && sectionOccupancy[c][s];
+                if (busy) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            if (isCohortCollision(instId, otherId)) {
+                                let other = instances[otherId];
+                                warnings.push(`Section ${c} is already scheduled for ${other.course_code} (${other.course_name}) [Conflict: ${inst.course_code} vs ${other.course_code}].`);
+                            }
+                        }
+                    });
+                }
+            });
+
+            // B. Faculty Double Booking Checks
+            inst.instructors.forEach(f => {
+                let busy = facultyOccupancy[f] && facultyOccupancy[f][s];
+                if (busy) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            let other = instances[otherId];
+                            warnings.push(`Instructor ${f} is already teaching ${other.course_code} for ${other.cohorts.join(', ')} [Conflict: ${inst.course_code} vs ${other.course_code}].`);
+                        }
+                    });
+                }
+            });
+
+            // C. Room Double Booking Checks
+            let r = currentAssignments[instId].room_id;
+            if (r) {
+                let busy = roomOccupancy[r] && roomOccupancy[r][s];
+                if (busy) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            let other = instances[otherId];
+                            warnings.push(`Room ${r.replace("_Y4", "")} is already occupied by ${other.course_code} for Section ${other.cohorts.join(', ')} [Conflict: ${inst.course_code} vs ${other.course_code}].`);
+                        }
+                    });
+                }
+            }
+        }
+
+        return { hardErrors, warnings };
+    }
+
+    // Check conflicts for cards currently sitting in the grid
+    function checkConflictsForCard(instId, startSlot) {
+        let inst = instances[instId];
+        let dur = inst.duration;
+        let conflicts = [];
+
+        for (let s = startSlot; s < startSlot + dur; s++) {
+            // Check Cohorts
+            inst.cohorts.forEach(c => {
+                let busy = sectionOccupancy[c] && sectionOccupancy[c][s];
+                if (busy && busy.length > 1) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            if (isCohortCollision(instId, otherId)) {
+                                let other = instances[otherId];
+                                conflicts.push(`Cohort ${c} double booked: ${inst.course_code} vs ${other.course_code}`);
+                            }
+                        }
+                    });
+                }
+            });
+
+            // Check Faculty
+            inst.instructors.forEach(f => {
+                let busy = facultyOccupancy[f] && facultyOccupancy[f][s];
+                if (busy && busy.length > 1) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            let other = instances[otherId];
+                            conflicts.push(`Faculty ${f} double booked: ${inst.course_code} vs ${other.course_code}`);
+                        }
+                    });
+                }
+            });
+
+            // Check Room
+            let r = currentAssignments[instId].room_id;
+            if (r) {
+                let busy = roomOccupancy[r] && roomOccupancy[r][s];
+                if (busy && busy.length > 1) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            let other = instances[otherId];
+                            conflicts.push(`Room ${r.replace("_Y4", "")} double booked: ${inst.course_code} vs ${other.course_code}`);
+                        }
+                    });
+                }
+            }
+        }
+
+        return conflicts;
+    }
+
+    // Collect all instance IDs that are blocking the move to targetSlot for instId
+    function getConflictingInstances(instId, targetStartSlot) {
+        let inst = instances[instId];
+        let dur = inst.duration;
+        let blockers = new Set();
+
+        for (let s = targetStartSlot; s < targetStartSlot + dur; s++) {
+            // Cohort blockers
+            inst.cohorts.forEach(c => {
+                let busy = sectionOccupancy[c] && sectionOccupancy[c][s];
+                if (busy) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) {
+                            if (isCohortCollision(instId, otherId)) {
+                                blockers.add(otherId);
+                            }
+                        }
+                    });
+                }
+            });
+
+            // Faculty blockers
+            inst.instructors.forEach(f => {
+                let busy = facultyOccupancy[f] && facultyOccupancy[f][s];
+                if (busy) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) blockers.add(otherId);
+                    });
+                }
+            });
+
+            // Room blockers
+            let r = currentAssignments[instId].room_id;
+            if (r) {
+                let busy = roomOccupancy[r] && roomOccupancy[r][s];
+                if (busy) {
+                    busy.forEach(otherId => {
+                        if (otherId !== instId) blockers.add(otherId);
+                    });
+                }
+            }
+        }
+
+        return [...blockers];
+    }
+
+    // Attempt to auto-resolve conflicts by swapping blocker groups into the vacated slot
+    // Returns true if resolution succeeded and all moves were applied, false otherwise
+    function tryAutoResolveConflicts(primaryInstId, targetSlot, vacatedSlot) {
+        let blockers = getConflictingInstances(primaryInstId, targetSlot);
+        if (blockers.length === 0) return false;
+
+        // Collect all blocker-related groups (each blocker may be part of a synced group)
+        let blockerGroups = [];
+        let seenBlockers = new Set();
+        for (let blockerId of blockers) {
+            if (seenBlockers.has(blockerId)) continue;
+            let group = getRelatedInstances(blockerId);
+            group.forEach(id => seenBlockers.add(id));
+            blockerGroups.push({ lead: blockerId, group });
+        }
+
+        // Check: can all blocker groups move to the vacated slot without hard errors?
+        let primaryGroup = getRelatedInstances(primaryInstId);
+        for (let { group } of blockerGroups) {
+            for (let id of group) {
+                // Skip members that are also in the primary group (they're already moving)
+                if (primaryGroup.includes(id)) continue;
+                let { hardErrors } = checkMoveConflicts(id, vacatedSlot);
+                if (hardErrors.length > 0) {
+                    // Cannot auto-resolve cleanly — fall back to soft-drop with badges
+                    return false;
+                }
+            }
+        }
+
+        // --- All checks passed. Apply the swap atomically. ---
+
+        // 1. Apply primary move
+        let primaryOldSlot = currentAssignments[primaryInstId].start_slot;
+        primaryGroup.forEach(id => {
+            currentAssignments[id].start_slot = targetSlot;
+            currentAssignments[id].end_slot = targetSlot + instances[id].duration;
+            logMove(id, primaryOldSlot, targetSlot);
+        });
+
+        // 2. Apply blocker group(s) swap to vacated slot
+        let swappedCodes = [];
+        for (let { lead, group } of blockerGroups) {
+            let leadInst = instances[lead];
+            let blockerOldSlot = currentAssignments[lead].start_slot;
+            group.forEach(id => {
+                if (primaryGroup.includes(id)) return; // already moved
+                currentAssignments[id].start_slot = vacatedSlot;
+                currentAssignments[id].end_slot = vacatedSlot + instances[id].duration;
+                logMove(id, blockerOldSlot, vacatedSlot);
+            });
+            swappedCodes.push(leadInst.course_code);
+        }
+
+        // 3. Rebuild maps and re-render
+        rebuildOccupancyMaps();
+        renderTimetable(document.getElementById("sectionSelector").value);
+        updateSaveButtonState();
+
+        let primaryInst = instances[primaryInstId];
+        let dayName = DAYS[Math.floor(targetSlot / 8)];
+        let pNum = (targetSlot % 8) + 1;
+        let vacDay = DAYS[Math.floor(vacatedSlot / 8)];
+        let vacP = (vacatedSlot % 8) + 1;
+        showToast(
+            `✨ Auto-resolved: <strong>${primaryInst.course_code}</strong> → ${dayName} P${pNum}<br>` +
+            `Swapped: <strong>${swappedCodes.join(", ")}</strong> → ${vacDay} P${vacP}`,
+            "success"
+        );
+
+        return true;
+    }
+
+    // ─────────────────────────────────────────────────────────────────────────
+    // GLOBAL CASCADE RESOLVER
+    // Works on a deep-copy of assignments so the real state is never touched
+    // until the full cascade converges cleanly.
+    // ─────────────────────────────────────────────────────────────────────────
+
+    /** Build fresh occupancy index from any assignments object */
+    function buildOccupancyFromAssignments(assignments) {
+        let so = {}, fo = {}, ro = {};
+        for (let id in instances) {
+            let inst = instances[id];
+            let assign = assignments[id];
+            if (!assign) continue;
+            let start = assign.start_slot;
+            if (start < 0) continue; // sentinel for "temporarily removed"
+            let dur = inst.duration;
+            for (let s = start; s < start + dur; s++) {
+                inst.cohorts.forEach(c => {
+                    if (!so[c]) so[c] = {};
+                    if (!so[c][s]) so[c][s] = [];
+                    so[c][s].push(id);
+                });
+                inst.instructors.forEach(f => {
+                    if (!fo[f]) fo[f] = {};
+                    if (!fo[f][s]) fo[f][s] = [];
+                    fo[f][s].push(id);
+                });
+                let r = assign.room_id;
+                if (r) {
+                    if (!ro[r]) ro[r] = {};
+                    if (!ro[r][s]) ro[r][s] = [];
+                    ro[r][s].push(id);
+                }
+            }
+        }
+        return { so, fo, ro };
+    }
+
+    /** IDs of events conflicting with instId at slot in the given working state.
+     *  excludeIds: Set of IDs to ignore (e.g. own group members moving together). */
+    function getConflictsInState(instId, slot, assignments, occ, excludeIds = new Set()) {
+        let inst = instances[instId];
+        let dur = inst.duration;
+        let { so, fo, ro } = occ;
+        let blockers = new Set();
+
+        for (let s = slot; s < slot + dur; s++) {
+            inst.cohorts.forEach(c => {
+                ((so[c] || {})[s] || []).forEach(oid => {
+                    if (oid === instId || excludeIds.has(oid)) return;
+                    if (instId.startsWith("inst_elective_evt_") && oid.startsWith("inst_elective_evt_")) return;
+                    blockers.add(oid);
+                });
+            });
+            inst.instructors.forEach(f => {
+                ((fo[f] || {})[s] || []).forEach(oid => {
+                    if (oid !== instId && !excludeIds.has(oid)) blockers.add(oid);
+                });
+            });
+            let r = assignments[instId]?.room_id;
+            if (r) {
+                ((ro[r] || {})[s] || []).forEach(oid => {
+                    if (oid !== instId && !excludeIds.has(oid)) blockers.add(oid);
+                });
+            }
+        }
+        return [...blockers];
+    }
+
+    /** Find the first slot in the week where the group can sit without ANY conflict.
+     *  Temporarily removes the group from the working copy so they don't block themselves.
+     *  Returns the slot index or null. */
+    function findFreeSlotForGroup(group, preferredDay, assignments) {
+        let lead = group[0];
+        let inst = instances[lead];
+        let groupSet = new Set(group);
+
+        // Temporarily pull the group out so they don't self-conflict
+        let saved = {};
+        group.forEach(gid => {
+            saved[gid] = assignments[gid].start_slot;
+            assignments[gid] = { ...assignments[gid], start_slot: -1, end_slot: -1 };
+        });
+
+        let occ = buildOccupancyFromAssignments(assignments);
+
+        // Search order: preferred day first, then Monday–Friday
+        let dayOrder = [preferredDay];
+        for (let d = 0; d < 5; d++) { if (d !== preferredDay) dayOrder.push(d); }
+
+        let foundSlot = null;
+        outer:
+        for (let day of dayOrder) {
+            for (let period = 0; period < 8; period++) {
+                if (period === 4) continue; // lunch
+                let slot = day * 8 + period;
+                // Verify all duration slots stay in the same day and skip lunch and break
+                let startPeriod = slot % 8;
+                if (startPeriod <= 1 && startPeriod + inst.duration - 1 >= 2) {
+                    continue; // crosses morning break
+                }
+                let fits = true;
+                for (let s = slot; s < slot + inst.duration; s++) {
+                    if (Math.floor(s / 8) !== day || s % 8 === 4) { fits = false; break; }
+                }
+                if (!fits) continue;
+                if (getConflictsInState(lead, slot, assignments, occ, groupSet).length === 0) {
+                    foundSlot = slot;
+                    break outer;
+                }
+            }
+        }
+
+        // Restore group in working copy
+        group.forEach(gid => {
+            assignments[gid] = { ...assignments[gid], start_slot: saved[gid], end_slot: saved[gid] + instances[gid].duration };
+        });
+
+        return foundSlot;
+    }
+
+    /** Full backtracking cascade resolver.
+     *  Finds a sequence of displacements to schedule the primary group and resolve all resulting conflicts.
+     *  Returns { workingAssignments, allMoves } when it converges conflict-free, or null if it cannot. */
+    function cascadeResolveGlobal(primaryInstId, targetSlot) {
+        const MAX_NODES = 1000;
+        let nodeCount = 0;
+
+        let workingAssignments = JSON.parse(JSON.stringify(currentAssignments));
+        let pathAssignments = new Map(); // groupLeadId -> slot
+
+        // Precalculate groups for all instances
+        let instanceGroups = {};
+        for (let id in instances) {
+            if (!instanceGroups[id]) {
+                let grp = getRelatedInstances(id);
+                grp.forEach(mId => {
+                    instanceGroups[mId] = grp;
+                });
+            }
+        }
+
+        // Helper to check if a slot is valid (no day overflow, no lunch, no break crossing)
+        function isValidSlot(instId, slot) {
+            let dur = instances[instId].duration;
+            let day = Math.floor(slot / 8);
+            let startPeriod = slot % 8;
+            if (startPeriod <= 1 && startPeriod + dur - 1 >= 2) {
+                return false; // crosses morning break
+            }
+            for (let s = slot; s < slot + dur; s++) {
+                if (Math.floor(s / 8) !== day || s % 8 === 4) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        // Helper to get all groups that conflict with `group` at `slot`
+        function getGroupConflicts(group, slot, currentAssigns) {
+            let groupSet = new Set(group);
+            let conflicts = new Set();
+
+            // Temporarily set start slots for this group
+            let savedSlots = {};
+            group.forEach(gid => {
+                savedSlots[gid] = currentAssigns[gid].start_slot;
+                currentAssigns[gid].start_slot = slot;
+                currentAssigns[gid].end_slot = slot + instances[gid].duration;
+            });
+
+            let occ = buildOccupancyFromAssignments(currentAssigns);
+
+            for (let memberId of group) {
+                let dur = instances[memberId].duration;
+                for (let s = slot; s < slot + dur; s++) {
+                    // Check cohort overlap
+                    instances[memberId].cohorts.forEach(c => {
+                        let busy = (occ.so[c] || {})[s] || [];
+                        busy.forEach(oid => {
+                            if (groupSet.has(oid)) return;
+                            if (isCohortCollision(memberId, oid)) {
+                                conflicts.add(oid);
+                            }
+                        });
+                    });
+
+                    // Check faculty overlap
+                    instances[memberId].instructors.forEach(f => {
+                        let busy = (occ.fo[f] || {})[s] || [];
+                        busy.forEach(oid => {
+                            if (!groupSet.has(oid)) conflicts.add(oid);
+                        });
+                    });
+
+                    // Check room overlap
+                    let r = currentAssigns[memberId]?.room_id;
+                    if (r) {
+                        let busy = (occ.ro[r] || {})[s] || [];
+                        busy.forEach(oid => {
+                            if (!groupSet.has(oid)) conflicts.add(oid);
+                        });
+                    }
+                }
+            }
+
+            // Restore slots
+            group.forEach(gid => {
+                currentAssigns[gid].start_slot = savedSlots[gid];
+                currentAssigns[gid].end_slot = savedSlots[gid] + instances[gid].duration;
+            });
+
+            // Map conflicting instances to their group leads
+            let conflictLeads = new Set();
+            conflicts.forEach(oid => {
+                let g = instanceGroups[oid];
+                if (g && g.length > 0) {
+                    conflictLeads.add(g[0]);
+                }
+            });
+
+            return Array.from(conflictLeads).map(lead => instanceGroups[lead]);
+        }
+
+        // Backtracking DFS
+        function backtrack(pending) {
+            nodeCount++;
+            if (nodeCount > MAX_NODES) return false;
+
+            if (pending.length === 0) {
+                return true; // Resolved all pending conflicts!
+            }
+
+            // Pick the next group to reschedule
+            let currentGroup = pending[0];
+            let leadId = currentGroup[0];
+            let duration = instances[leadId].duration;
+            let currentOldSlot = currentAssignments[leadId].start_slot;
+            let originalSlot = originalAssignments[leadId].start_slot;
+
+            // Generate candidates
+            let candidates = [];
+            for (let slot = 0; slot < 40; slot++) {
+                if (!isValidSlot(leadId, slot)) continue;
+
+                // Avoid cyclic moves of the same group to the same slot in the path
+                if (pathAssignments.get(leadId) === slot) continue;
+
+                let conflicts = getGroupConflicts(currentGroup, slot, workingAssignments);
+                candidates.push({ slot, conflicts, conflictCount: conflicts.length });
+            }
+
+            // Sort candidates:
+            // 1. Fewer conflicts (min-conflicts)
+            // 2. Prefer original slot to minimize disruption
+            // 3. Prefer same day as currentOldSlot
+            let currentDay = Math.floor(currentOldSlot / 8);
+            candidates.sort((a, b) => {
+                if (a.conflictCount !== b.conflictCount) {
+                    return a.conflictCount - b.conflictCount;
+                }
+                if (a.slot === originalSlot) return -1;
+                if (b.slot === originalSlot) return 1;
+                let aDayDiff = Math.abs(Math.floor(a.slot / 8) - currentDay);
+                let bDayDiff = Math.abs(Math.floor(b.slot / 8) - currentDay);
+                return aDayDiff - bDayDiff;
+            });
+
+            for (let cand of candidates) {
+                // Apply placement temporarily
+                let saved = {};
+                currentGroup.forEach(gid => {
+                    saved[gid] = workingAssignments[gid].start_slot;
+                    workingAssignments[gid].start_slot = cand.slot;
+                    workingAssignments[gid].end_slot = cand.slot + instances[gid].duration;
+                });
+
+                pathAssignments.set(leadId, cand.slot);
+
+                // Build next pending list:
+                // Remove currentGroup, add the conflicts of this candidate
+                let nextPending = pending.slice(1);
+                cand.conflicts.forEach(confGrp => {
+                    let confLead = confGrp[0];
+                    if (!nextPending.some(g => g[0] === confLead) && confLead !== leadId) {
+                        nextPending.push(confGrp);
+                    }
+                });
+
+                if (backtrack(nextPending)) {
+                    return true;
+                }
+
+                // Backtrack
+                pathAssignments.delete(leadId);
+                currentGroup.forEach(gid => {
+                    workingAssignments[gid].start_slot = saved[gid];
+                    workingAssignments[gid].end_slot = saved[gid] + instances[gid].duration;
+                });
+            }
+
+            return false;
+        }
+
+        // Initialize: set primary group to target slot
+        let primaryGroup = instanceGroups[primaryInstId];
+        let primaryLead = primaryGroup[0];
+        
+        if (!isValidSlot(primaryLead, targetSlot)) {
+            return null; // Primary move crosses day boundary or lunch
+        }
+
+        let initialConflicts = getGroupConflicts(primaryGroup, targetSlot, workingAssignments);
+
+        // Apply primary move to workingAssignments
+        primaryGroup.forEach(gid => {
+            workingAssignments[gid].start_slot = targetSlot;
+            workingAssignments[gid].end_slot = targetSlot + instances[gid].duration;
+        });
+        pathAssignments.set(primaryLead, targetSlot);
+
+        // Run search
+        if (backtrack(initialConflicts)) {
+            // Success! Generate allMoves list
+            let allMoves = [];
+            for (let id in workingAssignments) {
+                let old = currentAssignments[id].start_slot;
+                let newSlot = workingAssignments[id].start_slot;
+                if (old !== newSlot) {
+                    allMoves.push({ id, oldSlot: old, newSlot });
+                }
+            }
+            return { workingAssignments, allMoves };
+        }
+
+        return null; // Fails to resolve
+    }
+
+    // Reschedule Event (including joint parallel classes synchronization)
+    // silent=true suppresses the final toast (used by auto-resolve internals)
+    function applyMove(instId, newStartSlot, silent = false) {
+        let inst = instances[instId];
+        let oldStart = currentAssignments[instId].start_slot;
+        
+        // Find all transitively related instances to move together
+        let relatedInstances = getRelatedInstances(instId);
+
+        // Validate conflicts for all related instances together
+        let allHardErrors = [];
+        let allWarnings = [];
+        relatedInstances.forEach(id => {
+            let { hardErrors, warnings } = checkMoveConflicts(id, newStartSlot);
+            allHardErrors = allHardErrors.concat(hardErrors);
+            allWarnings = allWarnings.concat(warnings);
+        });
+
+        if (allHardErrors.length > 0) {
+            showToast("Cannot reschedule due to hard errors in synchronized sections:<br>" + allHardErrors.join("<br>"), "error");
+            return;
+        }
+
+        if (!silent && allWarnings.length > 0) {
+            let uniqueWarnings = [...new Set(allWarnings)];
+            showToast("Rescheduled with conflicts:<br>" + uniqueWarnings.slice(0, 3).join("<br>") + (uniqueWarnings.length > 3 ? "<br>..." : ""), "warning");
+        }
+
+        // Apply move for all related instances
+        relatedInstances.forEach(id => {
+            let dur = instances[id].duration;
+            currentAssignments[id].start_slot = newStartSlot;
+            currentAssignments[id].end_slot = newStartSlot + dur;
+            
+            // Log pending change
+            logMove(id, oldStart, newStartSlot);
+        });
+
+        // Rebuild maps and render
+        rebuildOccupancyMaps();
+        renderTimetable(document.getElementById("sectionSelector").value);
+        updateSaveButtonState();
+        
+        if (!silent && allWarnings.length === 0) {
+            let dayName = DAYS[Math.floor(newStartSlot / 8)];
+            let pNum = (newStartSlot % 8) + 1;
+            showToast(`Rescheduled ${inst.course_code} to ${dayName} Period ${pNum} for all sections.`, "success");
+        }
+    }
+
+    function logMove(instId, oldStart, newStartSlot) {
+        let inst = instances[instId];
+        let oldDay = DAYS[Math.floor(oldStart / 8)];
+        let oldP = (oldStart % 8) + 1;
+        let newDay = DAYS[Math.floor(newStartSlot / 8)];
+        let newP = (newStartSlot % 8) + 1;
+
+        // Remove previous log for this instance if exists
+        pendingMoves = pendingMoves.filter(m => m.instId !== instId);
+
+        // Add new log
+        pendingMoves.push({
+            instId: instId,
+            course_code: inst.course_code,
+            text: `${inst.course_code}: rescheduled ${oldDay} P${oldP} → ${newDay} P${newP}`
+        });
+
+        renderPendingMoves();
+    }
+
+    function renderPendingMoves() {
+        let list = document.getElementById("changesList");
+        list.innerHTML = "";
+        
+        let box = document.getElementById("pendingBox");
+        if (pendingMoves.length > 0) {
+            box.classList.add("active");
+            pendingMoves.forEach(m => {
+                let li = document.createElement("li");
+                li.textContent = m.text;
+                list.appendChild(li);
+            });
+        } else {
+            box.classList.remove("active");
+        }
+    }
+
+    function countSectionConflicts(secId) {
+        if (!secId) return 0;
+        let count = 0;
+        let sectionInsts = new Set();
+        for (let slotId = 0; slotId < 40; slotId++) {
+            let evts = getSectionEventsAtSlot(secId, slotId);
+            evts.forEach(id => sectionInsts.add(id));
+        }
+        
+        sectionInsts.forEach(id => {
+            let assign = currentAssignments[id];
+            if (assign) {
+                let conflicts = checkConflictsForCard(id, assign.start_slot);
+                if (conflicts.length > 0) {
+                    count++;
+                }
+            }
+        });
+        return count;
+    }
+
+    function countTotalConflicts() {
+        let count = 0;
+        let counted = new Set(); // avoid double-counting both sides of same conflict pair
+        for (let id in instances) {
+            // Language electives are intentionally parallel (student picks one) — never a conflict
+            if (id.startsWith("inst_elective_evt_")) continue;
+            let assign = currentAssignments[id];
+            if (assign) {
+                let conflicts = checkConflictsForCard(id, assign.start_slot);
+                if (conflicts.length > 0 && !counted.has(id)) {
+                    count++;
+                    counted.add(id);
+                }
+            }
+        }
+        return count;
+    }
+
+    function updateSaveButtonState() {
+        let btn = document.getElementById("saveBtn");
+        let hasChanges = Object.keys(currentAssignments).some(id => {
+            return currentAssignments[id].start_slot !== originalAssignments[id].start_slot;
+        });
+        btn.disabled = !hasChanges;
+        
+        let status = document.getElementById("infoStatus");
+        let secId = document.getElementById("sectionSelector").value;
+        let secConflicts = countSectionConflicts(secId);
+        let totalConflicts = countTotalConflicts();
+        
+        let statusText = hasChanges ? `${pendingMoves.length} pending` : "Ready";
+        if (totalConflicts > 0) {
+            statusText += ` (${totalConflicts} conflicts)`;
+            status.style.color = "var(--danger)";
+        } else {
+            status.style.color = hasChanges ? "var(--warning)" : "var(--success)";
+        }
+        status.textContent = statusText;
+
+        // Update conflict row
+        let conflictRow = document.getElementById("conflictRow");
+        let infoConflicts = document.getElementById("infoConflicts");
+        if (conflictRow && infoConflicts) {
+            if (totalConflicts > 0) {
+                conflictRow.style.display = "flex";
+                infoConflicts.textContent = `${secConflicts} in section / ${totalConflicts} total`;
+            } else {
+                conflictRow.style.display = "none";
+            }
+        }
+    }
+
+    function resetReschedules() {
+        currentAssignments = JSON.parse(JSON.stringify(originalAssignments));
+        pendingMoves = [];
+        renderPendingMoves();
+        rebuildOccupancyMaps();
+        renderTimetable(document.getElementById("sectionSelector").value);
+        updateSaveButtonState();
+        showToast("All reschedules reset to baseline.", "warning");
+    }
+
+    // Attempt to save. If the pipeline returns conflicting instance IDs, auto-cascade
+    // to resolve them and retry (up to MAX_SAVE_RETRIES times).
+    async function saveRescheduledTimetable() {
+        const MAX_SAVE_RETRIES = 5;
+        let btn = document.getElementById("saveBtn");
+        btn.disabled = true;
+
+        for (let attempt = 1; attempt <= MAX_SAVE_RETRIES; attempt++) {
+            btn.textContent = attempt === 1 ? "⌛ Saving..." : `⌛ Fixing conflicts (attempt ${attempt})...`;
+
+            let response, data;
+            try {
+                response = await fetch("/api/save", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(currentAssignments)
+                });
+                data = await response.json();
+            } catch (err) {
+                showToast("Server communication error.", "error");
+                console.error("Save error:", err);
+                btn.disabled = false;
+                btn.textContent = "💾 Save Rescheduled Plan";
+                return;
+            }
+
+            if (data.status === "success") {
+                showToast("✅ Timetable saved and rebuilt throughout the system!", "success");
+                originalAssignments = JSON.parse(JSON.stringify(currentAssignments));
+                pendingMoves = [];
+                renderPendingMoves();
+                updateSaveButtonState();
+                setTimeout(() => window.location.reload(), 2000);
+                return;
+            }
+
+            // Pipeline rejected — check for structured conflict pair
+            let conflictIds = data.conflict_instances || [];
+            let conflictSlot = data.conflict_slot;
+
+            if (conflictIds.length === 2 && conflictSlot != null) {
+                let [instA, instB] = conflictIds;
+                // instB is in the conflicting slot — cascade-move it somewhere free
+                // Find a free slot for instB's group (cascade from instA's perspective at instB's slot)
+                let groupB = getRelatedInstances(instB);
+                let preferredDay = Math.floor(conflictSlot / 8);
+                let freeSlot = findFreeSlotForGroup(groupB, preferredDay, currentAssignments);
+
+                if (freeSlot !== null && freeSlot !== conflictSlot) {
+                    showToast(
+                        `⚙️ Pipeline conflict detected: auto-relocating <strong>${instances[instB]?.course_code || instB}</strong>…<br>Retrying save (${attempt}/${MAX_SAVE_RETRIES})`,
+                        "warning"
+                    );
+                    // Apply the displacement to currentAssignments
+                    groupB.forEach(gid => {
+                        let old = currentAssignments[gid].start_slot;
+                        currentAssignments[gid] = { ...currentAssignments[gid], start_slot: freeSlot, end_slot: freeSlot + instances[gid].duration };
+                        logMove(gid, old, freeSlot);
+                    });
+                    rebuildOccupancyMaps();
+                    renderTimetable(document.getElementById("sectionSelector").value);
+                    updateSaveButtonState();
+                    // Loop continues — next iteration will retry the save
+                } else {
+                    // Cannot find a free slot — surface the error
+                    showToast(`Save failed: pipeline collision on slot ${conflictSlot} and no free slot found.<br><small>${instA} vs ${instB}</small>`, "error");
+                    btn.disabled = false;
+                    btn.textContent = "💾 Save Rescheduled Plan";
+                    return;
+                }
+            } else {
+                // No structured conflict info — surface raw error
+                showToast("Save failed: " + data.message, "error");
+                btn.disabled = false;
+                btn.textContent = "💾 Save Rescheduled Plan";
+                return;
+            }
+        }
+
+        // Exhausted all retries
+        showToast(`Save failed after ${MAX_SAVE_RETRIES} auto-fix attempts. Please resolve conflicts manually.`, "error");
+        btn.disabled = false;
+        btn.textContent = "💾 Save Rescheduled Plan";
+    }
+
+    function showToast(message, type = "success") {
+        let container = document.getElementById("toastContainer");
+        let toast = document.createElement("div");
+        toast.className = `toast ${type}`;
+        
+        let icon = "🔔";
+        if (type === "success") icon = "✅";
+        if (type === "error") icon = "❌";
+        if (type === "warning") icon = "⚠️";
+        
+        toast.innerHTML = `<span>${icon}</span> <div>${message}</div>`;
+        container.appendChild(toast);
+
+        setTimeout(() => {
+            toast.classList.add("fade-out");
+            toast.addEventListener("animationend", () => {
+                toast.remove();
+            });
+        }, 4000);
+    }
+</script>
+
+</body>
+</html>

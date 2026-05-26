@@ -1,0 +1,57 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 3,
+  "grid_data": {
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21CSE453T",
+        "course_name": "Speech Recognition",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21CSE453T",
+        "course_name": "Speech Recognition",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE453T",
+        "course_name": "Speech Recognition",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

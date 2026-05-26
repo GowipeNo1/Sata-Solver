@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRM University – SATA Timetable Hub</title>
+    <meta name="description" content="Quick access to the dashboard, editor, and workload setup for SRM University’s academic timetables.">
+    <!-- Modern Outfit font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: rgba(22, 27, 34, 0.8);
+            --border-color: rgba(48, 54, 61, 0.6);
+            --text-main: #c9d1d9;
+            --text-heading: #f0f6fc;
+            --primary: #58a6ff;
+            --accent: #6366f1;
+            --accent2: #22d3ee;
+            --green: #10b981;
+            --danger: #f85149;
+            --warning: #db6d28;
+            --radius: 12px;
+            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+        .hero {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 60%, #1a0533 100%);
+            padding: 56px 48px 40px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            animation: fadeDown 0.8s ease-out;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--accent2);
+            margin-bottom: 12px;
+        }
+        .hero p {
+            font-size: 1rem;
+            color: var(--text-heading);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 16px;
+            padding: 40px 48px;
+            animation: fadeUp 0.9s ease-out;
+        }
+        a.card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 24px;
+            text-decoration: none;
+            color: var(--text-heading);
+            font-weight: 600;
+            transition: background .2s, border-color .2s, transform .1s;
+            backdrop-filter: blur(8px);
+        }
+        a.card:hover {
+            background: #263349;
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 20px;
+            font-size: .85rem;
+            color: var(--text-main);
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>🗓️ SATA Timetable Hub</h1>
+        <p>Quick access to the dashboard, editor, and workload setup for SRM University’s academic timetables.</p>
+    </header>
+    <section class="card-grid">
+        <a class="card" href="index.html">
+            <div class="card-icon">📊</div>
+            Dashboard
+        </a>
+        <a class="card" href="editor.html">
+            <div class="card-icon">🛠️</div>
+            Timetable Editor
+        </a>
+        <a class="card" href="setup.html">
+            <div class="card-icon">⚙️</div>
+            Workload Setup
+        </a>
+        <a class="card" href="sections/index.html">
+            <div class="card-icon">📁</div>
+            Section Profiles
+        </a>
+        <a class="card" href="rooms/index.html">
+            <div class="card-icon">🏫</div>
+            Room Directory
+        </a>
+    </section>
+    <footer>
+        © SRM University – SATA Scheduler&nbsp;|&nbsp;Designed with modern glass‑morphism aesthetics
+    </footer>
+</body>
+</html>

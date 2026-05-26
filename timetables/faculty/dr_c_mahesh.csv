@@ -1,0 +1,8 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,2,21CSE548T,"Spatial and Temporal Computing",BW208,"Dr. C. Mahesh",NO,NO
+Monday,4,21CSC201J,"Data Structures and Algorithms",CW102,"Dr. C. Mahesh",NO,NO
+Tuesday,3,21CSC201J,"Data Structures and Algorithms",BW304,"Dr. C. Mahesh",NO,NO
+Tuesday,7,21CSE548T,"Spatial and Temporal Computing",BW208,"Dr. C. Mahesh",NO,NO
+Thursday,1,21CSC201J,"Data Structures and Algorithms",DW304,"Dr. C. Mahesh",NO,NO
+Thursday,2,21CSE548T,"Spatial and Temporal Computing",BW208,"Dr. C. Mahesh",NO,NO
+Friday,3,21CSC201J,"Data Structures and Algorithms",BW206,"Dr. C. Mahesh",NO,NO

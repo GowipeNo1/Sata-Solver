@@ -1,0 +1,7 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,3,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW307,"NF-3",NO,NO
+Tuesday,1,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
+Tuesday,2,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW307,"NF-3",NO,NO
+Wednesday,7,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
+Friday,2,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW307,"NF-3",NO,NO
+Friday,6,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
