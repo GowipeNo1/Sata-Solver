@@ -1,4 +1,10 @@
 import os
+import sys
+
+# Ensure the parent directory of the backend folder is in the Python search path.
+# This allows importing from the 'backend' package even when run from within the backend folder.
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
