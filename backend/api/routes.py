@@ -10,15 +10,6 @@ from backend.utils.pipeline import run_solver_pipeline
 router = APIRouter()
 storage = get_storage_provider()
 
-@router.get("/")
-def read_root():
-    """Root endpoint returning basic API metadata."""
-    return {
-        "message": "SATA Timetable Hub API Backend is active.",
-        "docs": "/docs",
-        "health": "/api/health"
-    }
-
 @router.get("/api/health")
 def health_check():
     """Service health verification and configuration reporting."""

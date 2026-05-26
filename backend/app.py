@@ -27,6 +27,10 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.get("/")
+def root():
+    return {"status": "SATA Solver Backend Running"}
+
 # Include self-contained API endpoint routes
 app.include_router(router)
 
