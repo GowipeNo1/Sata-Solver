@@ -33,8 +33,9 @@ function getDataDir(): string {
 }
 
 export async function loadTimetableData(): Promise<TimetableData> {
-  const backendUrl = process.env.BACKEND_URL;
+  let backendUrl = process.env.BACKEND_URL;
   if (backendUrl) {
+    backendUrl = backendUrl.replace(/\/$/, "");
     console.log(`[DataLoader] Fetching timetable data from backend: ${backendUrl}/api/schedule`);
     try {
       const res = await fetch(`${backendUrl}/api/schedule`, { cache: "no-store" });
@@ -53,8 +54,9 @@ export async function loadTimetableData(): Promise<TimetableData> {
 }
 
 export async function loadAcademicProfile(): Promise<AcademicProfile> {
-  const backendUrl = process.env.BACKEND_URL;
+  let backendUrl = process.env.BACKEND_URL;
   if (backendUrl) {
+    backendUrl = backendUrl.replace(/\/$/, "");
     console.log(`[DataLoader] Fetching academic profile from backend: ${backendUrl}/api/profile`);
     try {
       const res = await fetch(`${backendUrl}/api/profile`, { cache: "no-store" });

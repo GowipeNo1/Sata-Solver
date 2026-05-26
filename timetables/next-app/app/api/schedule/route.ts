@@ -6,8 +6,9 @@ const SCHEDULE_PATH = path.join(process.cwd(), "..", "timetable_data.json");
 const ASSIGNMENTS_PATH = path.join(process.cwd(), "..", "saved_assignments.json");
 
 export async function GET() {
-  const backendUrl = process.env.BACKEND_URL;
+  let backendUrl = process.env.BACKEND_URL;
   if (backendUrl) {
+    backendUrl = backendUrl.replace(/\/$/, "");
     try {
       const res = await fetch(`${backendUrl}/api/schedule`, { cache: "no-store" });
       if (!res.ok) throw new Error(res.statusText);
@@ -28,8 +29,9 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
-  const backendUrl = process.env.BACKEND_URL;
+  let backendUrl = process.env.BACKEND_URL;
   if (backendUrl) {
+    backendUrl = backendUrl.replace(/\/$/, "");
     try {
       const body = await request.json();
       const res = await fetch(`${backendUrl}/api/schedule`, {

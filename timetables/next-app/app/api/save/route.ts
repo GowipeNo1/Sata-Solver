@@ -8,8 +8,9 @@ const PIPELINE_SCRIPT_PATH = path.join(process.cwd(), "..", "..", "render_projec
 const PIPELINE_CWD = path.join(process.cwd(), "..", "..");
 
 export async function POST(request: Request): Promise<Response> {
-  const backendUrl = process.env.BACKEND_URL;
+  let backendUrl = process.env.BACKEND_URL;
   if (backendUrl) {
+    backendUrl = backendUrl.replace(/\/$/, "");
     try {
       const assignments = await request.json();
       console.log(`[API/SAVE] Proxying save request to backend: ${backendUrl}/api/save`);
