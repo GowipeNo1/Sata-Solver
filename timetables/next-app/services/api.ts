@@ -2,7 +2,7 @@
 // In production, these would call the Python backend. For now, they return
 // the Zustand store data directly as a fallback.
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== "undefined"
+const BASE_URL = (process.env.NEXT_PUBLIC_API_URL || "").replace(/\/$/, "") || (typeof window !== "undefined"
   ? `http://localhost:${localStorage.getItem("sata_port") ?? "5000"}`
   : "http://localhost:5000");
 
