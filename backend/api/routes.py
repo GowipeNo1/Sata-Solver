@@ -1,6 +1,6 @@
 import os
 import re
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, BackgroundTasks
 from typing import Dict, Any
 
 from backend.config import config
@@ -42,7 +42,7 @@ def get_profile():
         raise HTTPException(status_code=500, detail=f"Failed to read academic profile: {str(e)}")
 
 @router.post("/api/profile")
-async def save_profile(profile_data: Dict[str, Any]):
+async def save_profile(profile_data: Dict[str, Any], background_tasks: BackgroundTasks):
     """Update SRM academic profile and run optimization solve from scratch."""
     try:
         # 1. Update academic profile config in storage
@@ -57,10 +57,13 @@ async def save_profile(profile_data: Dict[str, Any]):
             except Exception as e:
                 print(f"[API Routes WARN] Could not remove saved_assignments.json: {e}")
                 
-        # 3. Trigger solver pipeline rebuild
-        status, response = run_solver_pipeline()
+        # 3. Trigger solver pipeline rebuild (Fast synchronous pass)
+        status, response = run_solver_pipeline(skip_pdf=True)
         if not status:
             raise HTTPException(status_code=500, detail=response.get("details", "Solver pipeline failed."))
+            
+        # 4. Trigger full PDF render in the background
+        background_tasks.add_task(run_solver_pipeline, skip_pdf=False)
             
         return {"status": "success", "message": "Profile saved and timetable generated successfully."}
     except HTTPException:
@@ -69,15 +72,15 @@ async def save_profile(profile_data: Dict[str, Any]):
         raise HTTPException(status_code=500, detail=f"Error saving academic profile: {str(e)}")
 
 @router.post("/api/save")
-async def save_schedule(assignments: Dict[str, Any]):
+async def save_schedule(assignments: Dict[str, Any], background_tasks: BackgroundTasks):
     """Commit manual layout assignment overrides and compile static timetables."""
     try:
         # 1. Save assignments to storage
         storage.save_assignments(assignments)
         print("[API Routes] Saved manual assignments to storage. Rebuilding static timetables...")
         
-        # 2. Trigger renderer pipeline subprocess
-        status, response = run_solver_pipeline()
+        # 2. Trigger renderer pipeline subprocess (Fast synchronous pass)
+        status, response = run_solver_pipeline(skip_pdf=True)
         if not status:
             details_text = response.get("details", "")
             # Parse PipelineCommitError to extract conflicting instance IDs
@@ -102,6 +105,9 @@ async def save_schedule(assignments: Dict[str, Any]):
                 "conflict_instances": conflict_instances,
                 "conflict_slot": conflict_slot
             }
+            
+        # 3. Trigger full PDF render in the background
+        background_tasks.add_task(run_solver_pipeline, skip_pdf=False)
             
         return {"status": "success"}
     except Exception as e:

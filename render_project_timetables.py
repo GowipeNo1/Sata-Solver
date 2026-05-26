@@ -1196,6 +1196,7 @@ def render_timetables():
         return f"{yr} · {rest}"
 
     # ── Sections ──────────────────────────────────────────────────────────────
+    skip_pdf = os.environ.get("SKIP_PDF", "false").lower() == "true"
     print(f"      Writing {len(section_views)} section timetables...")
     for cohort_id, proj in section_views.items():
         sid = safe(cohort_id)
@@ -1205,13 +1206,14 @@ def render_timetables():
         rel_back   = "../index.html"
 
         display_home_room = section_home_rooms.get(cohort_id, 'N/A').replace("_Y4", "")
-        TimetableRenderer.render_pdf(
-            proj,
-            output_path=os.path.join(sec_dir, fname_pdf),
-            title=human_section(cohort_id),
-            subtitle=f"Home classroom: {display_home_room} · Academic Year 2025–26",
-            badge="Section Timetable"
-        )
+        if not skip_pdf:
+            TimetableRenderer.render_pdf(
+                proj,
+                output_path=os.path.join(sec_dir, fname_pdf),
+                title=human_section(cohort_id),
+                subtitle=f"Home classroom: {display_home_room} · Academic Year 2025–26",
+                badge="Section Timetable"
+            )
         html_out  = TimetableRenderer.render_html(
             proj,
             title    = human_section(cohort_id),
@@ -1249,13 +1251,14 @@ def render_timetables():
         fname_csv  = f"{sid}.csv"
         fname_pdf  = f"{sid}.pdf"
 
-        TimetableRenderer.render_pdf(
-            proj,
-            output_path=os.path.join(fac_dir, fname_pdf),
-            title=fac_id,
-            subtitle="Faculty Teaching Schedule · Academic Year 2025–26",
-            badge="Faculty Timetable"
-        )
+        if not skip_pdf:
+            TimetableRenderer.render_pdf(
+                proj,
+                output_path=os.path.join(fac_dir, fname_pdf),
+                title=fac_id,
+                subtitle="Faculty Teaching Schedule · Academic Year 2025–26",
+                badge="Faculty Timetable"
+            )
         html_out  = TimetableRenderer.render_html(
             proj,
             title    = fac_id,
@@ -1296,13 +1299,14 @@ def render_timetables():
         if room_id.endswith("_Y4"):
             display_room_title = f"{room_id[:-3]} (IV Year Fast-Track)"
 
-        TimetableRenderer.render_pdf(
-            proj,
-            output_path=os.path.join(room_dir, fname_pdf),
-            title=f"Room {display_room_title}",
-            subtitle="Room Occupancy Schedule · Academic Year 2025–26",
-            badge="Room Schedule"
-        )
+        if not skip_pdf:
+            TimetableRenderer.render_pdf(
+                proj,
+                output_path=os.path.join(room_dir, fname_pdf),
+                title=f"Room {display_room_title}",
+                subtitle="Room Occupancy Schedule · Academic Year 2025–26",
+                badge="Room Schedule"
+            )
         html_out  = TimetableRenderer.render_html(
             proj,
             title    = f"Room {display_room_title}",
