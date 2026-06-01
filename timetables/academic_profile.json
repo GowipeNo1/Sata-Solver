@@ -270,13 +270,13 @@
       "course_code": "21CSC401J",
       "course_name": "Deep Learning Techniques",
       "type": "JOINT",
-      "weekly_hours": 4
+      "weekly_hours": 9
     },
     {
       "course_code": "21CSC402P",
       "course_name": "Report Writing",
       "type": "LAB",
-      "weekly_hours": 2
+      "weekly_hours": 3
     },
     {
       "course_code": "21CSC528J",
@@ -300,7 +300,7 @@
       "course_code": "21CSE295T",
       "course_name": "Statistical Data Analytics and Interpretation",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE321T",
@@ -342,43 +342,43 @@
       "course_code": "21CSE414T",
       "course_name": "IoT Concepts and applications",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE415T",
       "course_name": "Fuzzy Loginc and its applications",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE419T",
       "course_name": "Usability Design of Software Applications",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE420T",
       "course_name": "IT Workshop using Scilab",
       "type": "LAB",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE421T",
       "course_name": "Business Intelligence and Analytics",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE423T",
       "course_name": "Big Data Visualization",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE424T",
       "course_name": "Deep Learning for Data Analytics",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE425T",
@@ -414,7 +414,7 @@
       "course_code": "21CSE454T",
       "course_name": "Computer Vision",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21CSE458T",
@@ -486,7 +486,7 @@
       "course_code": "21GNH401T",
       "course_name": "Behavorial Psychology",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 5
     },
     {
       "course_code": "21GNP301L",
@@ -552,7 +552,7 @@
       "course_code": "21MEO110T",
       "course_name": "Energy Systems for Sustainable Buildings",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21MGH201T",
@@ -570,13 +570,13 @@
       "course_code": "21MGH401T",
       "course_name": "Entrepreneurship and Family Business Management",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21MGH402T",
       "course_name": "Services Science and Service Operations Management",
       "type": "THEORY",
-      "weekly_hours": 3
+      "weekly_hours": 6
     },
     {
       "course_code": "21PDM201L",
@@ -661,6 +661,12 @@
       "course_name": "Workshop Practice",
       "type": "LAB",
       "weekly_hours": 2
+    },
+    {
+      "course_code": "21GNH401TA",
+      "course_name": "Behavioral Psychology",
+      "type": "THEORY",
+      "weekly_hours": 5
     }
   ],
   "faculties": [
@@ -1342,6 +1348,16 @@
     {
       "faculty_id": "mba",
       "name": "mba",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "mba_bda",
+      "name": "mba_bda",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "mba_csbs",
+      "name": "mba_csbs",
       "department": "CSE-ETECH"
     }
   ],
@@ -2619,16 +2635,14 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21CSC401J",
       "assigned_faculty_ids": [
-        "Ms. A. Vishnu Priya",
-        "Dr. R. Preetha"
+        "Ms. A. Vishnu Priya"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21CSC402P",
       "assigned_faculty_ids": [
-        "Dr. Theresa Cenate C F",
-        "Dr. Neelam Sanjeev Kumar"
+        "Dr. Theresa Cenate C F"
       ]
     },
     {
@@ -2656,16 +2670,14 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21CSE454T",
       "assigned_faculty_ids": [
-        "Ullagammi",
-        "Dr. S. Bharathi"
+        "Ullagammi"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21GNH401T",
       "assigned_faculty_ids": [
-        "Dr. R. Dayana",
-        "Ms. J. Nivitha"
+        "Dr. R. Dayana"
       ]
     },
     {
@@ -2679,7 +2691,6 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21CSC401J",
       "assigned_faculty_ids": [
-        "Ms. A. Vishnu Priya",
         "Dr. R. Preetha"
       ]
     },
@@ -2687,7 +2698,6 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21CSC402P",
       "assigned_faculty_ids": [
-        "Dr. Theresa Cenate C F",
         "Dr. Neelam Sanjeev Kumar"
       ]
     },
@@ -2716,15 +2726,13 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21CSE454T",
       "assigned_faculty_ids": [
-        "Ullagammi",
-        "Dr. S. Bharathi"
+        "Dr. N. Bharathi Gopalsamy"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21GNH401T",
       "assigned_faculty_ids": [
-        "Dr. R. Dayana",
         "Ms. J. Nivitha"
       ]
     },
@@ -2746,7 +2754,7 @@
       "cohort_id": "Y4_B.Tech-BDA-Sec-A",
       "course_code": "21CSE421T",
       "assigned_faculty_ids": [
-        "mba"
+        "mba_bda"
       ]
     },
     {
@@ -2761,34 +2769,6 @@
       "course_code": "21CSE424T",
       "assigned_faculty_ids": [
         "Dr. P. Jayanthi"
-      ]
-    },
-    {
-      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
-      "course_code": "21CSE425T",
-      "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE425T_Y4_B.Tech-BDA_Sec_A"
-      ]
-    },
-    {
-      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
-      "course_code": "21CSE426T",
-      "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE426T_Y4_B.Tech-BDA_Sec_A"
-      ]
-    },
-    {
-      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
-      "course_code": "21CSE428T",
-      "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE428T_Y4_B.Tech-BDA_Sec_A"
-      ]
-    },
-    {
-      "cohort_id": "Y4_B.Tech-BDA-Sec-A",
-      "course_code": "21CSE429T",
-      "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE429T_Y4_B.Tech-BDA_Sec_A"
       ]
     },
     {
@@ -2823,7 +2803,7 @@
       "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
       "course_code": "21CSE421T",
       "assigned_faculty_ids": [
-        "mba"
+        "mba_csbs"
       ]
     },
     {
@@ -2835,23 +2815,9 @@
     },
     {
       "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
-      "course_code": "21CSE453T",
+      "course_code": "21GNH401TA",
       "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
-      ]
-    },
-    {
-      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
-      "course_code": "21CSE458T",
-      "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
-      ]
-    },
-    {
-      "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
-      "course_code": "21GNH401T",
-      "assigned_faculty_ids": [
-        "Dr. S. Bharathi"
+        "Ms. J. Nivitha"
       ]
     },
     {

@@ -62,6 +62,12 @@ export interface AcademicCalendar {
   lunch_period_index: number;
 }
 
+export interface Teaching {
+  cohort_id: string;
+  course_code: string;
+  assigned_faculty_ids: string[];
+}
+
 export interface AcademicProfile {
   academic_year: string;
   semester_type: string;
@@ -69,6 +75,7 @@ export interface AcademicProfile {
   rooms: Room[];
   subjects: Subject[];
   faculties: Faculty[];
+  teachings: Teaching[];
 }
 
 // ─── Grid helpers ────────────────────────────────────────────────────────────

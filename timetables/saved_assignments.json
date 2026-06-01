@@ -1,283 +1,268 @@
 {
   "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26BTB1001T_occ_0": {
-    "start_slot": 5,
-    "end_slot": 6,
-    "room_id": "BW204"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26BTB1001T_occ_1": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "CW105"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_0": {
     "start_slot": 1,
     "end_slot": 2,
-    "room_id": "BW307"
+    "room_id": "CW107"
   },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_1": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "BW207"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_2": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW206"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_0": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26BTB1001T_occ_1": {
     "start_slot": 8,
     "end_slot": 9,
-    "room_id": "CW102"
+    "room_id": "BW207"
   },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "CW106"
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_0": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "CW107"
   },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_2": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_1": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW202"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_2": {
     "start_slot": 24,
     "end_slot": 25,
     "room_id": "BW207"
   },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_3": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "DW302"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_0": {
-    "start_slot": 30,
-    "end_slot": 31,
-    "room_id": "DW302"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_1": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "DW304"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1005L_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "DW302"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1005L_occ_1": {
-    "start_slot": 31,
-    "end_slot": 32,
-    "room_id": "BW202"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW206"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_1": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_0": {
     "start_slot": 0,
     "end_slot": 1,
     "room_id": "CW107"
   },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_2": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "CW102"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_3": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW202"
-  },
-  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MEE1001L_occ_0": {
-    "start_slot": 21,
-    "end_slot": 23,
-    "room_id": "LAB-1"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "CW105"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_1": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW307"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "BW207"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_3": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW206"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "CW106"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_1": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW307"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_2": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW207"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_3": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "CW106"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_0": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "DW304"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_1": {
-    "start_slot": 1,
-    "end_slot": 2,
-    "room_id": "BW207"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_2": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_1": {
     "start_slot": 29,
     "end_slot": 30,
     "room_id": "BW207"
   },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_3": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_2": {
     "start_slot": 11,
     "end_slot": 12,
-    "room_id": "CW105"
+    "room_id": "DW303"
   },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21DCS201P_occ_0": {
-    "start_slot": 18,
-    "end_slot": 20,
-    "room_id": "LAB-1"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "BW206"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_1": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW304"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_2": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "DW304"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_3": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "CW102"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW206"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW206"
-  },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_2": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_3": {
     "start_slot": 16,
     "end_slot": 17,
+    "room_id": "CW105"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_0": {
+    "start_slot": 13,
+    "end_slot": 14,
     "room_id": "BW207"
   },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_3": {
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "DW304"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1005L_occ_0": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "DW304"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1005L_occ_1": {
+    "start_slot": 22,
+    "end_slot": 23,
+    "room_id": "DW303"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_0": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "CW102"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_1": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "CW107"
+  },
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_2": {
     "start_slot": 37,
     "end_slot": 38,
     "room_id": "BW207"
   },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21DCS201P_occ_0": {
-    "start_slot": 26,
-    "end_slot": 28,
-    "room_id": "LAB-3"
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_3": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "CW102"
   },
-  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM201T_occ_0": {
-    "start_slot": 38,
-    "end_slot": 39,
-    "room_id": "BW204"
+  "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MEE1001L_occ_0": {
+    "start_slot": 32,
+    "end_slot": 34,
+    "room_id": "LAB-1"
   },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "CW106"
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_0": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW304"
   },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_1": {
-    "start_slot": 22,
-    "end_slot": 23,
-    "room_id": "BW204"
-  },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_2": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW207"
-  },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_0": {
-    "start_slot": 23,
-    "end_slot": 24,
-    "room_id": "BW204"
-  },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_1": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "BW305"
-  },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_2": {
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_1": {
     "start_slot": 6,
     "end_slot": 7,
-    "room_id": "BW302"
+    "room_id": "BW304"
   },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_3": {
-    "start_slot": 8,
-    "end_slot": 9,
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_2": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "CW107"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_3": {
+    "start_slot": 38,
+    "end_slot": 39,
+    "room_id": "DW303"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_0": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "CW106"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_1": {
+    "start_slot": 7,
+    "end_slot": 8,
     "room_id": "BW305"
   },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21GNP301L_occ_0": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW307"
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_2": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "DW303"
   },
-  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM301T_occ_0": {
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC202J_occ_3": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "CW106"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_0": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "CW107"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_1": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW207"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_2": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "DW303"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_3": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "CW102"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21DCS201P_occ_0": {
+    "start_slot": 13,
+    "end_slot": 15,
+    "room_id": "LAB-3"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_0": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "CW107"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_1": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "CW106"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_2": {
+    "start_slot": 30,
+    "end_slot": 31,
+    "room_id": "BW302"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_3": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "DW302"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_0": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "DW302"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_1": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "DW304"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_2": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "CW106"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_3": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "CW106"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21DCS201P_occ_0": {
+    "start_slot": 2,
+    "end_slot": 4,
+    "room_id": "LAB-5"
+  },
+  "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM201T_occ_0": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "DW302"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_0": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW202"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_1": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW305"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_2": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "CW105"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_0": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "BW202"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW207"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_2": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "DW304"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_3": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "CW102"
+  },
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21GNP301L_occ_0": {
     "start_slot": 0,
     "end_slot": 1,
     "room_id": "BW307"
   },
-  "inst_shared_evt_SB-CG-Y4_B.Tech-AIML_B.Tech-BDA_B.Tech-CSBS-Sec-A-21CSE421T_occ_0": {
-    "start_slot": 1,
-    "end_slot": 2,
-    "room_id": "BW302"
-  },
-  "inst_shared_evt_SB-CG-Y4_B.Tech-AIML_B.Tech-BDA_B.Tech-CSBS-Sec-A-21CSE421T_occ_1": {
-    "start_slot": 38,
-    "end_slot": 39,
-    "room_id": "BW302"
-  },
-  "inst_shared_evt_SB-CG-Y4_B.Tech-AIML_B.Tech-BDA_B.Tech-CSBS-Sec-A-21CSE421T_occ_2": {
-    "start_slot": 13,
-    "end_slot": 14,
-    "room_id": "BW302"
+  "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM301T_occ_0": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW307"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_0": {
     "start_slot": 0,
     "end_slot": 1,
-    "room_id": "DW304"
+    "room_id": "CW106"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "BW208"
+  },
+  "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_2": {
     "start_slot": 16,
     "end_slot": 17,
     "room_id": "DW304"
-  },
-  "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "BW307"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_0": {
     "start_slot": 0,
@@ -285,14 +270,14 @@
     "room_id": "BW305"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "CW105"
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "DW302"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "BW204"
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW207"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_0": {
     "start_slot": 0,
@@ -300,483 +285,483 @@
     "room_id": "BW207"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "DW302"
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "CW107"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "BW305"
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "CW107"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1003J_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW202"
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "CW102"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1003J_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW207"
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "CW107"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1003J_Y1_B.Tech-AIML_Sec_A_occ_2": {
     "start_slot": 3,
     "end_slot": 4,
-    "room_id": "BW207"
+    "room_id": "BW202"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "DW304"
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW207"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "CW107"
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW206"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_2": {
     "start_slot": 3,
     "end_slot": 4,
-    "room_id": "BW202"
+    "room_id": "CW102"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1005J_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "CW107"
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW202"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1005J_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 32,
-    "end_slot": 33,
+    "start_slot": 23,
+    "end_slot": 24,
     "room_id": "BW202"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1005J_Y1_B.Tech-AIML_Sec_A_occ_2": {
     "start_slot": 3,
     "end_slot": 4,
-    "room_id": "CW107"
+    "room_id": "BW207"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1003J_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW207"
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW204"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1003J_Y1_B.Tech-AIML_Sec_B_occ_1": {
     "start_slot": 1,
     "end_slot": 2,
-    "room_id": "BW204"
+    "room_id": "BW207"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1003J_Y1_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 17,
-    "end_slot": 18,
+    "start_slot": 15,
+    "end_slot": 16,
     "room_id": "BW204"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW204"
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW307"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_1": {
     "start_slot": 1,
     "end_slot": 2,
-    "room_id": "CW107"
+    "room_id": "DW304"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "CW102"
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "CW107"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW307"
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "CW102"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_1": {
     "start_slot": 1,
     "end_slot": 2,
-    "room_id": "CW106"
+    "room_id": "BW204"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW305"
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "DW302"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW207"
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW206"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "CW105"
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "DW304"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW207"
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW204"
   },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW207"
+  },
+  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "CW102"
+  },
+  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_2": {
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW207"
+  },
+  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW302"
+  },
+  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_1": {
     "start_slot": 8,
     "end_slot": 9,
     "room_id": "BW206"
   },
-  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "CW102"
-  },
-  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW305"
-  },
-  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "DW304"
-  },
-  "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "DW304"
-  },
   "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "CW102"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_B.Tech-BDA_Sec_A_occ_0": {
     "start_slot": 35,
     "end_slot": 36,
-    "room_id": "BW307"
+    "room_id": "BW202"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "DW301"
   },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW207"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_B.Tech-BDA_Sec_A_occ_2": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "BW307"
   },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "DW304"
+  },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_Cloud Computing_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW204"
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "DW303"
   },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_Cloud Computing_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "CW102"
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "BW207"
   },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_Cloud Computing_Sec_A_occ_2": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "CW102"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "CW107"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "DW304"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "CW107"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_Cloud Computing_Sec_A_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "DW302"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_Cloud Computing_Sec_A_occ_1": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "DW302"
   },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW207"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW304"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "DW304"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_Cloud Computing_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW305"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_Cloud Computing_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW307"
-  },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_Cloud Computing_Sec_A_occ_2": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "DW303"
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW204"
   },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "CW102"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "DW304"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 26,
-    "end_slot": 27,
+    "start_slot": 18,
+    "end_slot": 19,
     "room_id": "BW207"
   },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "CW107"
+  },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW206"
+  },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_Cloud Computing_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "DW304"
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "CW102"
   },
   "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_Cloud Computing_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "CW106"
-  },
-  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_Cloud Computing_Sec_A_occ_2": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "CW102"
   },
+  "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_Cloud Computing_Sec_A_occ_2": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW207"
+  },
   "inst_std_evt_Y1_B.Tech-AI-Sec-A_26BTB1001T_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
+    "start_slot": 35,
+    "end_slot": 36,
     "room_id": "BW208"
   },
   "inst_std_evt_Y1_B.Tech-AI-Sec-A_26BTB1001T_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 18,
-    "end_slot": 19,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_2": {
-    "start_slot": 22,
-    "end_slot": 23,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_2": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_3": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1004T_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 5,
-    "end_slot": 6,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1004T_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1005L_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1005L_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1007J_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 7,
-    "end_slot": 8,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1007J_Y1_B.Tech-AI_Sec_A_occ_1": {
     "start_slot": 29,
     "end_slot": 30,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 30,
-    "end_slot": 31,
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_0": {
+    "start_slot": 37,
+    "end_slot": 38,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_1": {
-    "start_slot": 10,
-    "end_slot": 11,
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 25,
+    "end_slot": 26,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_2": {
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_2": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_0": {
     "start_slot": 6,
     "end_slot": 7,
     "room_id": "BW208"
   },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 31,
+    "end_slot": 32,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_2": {
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CYB1002J_Y1_B.Tech-AI_Sec_A_occ_3": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1004T_Y1_B.Tech-AI_Sec_A_occ_0": {
+    "start_slot": 38,
+    "end_slot": 39,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1004T_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1005L_Y1_B.Tech-AI_Sec_A_occ_0": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1005L_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1007J_Y1_B.Tech-AI_Sec_A_occ_0": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26GNN1007J_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 30,
+    "end_slot": 31,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_1": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_2": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW208"
+  },
   "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MAB1001T_Y1_B.Tech-AI_Sec_A_occ_3": {
-    "start_slot": 33,
-    "end_slot": 34,
+    "start_slot": 26,
+    "end_slot": 27,
     "room_id": "BW208"
   },
   "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0": {
-    "start_slot": 24,
-    "end_slot": 26,
-    "room_id": "LAB-1"
+    "start_slot": 8,
+    "end_slot": 10,
+    "room_id": "LAB-4"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26BTB1001T_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 1,
-    "end_slot": 2,
+    "start_slot": 7,
+    "end_slot": 8,
     "room_id": "BW202"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26BTB1001T_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 21,
-    "end_slot": 22,
+    "start_slot": 32,
+    "end_slot": 33,
     "room_id": "BW202"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 5,
-    "end_slot": 6,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_3": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1004T_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1004T_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1005L_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1005L_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1007J_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1007J_Y1_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW202"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_1": {
     "start_slot": 18,
     "end_slot": 19,
     "room_id": "BW202"
   },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 25,
+    "end_slot": 26,
     "room_id": "BW202"
   },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_3": {
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 14,
+    "end_slot": 15,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CYB1002J_Y1_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1004T_Y1_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1004T_Y1_B.Tech-AIML_Sec_A_occ_1": {
     "start_slot": 2,
     "end_slot": 3,
     "room_id": "BW202"
   },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1005L_Y1_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1005L_Y1_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1007J_Y1_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26GNN1007J_Y1_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW202"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MAB1001T_Y1_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW202"
+  },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26MEE1001L_Y1_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 13,
-    "end_slot": 15,
-    "room_id": "LAB-3"
+    "start_slot": 21,
+    "end_slot": 23,
+    "room_id": "LAB-1"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26BTB1001T_Y1_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW204"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26BTB1001T_Y1_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW204"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_0": {
     "start_slot": 13,
     "end_slot": 14,
     "room_id": "BW204"
   },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26BTB1001T_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW204"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW204"
-  },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 21,
-    "end_slot": 22,
+    "start_slot": 2,
+    "end_slot": 3,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW204"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_0": {
     "start_slot": 16,
     "end_slot": 17,
     "room_id": "BW204"
   },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW204"
+  },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 33,
+    "end_slot": 34,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 26,
-    "end_slot": 27,
+    "start_slot": 17,
+    "end_slot": 18,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_3": {
-    "start_slot": 0,
-    "end_slot": 1,
+    "start_slot": 6,
+    "end_slot": 7,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1004T_Y1_B.Tech-AIML_Sec_B_occ_0": {
@@ -785,38 +770,38 @@
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1004T_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 27,
-    "end_slot": 28,
+    "start_slot": 32,
+    "end_slot": 33,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1005L_Y1_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW204"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1005L_Y1_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW204"
+  },
+  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1007J_Y1_B.Tech-AIML_Sec_B_occ_0": {
     "start_slot": 19,
     "end_slot": 20,
     "room_id": "BW204"
   },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1005L_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW204"
-  },
-  "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1007J_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW204"
-  },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1007J_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 25,
-    "end_slot": 26,
+    "start_slot": 3,
+    "end_slot": 4,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
+    "start_slot": 14,
+    "end_slot": 15,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_2": {
@@ -825,163 +810,163 @@
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_3": {
-    "start_slot": 37,
-    "end_slot": 38,
+    "start_slot": 0,
+    "end_slot": 1,
     "room_id": "BW204"
   },
   "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MEE1001L_Y1_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 34,
-    "end_slot": 36,
-    "room_id": "LAB-2"
+    "start_slot": 8,
+    "end_slot": 10,
+    "room_id": "LAB-5"
   },
   "inst_std_evt_Y1_B.Tech-BDA-Sec-A_26GNN1007J_Y1_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
+    "start_slot": 23,
+    "end_slot": 24,
     "room_id": "BW207"
   },
   "inst_std_evt_Y1_B.Tech-BDA-Sec-A_26GNN1007J_Y1_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "BW207"
   },
   "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 1,
-    "end_slot": 2,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 14,
-    "end_slot": 15,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 30,
-    "end_slot": 31,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 13,
-    "end_slot": 14,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_3": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1004T_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1004T_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1005L_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 26,
-    "end_slot": 27,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1005L_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1007J_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW206"
-  },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1007J_Y1_B.Tech-CS_Sec_A_occ_1": {
     "start_slot": 16,
     "end_slot": 17,
     "room_id": "BW206"
   },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 18,
-    "end_slot": 19,
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 29,
+    "end_slot": 30,
     "room_id": "BW206"
   },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 24,
+    "end_slot": 25,
     "room_id": "BW206"
   },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 35,
-    "end_slot": 36,
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 22,
+    "end_slot": 23,
     "room_id": "BW206"
   },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_3": {
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_2": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_1": {
     "start_slot": 3,
     "end_slot": 4,
     "room_id": "BW206"
   },
-  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MEE1001L_Y1_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 10,
-    "end_slot": 12,
-    "room_id": "LAB-4"
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_2": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW206"
   },
-  "inst_std_evt_Y1_Cloud Computing-Sec-A_26GNN1007J_Y1_Cloud Computing_Sec_A_occ_0": {
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_3": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1004T_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1004T_Y1_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1005L_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1005L_Y1_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1007J_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1007J_Y1_B.Tech-CS_Sec_A_occ_1": {
     "start_slot": 18,
     "end_slot": 19,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_2": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_3": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW206"
+  },
+  "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MEE1001L_Y1_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 5,
+    "end_slot": 7,
+    "room_id": "LAB-1"
+  },
+  "inst_std_evt_Y1_Cloud Computing-Sec-A_26GNN1007J_Y1_Cloud Computing_Sec_A_occ_0": {
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "DW304"
   },
   "inst_std_evt_Y1_Cloud Computing-Sec-A_26GNN1007J_Y1_Cloud Computing_Sec_A_occ_1": {
-    "start_slot": 25,
-    "end_slot": 26,
+    "start_slot": 27,
+    "end_slot": 28,
     "room_id": "DW304"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_0": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_1": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_2": {
+    "start_slot": 38,
+    "end_slot": 39,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_3": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC534J_Y1_M.Tech_Sec_A_occ_0": {
     "start_slot": 11,
     "end_slot": 12,
     "room_id": "DW301"
   },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_1": {
+  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC534J_Y1_M.Tech_Sec_A_occ_1": {
     "start_slot": 25,
     "end_slot": 26,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_2": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC528J_Y1_M.Tech_Sec_A_occ_3": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC534J_Y1_M.Tech_Sec_A_occ_0": {
-    "start_slot": 6,
-    "end_slot": 7,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC534J_Y1_M.Tech_Sec_A_occ_1": {
-    "start_slot": 26,
-    "end_slot": 27,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSC534J_Y1_M.Tech_Sec_A_occ_2": {
@@ -990,18 +975,18 @@
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_1": {
     "start_slot": 3,
     "end_slot": 4,
     "room_id": "DW301"
   },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_1": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "DW301"
+  },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_2": {
-    "start_slot": 33,
-    "end_slot": 34,
+    "start_slot": 34,
+    "end_slot": 35,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSC536J_Y1_M.Tech_Sec_A_occ_3": {
@@ -1010,98 +995,98 @@
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSE591T_Y1_M.Tech_Sec_A_occ_0": {
-    "start_slot": 27,
-    "end_slot": 28,
+    "start_slot": 33,
+    "end_slot": 34,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSE591T_Y1_M.Tech_Sec_A_occ_1": {
-    "start_slot": 13,
-    "end_slot": 14,
+    "start_slot": 7,
+    "end_slot": 8,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSE591T_Y1_M.Tech_Sec_A_occ_2": {
-    "start_slot": 5,
-    "end_slot": 6,
+    "start_slot": 9,
+    "end_slot": 10,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21CSM501L_Y1_M.Tech_Sec_A_occ_0": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_1": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_2": {
-    "start_slot": 1,
-    "end_slot": 2,
-    "room_id": "DW301"
-  },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_3": {
     "start_slot": 19,
     "end_slot": 20,
     "room_id": "DW301"
   },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_0": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_1": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_2": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_3": {
+    "start_slot": 31,
+    "end_slot": 32,
+    "room_id": "DW301"
+  },
   "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_0": {
-    "start_slot": 18,
-    "end_slot": 19,
+    "start_slot": 24,
+    "end_slot": 25,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "DW301"
   },
   "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_2": {
+    "start_slot": 37,
+    "end_slot": 38,
+    "room_id": "DW301"
+  },
+  "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_3": {
     "start_slot": 0,
     "end_slot": 1,
     "room_id": "DW301"
   },
-  "inst_std_evt_Y1_M.Tech-Sec-A_21MAC505T_Y1_M.Tech_Sec_A_occ_3": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "DW301"
-  },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 13,
-    "end_slot": 15,
-    "room_id": "LAB-1"
+    "start_slot": 2,
+    "end_slot": 4,
+    "room_id": "LAB-7"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 22,
-    "end_slot": 24,
-    "room_id": "LAB-2"
+    "start_slot": 26,
+    "end_slot": 28,
+    "room_id": "LAB-1"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21LEM201T_Y2_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "CW102"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21MAB201T_Y2_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 33,
-    "end_slot": 34,
+    "start_slot": 32,
+    "end_slot": 33,
     "room_id": "CW102"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21MAB201T_Y2_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
+    "start_slot": 16,
+    "end_slot": 17,
     "room_id": "CW102"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21MAB201T_Y2_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 31,
+    "end_slot": 32,
     "room_id": "CW102"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21MAB201T_Y2_B.Tech-AIML_Sec_A_occ_3": {
-    "start_slot": 16,
-    "end_slot": 17,
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "CW102"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21PDM201L_Y2_B.Tech-AIML_Sec_A_occ_0": {
@@ -1110,88 +1095,88 @@
     "room_id": "CW102"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 27,
-    "end_slot": 28,
+    "start_slot": 26,
+    "end_slot": 27,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_3": {
-    "start_slot": 6,
-    "end_slot": 7,
+    "start_slot": 23,
+    "end_slot": 24,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "CW105"
-  },
-  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "CW105"
-  },
-  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_2": {
     "start_slot": 32,
     "end_slot": 33,
     "room_id": "CW105"
   },
+  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "CW105"
+  },
+  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "CW105"
+  },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_3": {
-    "start_slot": 14,
-    "end_slot": 15,
+    "start_slot": 25,
+    "end_slot": 26,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0": {
     "start_slot": 16,
     "end_slot": 18,
-    "room_id": "LAB-1"
+    "room_id": "LAB-2"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 10,
-    "end_slot": 12,
-    "room_id": "LAB-5"
+    "start_slot": 6,
+    "end_slot": 8,
+    "room_id": "LAB-3"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 18,
-    "end_slot": 19,
-    "room_id": "CW105"
-  },
-  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "CW105"
-  },
-  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "CW105"
-  },
-  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_3": {
     "start_slot": 8,
     "end_slot": 9,
     "room_id": "CW105"
   },
+  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "CW105"
+  },
+  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "CW105"
+  },
+  "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "CW105"
+  },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 37,
-    "end_slot": 39,
-    "room_id": "LAB-1"
+    "start_slot": 29,
+    "end_slot": 31,
+    "room_id": "LAB-3"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21LEM201T_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 0,
-    "end_slot": 1,
+    "start_slot": 35,
+    "end_slot": 36,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_1": {
@@ -1200,113 +1185,113 @@
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 5,
-    "end_slot": 6,
+    "start_slot": 9,
+    "end_slot": 10,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_3": {
-    "start_slot": 13,
-    "end_slot": 14,
+    "start_slot": 2,
+    "end_slot": 3,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21PDM201L_Y2_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 26,
-    "end_slot": 27,
+    "start_slot": 34,
+    "end_slot": 35,
     "room_id": "CW105"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSC206P_Y2_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 13,
-    "end_slot": 15,
+    "start_slot": 5,
+    "end_slot": 7,
     "room_id": "LAB-2"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 32,
-    "end_slot": 33,
+    "start_slot": 24,
+    "end_slot": 25,
     "room_id": "CW106"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 0,
-    "end_slot": 1,
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "CW106"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 18,
-    "end_slot": 19,
+    "start_slot": 34,
+    "end_slot": 35,
     "room_id": "CW106"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_3": {
-    "start_slot": 8,
-    "end_slot": 9,
+    "start_slot": 19,
+    "end_slot": 20,
     "room_id": "CW106"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_4": {
-    "start_slot": 29,
-    "end_slot": 30,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "CW106"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21MAB201T_Y2_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 17,
-    "end_slot": 18,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "CW106"
   },
   "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21MAB201T_Y2_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "CW106"
-  },
-  "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21MAB201T_Y2_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 30,
-    "end_slot": 31,
-    "room_id": "CW106"
-  },
-  "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21MAB201T_Y2_B.Tech-BDA_Sec_A_occ_3": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "CW106"
-  },
-  "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21PDM201L_Y2_B.Tech-BDA_Sec_A_occ_0": {
     "start_slot": 25,
     "end_slot": 26,
     "room_id": "CW106"
   },
-  "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSC203P_Y2_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 32,
+  "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21MAB201T_Y2_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 33,
     "end_slot": 34,
-    "room_id": "LAB-1"
+    "room_id": "CW106"
+  },
+  "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21MAB201T_Y2_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "CW106"
+  },
+  "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21PDM201L_Y2_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "CW106"
+  },
+  "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSC203P_Y2_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 22,
+    "end_slot": 24,
+    "room_id": "LAB-3"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSC203P_Y2_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 30,
-    "end_slot": 32,
+    "start_slot": 13,
+    "end_slot": 15,
     "room_id": "LAB-1"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "DW302"
+  },
+  "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "DW302"
+  },
+  "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_2": {
     "start_slot": 9,
     "end_slot": 10,
     "room_id": "DW302"
   },
-  "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 18,
-    "end_slot": 19,
-    "room_id": "DW302"
-  },
-  "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "DW302"
-  },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21CSS201T_Y2_B.Tech-CS_Sec_A_occ_3": {
-    "start_slot": 29,
-    "end_slot": 30,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "DW302"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
+    "start_slot": 5,
+    "end_slot": 6,
     "room_id": "DW302"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 1,
-    "end_slot": 2,
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "DW302"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_2": {
@@ -1315,188 +1300,188 @@
     "room_id": "DW302"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21MAB206T_Y2_B.Tech-CS_Sec_A_occ_3": {
-    "start_slot": 25,
-    "end_slot": 26,
+    "start_slot": 24,
+    "end_slot": 25,
     "room_id": "DW302"
   },
   "inst_std_evt_Y2_B.Tech-CS-Sec-A_21PDM201L_Y2_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "DW302"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21LEM201T_Y2_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
+    "start_slot": 5,
+    "end_slot": 6,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MAB210T_Y2_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 32,
+    "end_slot": 33,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MAB210T_Y2_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
+    "start_slot": 16,
+    "end_slot": 17,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MAB210T_Y2_B.Tech-CSBS_Sec_A_occ_2": {
-    "start_slot": 0,
-    "end_slot": 1,
+    "start_slot": 9,
+    "end_slot": 10,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MAB210T_Y2_B.Tech-CSBS_Sec_A_occ_3": {
-    "start_slot": 16,
-    "end_slot": 17,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MGH201T_Y2_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 2,
+    "end_slot": 3,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MGH201T_Y2_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 27,
-    "end_slot": 28,
+    "start_slot": 26,
+    "end_slot": 27,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MGH202T_Y2_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
+    "start_slot": 17,
+    "end_slot": 18,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21MGH202T_Y2_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 33,
-    "end_slot": 34,
+    "start_slot": 3,
+    "end_slot": 4,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_B.Tech-CSBS-Sec-A_21PDM201L_Y2_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 13,
-    "end_slot": 14,
+    "start_slot": 0,
+    "end_slot": 1,
     "room_id": "DW303"
   },
   "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_0": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_1": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_2": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_0": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_1": {
     "start_slot": 1,
     "end_slot": 2,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_1": {
-    "start_slot": 14,
-    "end_slot": 15,
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_2": {
+    "start_slot": 22,
+    "end_slot": 23,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE548T_Y2_M.Tech_Sec_A_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_0": {
+    "start_slot": 16,
+    "end_slot": 17,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_0": {
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_1": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_2": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW208"
+  },
+  "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_0": {
     "start_slot": 0,
     "end_slot": 1,
     "room_id": "BW208"
   },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_1": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE600T_Y2_M.Tech_Sec_A_occ_2": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_0": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_2": {
-    "start_slot": 13,
-    "end_slot": 14,
-    "room_id": "BW208"
-  },
-  "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_0": {
-    "start_slot": 15,
-    "end_slot": 16,
-    "room_id": "BW208"
-  },
   "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_1": {
-    "start_slot": 17,
-    "end_slot": 18,
+    "start_slot": 9,
+    "end_slot": 10,
     "room_id": "BW208"
   },
   "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "BW208"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 35,
+    "end_slot": 36,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 5,
-    "end_slot": 6,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_3": {
-    "start_slot": 1,
-    "end_slot": 2,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 6,
-    "end_slot": 8,
-    "room_id": "LAB-1"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_1": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "BW302"
   },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 22,
+    "end_slot": 23,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 13,
+    "end_slot": 15,
+    "room_id": "LAB-2"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW302"
+  },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 18,
-    "end_slot": 19,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 13,
-    "end_slot": 14,
+    "start_slot": 16,
+    "end_slot": 17,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 3,
-    "end_slot": 4,
+    "start_slot": 24,
+    "end_slot": 25,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_2": {
@@ -1505,308 +1490,308 @@
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 16,
-    "end_slot": 17,
+    "start_slot": 19,
+    "end_slot": 20,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_0": {
     "start_slot": 11,
     "end_slot": 12,
     "room_id": "BW302"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 30,
-    "end_slot": 31,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21GNP301L_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21LEM301T_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW302"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_2": {
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_2": {
     "start_slot": 32,
     "end_slot": 33,
     "room_id": "BW302"
   },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21GNP301L_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21LEM301T_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW302"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW302"
+  },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_3": {
-    "start_slot": 10,
-    "end_slot": 11,
+    "start_slot": 34,
+    "end_slot": 35,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21PDM301L_Y3_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 27,
-    "end_slot": 28,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "BW302"
   },
   "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_3": {
     "start_slot": 18,
     "end_slot": 19,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 10,
-    "end_slot": 12,
-    "room_id": "LAB-2"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 8,
-    "end_slot": 9,
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 3,
+    "end_slot": 4,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_1": {
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_2": {
     "start_slot": 24,
     "end_slot": 25,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 5,
-    "end_slot": 6,
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 27,
+    "end_slot": 28,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 31,
-    "end_slot": 32,
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 33,
+    "end_slot": 34,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 1,
-    "end_slot": 2,
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 9,
+    "end_slot": 10,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 38,
-    "end_slot": 39,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_3": {
     "start_slot": 17,
     "end_slot": 18,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 32,
-    "end_slot": 33,
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 6,
+    "end_slot": 8,
+    "room_id": "LAB-5"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 14,
+    "end_slot": 15,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21LEM301T_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 30,
-    "end_slot": 31,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 13,
-    "end_slot": 14,
-    "room_id": "BW304"
-  },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_3": {
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_1": {
     "start_slot": 35,
     "end_slot": 36,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21PDM301L_Y3_B.Tech-AIML_Sec_B_occ_0": {
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_1": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "BW304"
   },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSC307P_Y3_B.Tech-BDA_Sec_A_occ_0": {
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21LEM301T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21PDM301L_Y3_B.Tech-AIML_Sec_B_occ_0": {
     "start_slot": 10,
-    "end_slot": 12,
-    "room_id": "LAB-1"
+    "end_slot": 11,
+    "room_id": "BW304"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSC307P_Y3_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 5,
+    "end_slot": 7,
+    "room_id": "LAB-4"
   },
   "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 18,
-    "end_slot": 19,
+    "start_slot": 10,
+    "end_slot": 11,
     "room_id": "BW307"
   },
   "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 13,
-    "end_slot": 14,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_3": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MEO106T_Y3_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 5,
-    "end_slot": 6,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MEO106T_Y3_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 14,
-    "end_slot": 15,
-    "room_id": "BW307"
-  },
-  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MEO106T_Y3_B.Tech-BDA_Sec_A_occ_2": {
     "start_slot": 25,
     "end_slot": 26,
     "room_id": "BW307"
   },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE321T_Y3_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MAB302T_Y3_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MEO106T_Y3_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MEO106T_Y3_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW307"
+  },
+  "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21MEO106T_Y3_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "BW307"
+  },
   "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21PDM301L_Y3_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 19,
-    "end_slot": 20,
+    "start_slot": 14,
+    "end_slot": 15,
     "room_id": "BW307"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 11,
-    "end_slot": 12,
+    "start_slot": 35,
+    "end_slot": 36,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW305"
+  },
+  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_2": {
+    "start_slot": 22,
+    "end_slot": 23,
+    "room_id": "BW305"
+  },
+  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_0": {
     "start_slot": 5,
     "end_slot": 6,
     "room_id": "BW305"
   },
-  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 19,
-    "end_slot": 20,
-    "room_id": "BW305"
-  },
-  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW305"
-  },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
+    "start_slot": 14,
+    "end_slot": 15,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 2,
-    "end_slot": 3,
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_0": {
@@ -1815,236 +1800,466 @@
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_1": {
-    "start_slot": 13,
-    "end_slot": 14,
+    "start_slot": 8,
+    "end_slot": 9,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW305"
-  },
-  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 25,
-    "end_slot": 26,
-    "room_id": "BW305"
-  },
-  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_1": {
     "start_slot": 16,
     "end_slot": 17,
     "room_id": "BW305"
   },
+  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_0": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW305"
+  },
+  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW305"
+  },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 1,
-    "end_slot": 2,
+    "start_slot": 24,
+    "end_slot": 25,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_3": {
-    "start_slot": 33,
-    "end_slot": 34,
+    "start_slot": 18,
+    "end_slot": 19,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW305"
-  },
-  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_1": {
     "start_slot": 10,
     "end_slot": 11,
     "room_id": "BW305"
   },
+  "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_1": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW305"
+  },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_2": {
-    "start_slot": 18,
-    "end_slot": 19,
+    "start_slot": 17,
+    "end_slot": 18,
     "room_id": "BW305"
   },
   "inst_std_evt_Y3_B.Tech-CS-Sec-A_21PDM301L_Y3_B.Tech-CS_Sec_A_occ_0": {
-    "start_slot": 32,
-    "end_slot": 33,
+    "start_slot": 1,
+    "end_slot": 2,
     "room_id": "BW305"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 16,
-    "end_slot": 17,
+    "start_slot": 0,
+    "end_slot": 1,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_2": {
     "start_slot": 32,
     "end_slot": 33,
     "room_id": "BW202_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 37,
+    "end_slot": 38,
     "room_id": "BW202_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_3": {
-    "start_slot": 8,
-    "end_slot": 9,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_5": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_6": {
+    "start_slot": 30,
+    "end_slot": 31,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_7": {
+    "start_slot": 31,
+    "end_slot": 32,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_8": {
+    "start_slot": 33,
+    "end_slot": 34,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 21,
-    "end_slot": 23,
-    "room_id": "LAB-3"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW202_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1": {
     "start_slot": 9,
     "end_slot": 10,
     "room_id": "BW202_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2": {
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1": {
     "start_slot": 17,
     "end_slot": 18,
     "room_id": "BW202_Y4"
   },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5": {
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW202_Y4"
+  },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5": {
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0": {
     "start_slot": 18,
     "end_slot": 19,
     "room_id": "BW202_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 3,
-    "end_slot": 4,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
     "room_id": "BW202_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2": {
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 33,
-    "end_slot": 34,
+    "start_slot": 18,
+    "end_slot": 19,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW202_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2": {
     "start_slot": 19,
     "end_slot": 20,
     "room_id": "BW202_Y4"
   },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_5": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "BW202_Y4"
+  },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 0,
-    "end_slot": 1,
+    "start_slot": 8,
+    "end_slot": 9,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
+    "start_slot": 22,
+    "end_slot": 23,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 38,
+    "end_slot": 39,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 39,
+    "end_slot": 40,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_0": {
-    "start_slot": 10,
-    "end_slot": 11,
+    "start_slot": 2,
+    "end_slot": 3,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_1": {
-    "start_slot": 27,
-    "end_slot": 28,
+    "start_slot": 3,
+    "end_slot": 4,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_2": {
-    "start_slot": 35,
-    "end_slot": 36,
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_3": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_4": {
+    "start_slot": 14,
+    "end_slot": 15,
+    "room_id": "BW202_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_5": {
+    "start_slot": 15,
+    "end_slot": 16,
     "room_id": "BW202_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 0,
+    "end_slot": 1,
     "room_id": "BW204_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW204_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW204_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_3": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW204_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 18,
-    "end_slot": 20,
-    "room_id": "LAB-1"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0": {
     "start_slot": 1,
     "end_slot": 2,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 10,
-    "end_slot": 11,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 2,
+    "end_slot": 3,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW204_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW204_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_3": {
     "start_slot": 5,
     "end_slot": 6,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 37,
+    "end_slot": 38,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0": {
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_5": {
+    "start_slot": 14,
+    "end_slot": 15,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_6": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_7": {
+    "start_slot": 22,
+    "end_slot": 23,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_8": {
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_2": {
     "start_slot": 11,
     "end_slot": 12,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 21,
-    "end_slot": 22,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 16,
+    "end_slot": 17,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2": {
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2": {
     "start_slot": 27,
     "end_slot": 28,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_0": {
-    "start_slot": 13,
-    "end_slot": 14,
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 29,
+    "end_slot": 30,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5": {
     "start_slot": 35,
     "end_slot": 36,
     "room_id": "BW204_Y4"
   },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5": {
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5": {
+    "start_slot": 26,
+    "end_slot": 27,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 18,
+    "end_slot": 19,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW204_Y4"
+  },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_5": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "BW204_Y4"
@@ -2055,158 +2270,208 @@
     "room_id": "BW204_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
+    "start_slot": 6,
+    "end_slot": 7,
     "room_id": "BW204_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 8,
-    "end_slot": 9,
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 13,
+    "end_slot": 14,
     "room_id": "BW204_Y4"
   },
   "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_0": {
+    "start_slot": 30,
+    "end_slot": 31,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_1": {
+    "start_slot": 31,
+    "end_slot": 32,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_2": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_3": {
+    "start_slot": 38,
+    "end_slot": 39,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_4": {
+    "start_slot": 39,
+    "end_slot": 40,
+    "room_id": "BW204_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_5": {
     "start_slot": 33,
     "end_slot": 34,
     "room_id": "BW204_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_1": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW204_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21MEO110T_Y4_B.Tech-AIML_Sec_B_occ_2": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW204_Y4"
-  },
   "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_2": {
     "start_slot": 18,
     "end_slot": 19,
     "room_id": "BW206_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 22,
-    "end_slot": 23,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 29,
-    "end_slot": 30,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 9,
-    "end_slot": 10,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE425T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 16,
-    "end_slot": 17,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE425T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE425T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE426T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE426T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 8,
-    "end_slot": 9,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE426T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 17,
-    "end_slot": 18,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE428T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 6,
-    "end_slot": 7,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE428T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 30,
-    "end_slot": 31,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE428T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 21,
-    "end_slot": 22,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE429T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE429T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 14,
-    "end_slot": 15,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE429T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW206_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_1": {
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_1": {
     "start_slot": 19,
     "end_slot": 20,
     "room_id": "BW206_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 38,
+    "end_slot": 39,
     "room_id": "BW206_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_0": {
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 14,
+    "end_slot": 15,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_4": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE295T_Y4_B.Tech-BDA_Sec_A_occ_5": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_1": {
     "start_slot": 5,
     "end_slot": 6,
     "room_id": "BW206_Y4"
   },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_4": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_5": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 8,
+    "end_slot": 9,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 9,
+    "end_slot": 10,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 16,
+    "end_slot": 17,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 17,
+    "end_slot": 18,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_4": {
+    "start_slot": 22,
+    "end_slot": 23,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE423T_Y4_B.Tech-BDA_Sec_A_occ_5": {
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_4": {
+    "start_slot": 30,
+    "end_slot": 31,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_5": {
+    "start_slot": 31,
+    "end_slot": 32,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_1": {
+    "start_slot": 13,
+    "end_slot": 14,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_2": {
+    "start_slot": 21,
+    "end_slot": 22,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 37,
+    "end_slot": 38,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_4": {
+    "start_slot": 39,
+    "end_slot": 40,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_0": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW206_Y4"
+  },
   "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_1": {
-    "start_slot": 34,
-    "end_slot": 35,
+    "start_slot": 25,
+    "end_slot": 26,
     "room_id": "BW206_Y4"
   },
   "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_2": {
@@ -2214,99 +2479,194 @@
     "end_slot": 27,
     "room_id": "BW206_Y4"
   },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_3": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_4": {
+    "start_slot": 34,
+    "end_slot": 35,
+    "room_id": "BW206_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21MEO110T_Y4_B.Tech-BDA_Sec_A_occ_5": {
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW206_Y4"
+  },
   "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 19,
-    "end_slot": 20,
+    "start_slot": 16,
+    "end_slot": 17,
     "room_id": "BW207_Y4"
   },
   "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 33,
-    "end_slot": 34,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
-    "start_slot": 10,
-    "end_slot": 11,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 21,
-    "end_slot": 23,
-    "room_id": "LAB-1"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 0,
-    "end_slot": 1,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 11,
-    "end_slot": 12,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
     "start_slot": 17,
     "end_slot": 18,
     "room_id": "BW207_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 3,
-    "end_slot": 4,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 27,
-    "end_slot": 28,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
-    "start_slot": 37,
-    "end_slot": 38,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 2,
-    "end_slot": 3,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 35,
-    "end_slot": 36,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
-    "start_slot": 24,
-    "end_slot": 25,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
-    "start_slot": 5,
-    "end_slot": 6,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 32,
-    "end_slot": 33,
-    "room_id": "BW207_Y4"
-  },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
     "start_slot": 18,
     "end_slot": 19,
     "room_id": "BW207_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 25,
+    "end_slot": 26,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_4": {
     "start_slot": 26,
     "end_slot": 27,
     "room_id": "BW207_Y4"
   },
-  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_5": {
+    "start_slot": 27,
+    "end_slot": 28,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 14,
+    "end_slot": 15,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_4": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_5": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
+    "start_slot": 6,
+    "end_slot": 7,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
+    "start_slot": 7,
+    "end_slot": 8,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
+    "start_slot": 11,
+    "end_slot": 12,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 14,
+    "end_slot": 15,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_4": {
+    "start_slot": 15,
+    "end_slot": 16,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_5": {
+    "start_slot": 29,
+    "end_slot": 30,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
+    "start_slot": 30,
+    "end_slot": 31,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
+    "start_slot": 31,
+    "end_slot": 32,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
+    "start_slot": 32,
+    "end_slot": 33,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 33,
+    "end_slot": 34,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_4": {
     "start_slot": 34,
     "end_slot": 35,
     "room_id": "BW207_Y4"
   },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_5": {
+    "start_slot": 37,
+    "end_slot": 38,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_0": {
+    "start_slot": 0,
+    "end_slot": 1,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_1": {
+    "start_slot": 1,
+    "end_slot": 2,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_2": {
+    "start_slot": 19,
+    "end_slot": 20,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 24,
+    "end_slot": 25,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_4": {
+    "start_slot": 35,
+    "end_slot": 36,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
+    "start_slot": 2,
+    "end_slot": 3,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
+    "start_slot": 3,
+    "end_slot": 4,
+    "room_id": "BW207_Y4"
+  },
   "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
-    "start_slot": 9,
-    "end_slot": 10,
+    "start_slot": 5,
+    "end_slot": 6,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 38,
+    "end_slot": 39,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_4": {
+    "start_slot": 39,
+    "end_slot": 40,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_5": {
+    "start_slot": 13,
+    "end_slot": 14,
     "room_id": "BW207_Y4"
   },
   "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_0": {
@@ -2315,13 +2675,28 @@
     "room_id": "BW207_Y4"
   },
   "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_1": {
-    "start_slot": 16,
-    "end_slot": 17,
+    "start_slot": 9,
+    "end_slot": 10,
     "room_id": "BW207_Y4"
   },
   "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_2": {
-    "start_slot": 25,
-    "end_slot": 26,
+    "start_slot": 10,
+    "end_slot": 11,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_3": {
+    "start_slot": 22,
+    "end_slot": 23,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_4": {
+    "start_slot": 23,
+    "end_slot": 24,
+    "room_id": "BW207_Y4"
+  },
+  "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_5": {
+    "start_slot": 21,
+    "end_slot": 22,
     "room_id": "BW207_Y4"
   }
 }
