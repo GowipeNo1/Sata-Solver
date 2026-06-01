@@ -1,6 +1,6 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 17,
+  "total_active_periods": 12,
   "grid_data": {
     "24": [
       {
@@ -204,91 +204,6 @@
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "8": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "22": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "23": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "38": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_3",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "39": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_4",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

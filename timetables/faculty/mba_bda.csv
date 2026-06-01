@@ -1,7 +1,1 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Monday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Monday,7,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Thursday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO

@@ -1,11 +1,11 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,21GNP301L,"COMMUNITY CONNECT",BW307,"Mr. M. Rajavel",NO,NO
-Monday,3,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
+Monday,4,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
+Monday,7,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
 Monday,8,21CSC302J,"COMPUTER NETWORKS",CW102,"Mr. M. Rajavel",NO,NO
-Tuesday,6,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
+Monday,8,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
+Tuesday,2,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
+Tuesday,6,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
 Wednesday,4,21CSC302J,"COMPUTER NETWORKS",BW207,"Mr. M. Rajavel",NO,NO
-Wednesday,6,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
 Thursday,3,21CSC302J,"COMPUTER NETWORKS",BW202,"Mr. M. Rajavel",NO,NO
 Friday,3,21CSC302J,"COMPUTER NETWORKS",DW304,"Mr. M. Rajavel",NO,NO
-Friday,6,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
-Friday,8,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO

@@ -1,0 +1,13 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Monday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Monday,7,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,YES
+Monday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
+Monday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,NO
+Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,YES
+Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
+Tuesday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,NO
+Tuesday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,NO
+Thursday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,YES
+Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES

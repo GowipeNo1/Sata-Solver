@@ -1,6 +1,6 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 14,
+  "total_active_periods": 17,
   "grid_data": {
     "18": [
       {
@@ -9,9 +9,9 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW202",
         "instructors": [
+          "Ms. A. Vishnu Priya",
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-A"
@@ -28,9 +28,9 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW202",
         "instructors": [
+          "Ms. A. Vishnu Priya",
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-A"
@@ -47,9 +47,9 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW202",
         "instructors": [
+          "Ms. A. Vishnu Priya",
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-A"
@@ -66,12 +66,27 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW204",
         "instructors": [
+          "Ms. A. Vishnu Priya",
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -85,12 +100,27 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW204",
         "instructors": [
+          "Ms. A. Vishnu Priya",
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -104,9 +134,9 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW204",
         "instructors": [
+          "Ms. A. Vishnu Priya",
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
@@ -123,8 +153,8 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW206",
         "instructors": [
-          "Ms. Sowmiya V",
-          "Ms. R. Praba"
+          "Ms. R. Praba",
+          "Ms. Sowmiya V"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -141,8 +171,8 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW206",
         "instructors": [
-          "Ms. Sowmiya V",
-          "Ms. R. Praba"
+          "Ms. R. Praba",
+          "Ms. Sowmiya V"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -159,8 +189,8 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW206",
         "instructors": [
-          "Ms. Sowmiya V",
-          "Ms. R. Praba"
+          "Ms. R. Praba",
+          "Ms. Sowmiya V"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -264,6 +294,57 @@
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_3",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "39": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_4",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Ms. Sowmiya V"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

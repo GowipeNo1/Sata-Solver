@@ -1,17 +1,17 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW302,"Ms. M. Kavitha",NO,NO
 Monday,2,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW304,"Ms. M. Kavitha",NO,NO
-Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",NO,NO
-Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",NO,NO
+Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",NO,NO
+Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",NO,NO
 Monday,6,21GNP301L,"COMMUNITY CONNECT",BW304,"Ms. M. Kavitha; Ms. S. Dhivya",NO,NO
-Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",NO,NO
-Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",NO,NO
+Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"Ms. M. Kavitha; NF-4",NO,NO
+Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"Ms. M. Kavitha; NF-4",NO,NO
 Tuesday,3,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW302,"Ms. M. Kavitha",NO,NO
 Tuesday,7,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW304,"Ms. M. Kavitha",NO,NO
 Tuesday,8,21GNP301L,"COMMUNITY CONNECT",BW302,"Ms. M. Kavitha; Ms. S. Dhivya",NO,NO
-Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
-Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-2,"Ms. M. Kavitha; NF-4",NO,NO
+Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-2,"Ms. M. Kavitha; NF-4",NO,NO
 Wednesday,6,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW302,"Ms. M. Kavitha",NO,NO
-Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
-Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
+Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",NO,NO
+Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",NO,NO
 Friday,4,21CSE326T,"ARTIFICIAL NEURAL NETWORKS",BW304,"Ms. M. Kavitha",NO,NO

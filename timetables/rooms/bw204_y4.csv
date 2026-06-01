@@ -2,21 +2,21 @@ Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
 Monday,2,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
 Monday,3,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
-Monday,4,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Monday,4,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
 Monday,6,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
-Monday,7,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
-Monday,8,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Monday,7,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
+Monday,8,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
 Tuesday,1,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
-Tuesday,2,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Tuesday,2,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
 Tuesday,3,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
 Tuesday,4,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
-Tuesday,6,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Tuesday,6,21GNH401T,"Behavorial Psychology",BW204,"Mr. M. Rajavel",NO,NO
 Tuesday,7,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
 Tuesday,8,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
 Wednesday,1,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
-Wednesday,1,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,YES
+Wednesday,1,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
 Wednesday,2,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
-Wednesday,2,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,YES
+Wednesday,2,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
 Wednesday,3,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
 Wednesday,3,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,YES
 Wednesday,4,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
@@ -32,17 +32,17 @@ Thursday,2,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,YES
 Thursday,3,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
 Thursday,3,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,YES
 Thursday,4,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
-Thursday,4,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,YES
+Thursday,4,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
 Thursday,6,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
-Thursday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,YES
-Thursday,7,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
-Thursday,8,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
-Friday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
-Friday,2,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
+Thursday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Thursday,7,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"Dr. A. Lalitha Saravanan",NO,NO
+Thursday,8,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"Dr. A. Lalitha Saravanan",NO,NO
+Friday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"Dr. A. Lalitha Saravanan",NO,NO
+Friday,2,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"Dr. A. Lalitha Saravanan",NO,NO
 Friday,3,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
-Friday,3,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,YES
+Friday,3,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
 Friday,4,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
-Friday,4,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Dr. B. Dhiyanesh",NO,YES
+Friday,4,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
 Friday,6,21CSC401J,"Deep Learning Techniques",BW204,"Dr. R. Preetha",NO,NO
-Friday,7,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
-Friday,8,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B",NO,NO
+Friday,7,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"Dr. A. Lalitha Saravanan",NO,NO
+Friday,8,21MEO110T,"Energy Systems for Sustainable Buildings",BW204,"Dr. A. Lalitha Saravanan",NO,NO

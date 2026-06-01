@@ -1,6 +1,6 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 10,
+  "total_active_periods": 9,
   "grid_data": {
     "26": [
       {
@@ -72,6 +72,21 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
       }
     ],
     "0": [
@@ -92,17 +107,51 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "3": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21GNH401T",
         "course_name": "Behavorial Psychology",
-        "room_assigned": "BW206_Y4",
+        "room_assigned": "BW204_Y4",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_3",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,
@@ -111,66 +160,15 @@
     ],
     "13": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_4",
         "course_code": "21GNH401T",
         "course_name": "Behavorial Psychology",
-        "room_assigned": "BW206_Y4",
+        "room_assigned": "BW204_Y4",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "21": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_2",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Mr. M. Rajavel"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "37": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_3",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Mr. M. Rajavel"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "39": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_4",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Mr. M. Rajavel"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
+          "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,

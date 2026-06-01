@@ -1,0 +1,25 @@
+Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Tuesday,1,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
+Tuesday,2,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
+Tuesday,3,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
+Tuesday,7,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Tuesday,8,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Wednesday,1,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,YES
+Wednesday,1,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Wednesday,2,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,YES
+Wednesday,2,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Wednesday,3,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Wednesday,4,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Wednesday,6,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
+Wednesday,7,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
+Wednesday,8,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
+Thursday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,YES
+Thursday,4,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Thursday,6,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,YES
+Thursday,6,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Friday,2,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Friday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,YES
+Friday,3,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Friday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,YES
+Friday,4,21CSE415T,"Fuzzy Loginc and its applications",BW204,"Mr. K. Virupakshan",NO,YES
+Friday,7,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO

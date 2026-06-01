@@ -824,7 +824,11 @@ def load_json_academic_profile(json_path: str):
         for t in teachings:
             code = t["course_code"]
             fac_tuple = tuple(sorted(t["assigned_faculty_ids"]))
-            key = (code, year_prefix, sn, fac_tuple)
+            if "21CSE421T" in code:
+                # Treat them as section-specific to prevent accidental joint grouping
+                key = (code, year_prefix, f"{sn}_{c_id}", fac_tuple)
+            else:
+                key = (code, year_prefix, sn, fac_tuple)
             joint_map.setdefault(key, []).append((c_id, branch, t["assigned_faculty_ids"]))
             
     for key, items in joint_map.items():

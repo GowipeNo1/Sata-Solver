@@ -1,36 +1,36 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
-Monday,2,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
-Monday,3,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
-Monday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Monday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Monday,7,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Monday,8,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
+Monday,1,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
+Monday,2,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
+Monday,3,21GNH401T,"Behavorial Psychology",BW206,"Ms. Sowmiya V",NO,NO
+Monday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Monday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Monday,7,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Monday,8,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
 Tuesday,1,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
 Tuesday,2,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
-Tuesday,3,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
-Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Tuesday,6,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
-Tuesday,7,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Tuesday,8,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",NO,NO
+Tuesday,3,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
+Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Tuesday,6,21GNH401T,"Behavorial Psychology",BW206,"Ms. Sowmiya V",NO,NO
+Tuesday,7,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Tuesday,8,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
 Wednesday,1,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
 Wednesday,2,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
-Wednesday,3,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Wednesday,4,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Wednesday,6,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
+Wednesday,3,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Wednesday,4,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Wednesday,6,21GNH401T,"Behavorial Psychology",BW206,"Ms. Sowmiya V",NO,NO
 Wednesday,7,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
 Wednesday,8,21CSE423T,"Big Data Visualization",BW206,"Dr. R. Gayathri",NO,NO
-Thursday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Thursday,2,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Thursday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Thursday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"mba_bda",NO,NO
-Thursday,7,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
-Thursday,8,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. P. Jayanthi",NO,NO
-Friday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Friday,2,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Friday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Friday,4,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Friday,6,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
-Friday,7,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A",NO,NO
-Friday,8,21GNH401T,"Behavorial Psychology",BW206,"Mr. M. Rajavel",NO,NO
+Thursday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"Dr. R. Naveenkumar",NO,NO
+Thursday,2,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"Dr. R. Naveenkumar",NO,NO
+Thursday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"Dr. R. Naveenkumar",NO,NO
+Thursday,4,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW206,"Dr. S. Kannan",NO,NO
+Thursday,7,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
+Thursday,8,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
+Friday,1,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"Dr. R. Naveenkumar",NO,NO
+Friday,2,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Friday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"Dr. R. Naveenkumar",NO,NO
+Friday,4,21MEO110T,"Energy Systems for Sustainable Buildings",BW206,"Dr. R. Naveenkumar",NO,NO
+Friday,6,21GNH401T,"Behavorial Psychology",BW206,"Ms. Sowmiya V",NO,NO
+Friday,7,21CSE295T,"Statistical Data Analytics and Interpretation",BW206,"Mr. K. Virupakshan",NO,NO
+Friday,8,21GNH401T,"Behavorial Psychology",BW206,"Ms. Sowmiya V",NO,NO

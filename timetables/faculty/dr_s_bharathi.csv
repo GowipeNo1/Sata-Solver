@@ -1,5 +1,10 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Tuesday,1,21CSC202J,"Operating Systems",DW302,"Dr. S. Bharathi",NO,NO
+Tuesday,1,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
 Wednesday,3,21CSC202J,"Operating Systems",DW304,"Dr. S. Bharathi",NO,NO
+Wednesday,7,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
+Wednesday,8,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
 Thursday,3,21CSC202J,"Operating Systems",CW106,"Dr. S. Bharathi",NO,NO
 Friday,1,21CSC202J,"Operating Systems",CW106,"Dr. S. Bharathi",NO,NO
+Friday,7,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
+Friday,8,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO

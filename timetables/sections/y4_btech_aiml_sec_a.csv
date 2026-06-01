@@ -1,48 +1,48 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
 Monday,2,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
-Monday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
-Monday,4,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
-Monday,6,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
+Monday,3,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"Dr. Anbarasu K. G.",NO,NO
+Monday,4,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"Dr. Anbarasu K. G.",NO,NO
+Monday,6,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"Dr. Anbarasu K. G.",NO,NO
 Monday,7,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
 Monday,8,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
-Tuesday,1,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana",NO,NO
+Tuesday,1,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
 Tuesday,2,21CSC402P,"Report Writing",BW202,"Dr. Theresa Cenate C F",NO,NO
 Tuesday,3,21CSC402P,"Report Writing",BW202,"Dr. Theresa Cenate C F",NO,NO
 Tuesday,4,21CSC402P,"Report Writing",BW202,"Dr. Theresa Cenate C F",NO,NO
-Tuesday,6,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
-Tuesday,7,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
-Tuesday,8,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A",NO,NO
+Tuesday,6,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"Dr. Anbarasu K. G.",NO,NO
+Tuesday,7,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"Dr. Anbarasu K. G.",NO,NO
+Tuesday,8,21MEO110T,"Energy Systems for Sustainable Buildings",BW202,"Dr. Anbarasu K. G.",NO,NO
 Wednesday,1,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Wednesday,1,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Wednesday,1,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,NO
 Wednesday,2,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Wednesday,2,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Wednesday,2,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,NO
 Wednesday,3,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,NO
-Wednesday,3,21CSE454T,"Computer Vision",BW202,"Ullagammi",NO,NO
+Wednesday,3,21CSE454T,"Computer Vision",BW202,"Dr. M. Ulagammai",NO,NO
 Wednesday,4,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,NO
-Wednesday,4,21CSE454T,"Computer Vision",BW202,"Ullagammi",NO,NO
+Wednesday,4,21CSE454T,"Computer Vision",BW202,"Dr. M. Ulagammai",NO,NO
 Wednesday,6,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,NO
-Wednesday,6,21CSE454T,"Computer Vision",BW202,"Ullagammi",NO,NO
-Wednesday,7,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana",NO,NO
-Wednesday,8,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana",NO,NO
+Wednesday,6,21CSE454T,"Computer Vision",BW202,"Dr. M. Ulagammai",NO,NO
+Wednesday,7,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
+Wednesday,8,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
 Thursday,1,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,NO
-Thursday,1,21CSE454T,"Computer Vision",BW202,"Ullagammi",NO,NO
+Thursday,1,21CSE454T,"Computer Vision",BW202,"Dr. M. Ulagammai",NO,NO
 Thursday,2,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,NO
-Thursday,2,21CSE454T,"Computer Vision",BW202,"Ullagammi",NO,NO
+Thursday,2,21CSE454T,"Computer Vision",BW202,"Dr. M. Ulagammai",NO,NO
 Thursday,3,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,NO
-Thursday,3,21CSE454T,"Computer Vision",BW202,"Ullagammi",NO,NO
+Thursday,3,21CSE454T,"Computer Vision",BW202,"Dr. M. Ulagammai",NO,NO
 Thursday,4,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Thursday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Thursday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,NO
 Thursday,6,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Thursday,6,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Thursday,6,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,NO
 Thursday,7,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
 Thursday,8,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
 Friday,1,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
 Friday,2,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
 Friday,3,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Friday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Friday,3,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,NO
 Friday,4,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Friday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Dr. B. Dhiyanesh",NO,NO
+Friday,4,21CSE415T,"Fuzzy Loginc and its applications",BW202,"Mr. K. Virupakshan",NO,NO
 Friday,6,21CSC401J,"Deep Learning Techniques",BW202,"Ms. A. Vishnu Priya",NO,NO
-Friday,7,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana",NO,NO
-Friday,8,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana",NO,NO
+Friday,7,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO
+Friday,8,21GNH401T,"Behavorial Psychology",BW202,"Dr. S. Bharathi",NO,NO

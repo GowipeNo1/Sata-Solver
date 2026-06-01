@@ -1,15 +1,15 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
+Monday,1,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
 Monday,2,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
+Monday,2,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
 Monday,7,21CSC201J,"Data Structures and Algorithms",BW304,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
+Monday,8,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
 Tuesday,3,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
+Tuesday,3,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
 Wednesday,4,21CSC201J,"Data Structures and Algorithms",CW107,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
 Wednesday,8,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
 Thursday,2,21CSC201J,"Data Structures and Algorithms",BW304,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
 Thursday,3,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
-Thursday,7,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Thursday,8,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Friday,1,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Friday,2,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Friday,3,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Friday,6,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Thursday,7,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
+Thursday,8,21CSE424T,"Deep Learning for Data Analytics",BW206,"Dr. Jayalakshmi S",NO,NO
 Friday,7,21CSC201J,"Data Structures and Algorithms",DW303,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO

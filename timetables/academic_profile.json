@@ -781,6 +781,36 @@
       "department": "CSE-ETECH"
     },
     {
+      "faculty_id": "Mr. K. Virupakshan",
+      "name": "Mr. K. Virupakshan",
+      "department": "CSE-ETECH"
+    },
+    {
+      "faculty_id": "Dr. S. Kannan",
+      "name": "Dr. S. Kannan",
+      "department": "MBA"
+    },
+    {
+      "faculty_id": "Dr. Anbarasu K. G.",
+      "name": "Dr. Anbarasu K. G.",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "Dr. A. Lalitha Saravanan",
+      "name": "Dr. A. Lalitha Saravanan",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "Dr. R. Naveenkumar",
+      "name": "Dr. R. Naveenkumar",
+      "department": "MECH"
+    },
+    {
+      "faculty_id": "NF",
+      "name": "NF",
+      "department": "MBA"
+    },
+    {
       "faculty_id": "Ms. S. Dhivya",
       "name": "Ms. S. Dhivya",
       "department": "CSE-ETECH"
@@ -2656,7 +2686,7 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21CSE415T",
       "assigned_faculty_ids": [
-        "Dr. B. Dhiyanesh"
+        "Mr. K. Virupakshan"
       ]
     },
     {
@@ -2670,21 +2700,21 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21CSE454T",
       "assigned_faculty_ids": [
-        "Ullagammi"
+        "Dr. M. Ulagammai"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21GNH401T",
       "assigned_faculty_ids": [
-        "Dr. R. Dayana"
+        "Dr. S. Bharathi"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-AIML-Sec-A",
       "course_code": "21MEO110T",
       "assigned_faculty_ids": [
-        "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        "Dr. Anbarasu K. G."
       ]
     },
     {
@@ -2712,7 +2742,7 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21CSE415T",
       "assigned_faculty_ids": [
-        "Dr. B. Dhiyanesh"
+        "Mr. K. Virupakshan"
       ]
     },
     {
@@ -2733,28 +2763,28 @@
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21GNH401T",
       "assigned_faculty_ids": [
-        "Ms. J. Nivitha"
+        "Mr. M. Rajavel"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-AIML-Sec-B",
       "course_code": "21MEO110T",
       "assigned_faculty_ids": [
-        "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_B"
+        "Dr. A. Lalitha Saravanan"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-BDA-Sec-A",
       "course_code": "21CSE295T",
       "assigned_faculty_ids": [
-        "TBD_CSE-ETECH_21CSE295T_Y4_B.Tech-BDA_Sec_A"
+        "Mr. K. Virupakshan"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-BDA-Sec-A",
       "course_code": "21CSE421T",
       "assigned_faculty_ids": [
-        "mba_bda"
+        "Dr. S. Kannan"
       ]
     },
     {
@@ -2768,21 +2798,21 @@
       "cohort_id": "Y4_B.Tech-BDA-Sec-A",
       "course_code": "21CSE424T",
       "assigned_faculty_ids": [
-        "Dr. P. Jayanthi"
+        "Dr. Jayalakshmi S"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-BDA-Sec-A",
       "course_code": "21GNH401T",
       "assigned_faculty_ids": [
-        "Mr. M. Rajavel"
+        "Ms. Sowmiya V"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-BDA-Sec-A",
       "course_code": "21MEO110T",
       "assigned_faculty_ids": [
-        "TBD_MECH_21MEO110T_Y4_B.Tech-BDA_Sec_A"
+        "Dr. R. Naveenkumar"
       ]
     },
     {
@@ -2803,14 +2833,14 @@
       "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
       "course_code": "21CSE421T",
       "assigned_faculty_ids": [
-        "mba_csbs"
+        "Dr. S. Kannan"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
       "course_code": "21CSE424T",
       "assigned_faculty_ids": [
-        "Dr. Jayalakshmi S"
+        "Dr. P. Jayanthi"
       ]
     },
     {
@@ -2824,14 +2854,14 @@
       "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
       "course_code": "21MGH401T",
       "assigned_faculty_ids": [
-        "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        "NF"
       ]
     },
     {
       "cohort_id": "Y4_B.Tech-CSBS-Sec-A",
       "course_code": "21MGH402T",
       "assigned_faculty_ids": [
-        "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        "Mr. K. Virupakshan"
       ]
     }
   ]

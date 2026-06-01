@@ -53,85 +53,17 @@
         "conflict_details": null
       }
     ],
-    "0": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_0",
-        "course_code": "21CSE424T",
-        "course_name": "Deep Learning for Data Analytics",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Dr. P. Jayanthi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "1": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_1",
-        "course_code": "21CSE424T",
-        "course_name": "Deep Learning for Data Analytics",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Dr. P. Jayanthi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "7": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_2",
-        "course_code": "21CSE424T",
-        "course_name": "Deep Learning for Data Analytics",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Dr. P. Jayanthi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "10": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_3",
-        "course_code": "21CSE424T",
-        "course_name": "Deep Learning for Data Analytics",
-        "room_assigned": "BW206_Y4",
-        "instructors": [
-          "Dr. P. Jayanthi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
     "30": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_4",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21CSE424T",
         "course_name": "Deep Learning for Data Analytics",
-        "room_assigned": "BW206_Y4",
+        "room_assigned": "BW207_Y4",
         "instructors": [
           "Dr. P. Jayanthi"
         ],
         "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
+          "Y4_B.Tech-CSBS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -140,15 +72,83 @@
     ],
     "31": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE424T_Y4_B.Tech-BDA_Sec_A_occ_5",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21CSE424T",
         "course_name": "Deep Learning for Data Analytics",
-        "room_assigned": "BW206_Y4",
+        "room_assigned": "BW207_Y4",
         "instructors": [
           "Dr. P. Jayanthi"
         ],
         "cohorts": [
-          "Y4_B.Tech-BDA-Sec-A"
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_5",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. P. Jayanthi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
