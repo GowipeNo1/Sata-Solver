@@ -53,11 +53,11 @@ export default function DashboardPage() {
   // ─── Helper: Parse Year Category from Key ──────────────────────────────────
   const getYearCategory = (key: string): string => {
     const k = key.toUpperCase();
+    if (k.includes("M.TECH") || k.includes("MTECH")) return "MTech";
     if (k.startsWith("Y1") || k.includes("YEAR-1") || k.includes("YEAR1")) return "Y1";
     if (k.startsWith("Y2") || k.includes("YEAR-2") || k.includes("YEAR2")) return "Y2";
     if (k.startsWith("Y3") || k.includes("YEAR-3") || k.includes("YEAR3")) return "Y3";
     if (k.startsWith("Y4") || k.includes("YEAR-4") || k.includes("YEAR4")) return "Y4";
-    if (k.includes("M.TECH") || k.includes("MTECH")) return "MTech";
     return "other";
   };
 
