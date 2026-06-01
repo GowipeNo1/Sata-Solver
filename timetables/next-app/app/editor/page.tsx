@@ -76,7 +76,7 @@ export default function EditorPage() {
 
   // ─── Other-Dept Faculty Limit ───────────────────────────────────────────────
   const [academicProfile, setAcademicProfile] = useState<AcademicProfile | null>(null);
-  const [otherDeptLimits, setOtherDeptLimits] = useState<Record<string, number>>({});
+  const [subjectLimits, setSubjectLimits] = useState<Record<string, number>>({});
   const [isResolving, setIsResolving] = useState<boolean>(false);
   const [saveAttempt, setSaveAttempt] = useState<number>(0);
 
@@ -174,14 +174,36 @@ export default function EditorPage() {
         if (!response.ok) throw new Error("Failed to fetch profile");
         const profile: AcademicProfile = await response.json();
         setAcademicProfile(profile);
-        // Calculate initial other-dept counts per department
+        // Calculate initial other-dept limits per subject code
         const initialLimits: Record<string, number> = {};
-        (profile.faculties || []).forEach((f) => {
-          if (f.department !== HOME_DEPARTMENT) {
-            initialLimits[f.department] = (initialLimits[f.department] || 0) + 1;
-          }
+        const teachingsByCode: Record<string, typeof profile.teachings> = {};
+        (profile.teachings || []).forEach((t) => {
+          if (!teachingsByCode[t.course_code]) teachingsByCode[t.course_code] = [];
+          teachingsByCode[t.course_code].push(t);
         });
-        setOtherDeptLimits(initialLimits);
+
+        for (const [courseCode, subjectTeachings] of Object.entries(teachingsByCode)) {
+          const fidsInUse = new Set<string>();
+          subjectTeachings.forEach((t) => {
+            t.assigned_faculty_ids?.forEach((fid) => fidsInUse.add(fid));
+          });
+
+          let isOtherDept = false;
+          const otherDeptTbdFids = new Set<string>();
+          for (const fid of fidsInUse) {
+            if (fid.startsWith("TBD_")) {
+              const foundFac = profile.faculties?.find((f) => f.faculty_id === fid);
+              if (foundFac && foundFac.department !== HOME_DEPARTMENT) {
+                otherDeptTbdFids.add(fid);
+                isOtherDept = true;
+              }
+            }
+          }
+          if (isOtherDept && otherDeptTbdFids.size > 0) {
+            initialLimits[courseCode] = otherDeptTbdFids.size;
+          }
+        }
+        setSubjectLimits(initialLimits);
       } catch (err) {
         console.error("Profile load error:", err);
       }
@@ -282,20 +304,55 @@ export default function EditorPage() {
 
   // ─── Other-Dept Faculty Computations ──────────────────────────────────────────
 
-  const deptCounts = useMemo(() => {
-    if (!academicProfile) return { home: 0, other: 0, total: 0, breakdown: {} as Record<string, number>, maxOther: 0 };
-    const breakdown: Record<string, number> = {};
-    let home = 0;
-    let other = 0;
-    for (const f of academicProfile.faculties || []) {
-      if (f.department === HOME_DEPARTMENT) {
-        home++;
-      } else {
-        other++;
-        breakdown[f.department] = (breakdown[f.department] || 0) + 1;
+  const otherDeptSubjects = useMemo(() => {
+    if (!academicProfile || !academicProfile.teachings || !academicProfile.faculties) return [];
+    const subjectsMap: Record<string, {
+      courseCode: string;
+      courseName: string;
+      department: string;
+      totalSections: number;
+      currentLimit: number;
+    }> = {};
+
+    // Group teachings by course_code
+    const teachingsByCode: Record<string, typeof academicProfile.teachings> = {};
+    academicProfile.teachings.forEach((t) => {
+      if (!teachingsByCode[t.course_code]) teachingsByCode[t.course_code] = [];
+      teachingsByCode[t.course_code].push(t);
+    });
+
+    for (const [courseCode, subjectTeachings] of Object.entries(teachingsByCode)) {
+      const fidsInUse = new Set<string>();
+      subjectTeachings.forEach((t) => {
+        t.assigned_faculty_ids?.forEach((fid) => fidsInUse.add(fid));
+      });
+
+      let deptName: string | null = null;
+      const otherDeptTbdFids = new Set<string>();
+
+      for (const fid of fidsInUse) {
+        if (fid.startsWith("TBD_")) {
+          const foundFac = academicProfile.faculties.find((f) => f.faculty_id === fid);
+          if (foundFac && foundFac.department !== HOME_DEPARTMENT) {
+            otherDeptTbdFids.add(fid);
+            deptName = foundFac.department;
+          }
+        }
+      }
+
+      if (otherDeptTbdFids.size > 0 && deptName) {
+        const subInfo = academicProfile.subjects?.find((s) => s.course_code === courseCode);
+        const courseName = subInfo?.course_name || courseCode;
+        subjectsMap[courseCode] = {
+          courseCode,
+          courseName,
+          department: deptName,
+          totalSections: subjectTeachings.length,
+          currentLimit: otherDeptTbdFids.size,
+        };
       }
     }
-    return { home, other, total: home + other, breakdown, maxOther: other };
+    return Object.values(subjectsMap).sort((a, b) => a.courseCode.localeCompare(b.courseCode));
   }, [academicProfile]);
 
   async function handleApplyFacultyLimit() {
@@ -315,7 +372,7 @@ export default function EditorPage() {
       const response = await fetch(`${API_URL}/api/profile/faculty-limit`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ limits: otherDeptLimits }),
+        body: JSON.stringify({ subject_limits: subjectLimits }),
       });
 
       if (!response.ok) {
@@ -384,12 +441,35 @@ export default function EditorPage() {
         const profile: AcademicProfile = await profResponse.json();
         setAcademicProfile(profile);
         const initialLimits: Record<string, number> = {};
-        (profile.faculties || []).forEach((f) => {
-          if (f.department !== HOME_DEPARTMENT) {
-            initialLimits[f.department] = (initialLimits[f.department] || 0) + 1;
-          }
+        
+        const teachingsByCode: Record<string, typeof profile.teachings> = {};
+        (profile.teachings || []).forEach((t) => {
+          if (!teachingsByCode[t.course_code]) teachingsByCode[t.course_code] = [];
+          teachingsByCode[t.course_code].push(t);
         });
-        setOtherDeptLimits(initialLimits);
+
+        for (const [courseCode, subjectTeachings] of Object.entries(teachingsByCode)) {
+          const fidsInUse = new Set<string>();
+          subjectTeachings.forEach((t) => {
+            t.assigned_faculty_ids?.forEach((fid) => fidsInUse.add(fid));
+          });
+
+          let isOtherDept = false;
+          const otherDeptTbdFids = new Set<string>();
+          for (const fid of fidsInUse) {
+            if (fid.startsWith("TBD_")) {
+              const foundFac = profile.faculties?.find((f) => f.faculty_id === fid);
+              if (foundFac && foundFac.department !== HOME_DEPARTMENT) {
+                otherDeptTbdFids.add(fid);
+                isOtherDept = true;
+              }
+            }
+          }
+          if (isOtherDept && otherDeptTbdFids.size > 0) {
+            initialLimits[courseCode] = otherDeptTbdFids.size;
+          }
+        }
+        setSubjectLimits(initialLimits);
       }
     } catch (err: any) {
       showToast(`❌ ${err.message || "Failed to apply faculty limits"}`, "error");
@@ -1772,47 +1852,55 @@ export default function EditorPage() {
                 <span>🏫</span> Other Dept. Faculty Limits
               </h4>
 
-              {/* Department steppers container */}
+              {/* Subject steppers container */}
               <div
                 style={{
                   display: "flex",
                   flexDirection: "column",
                   gap: "0.6rem",
-                  maxHeight: "220px",
+                  maxHeight: "300px",
                   overflowY: "auto",
                   paddingRight: "0.25rem",
                 }}
               >
-                {Object.entries(deptCounts.breakdown)
-                  .sort((a, b) => b[1] - a[1])
-                  .map(([dept, maxCount]) => {
-                    const currentVal = otherDeptLimits[dept] ?? maxCount;
-                    return (
-                      <div
-                        key={dept}
-                        style={{
-                          display: "flex",
-                          alignItems: "center",
-                          justifyContent: "space-between",
-                          background: "rgba(0, 0, 0, 0.15)",
-                          padding: "0.4rem 0.6rem",
-                          borderRadius: "var(--radius-md)",
-                          border: "1px solid rgba(255, 255, 255, 0.02)",
-                        }}
-                      >
-                        <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--text-heading)" }}>
-                          {dept}
-                        </span>
-                        
-                        <div style={{ display: "flex", alignItems: "center", gap: "0.4rem" }}>
+                {otherDeptSubjects.map((sub) => {
+                  const currentVal = subjectLimits[sub.courseCode] ?? sub.currentLimit;
+                  const maxCount = sub.totalSections;
+                  return (
+                    <div
+                      key={sub.courseCode}
+                      style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: "0.4rem",
+                        background: "rgba(0, 0, 0, 0.15)",
+                        padding: "0.6rem 0.8rem",
+                        borderRadius: "var(--radius-md)",
+                        border: "1px solid rgba(255, 255, 255, 0.02)",
+                      }}
+                    >
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
+                        <div style={{ display: "flex", flexDirection: "column", gap: "0.15rem", maxWidth: "70%" }}>
+                          <span style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--accent2, #58a6ff)" }}>
+                            {sub.courseCode} ({sub.department})
+                          </span>
+                          <span style={{ fontSize: "0.75rem", color: "var(--text-main)", fontWeight: 500, lineHeight: "1.2" }}>
+                            {sub.courseName}
+                          </span>
+                          <span style={{ fontSize: "0.65rem", color: "var(--text-muted)", marginTop: "0.1rem" }}>
+                            Total Classes/Sections: {sub.totalSections}
+                          </span>
+                        </div>
+
+                        <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", alignSelf: "center" }}>
                           <button
                             onClick={() => {
-                              setOtherDeptLimits((prev) => ({
+                              setSubjectLimits((prev) => ({
                                 ...prev,
-                                [dept]: Math.max(0, currentVal - 1),
+                                [sub.courseCode]: Math.max(1, currentVal - 1),
                               }));
                             }}
-                            disabled={currentVal <= 0 || isResolving}
+                            disabled={currentVal <= 1 || isResolving}
                             style={{
                               width: "22px",
                               height: "22px",
@@ -1822,8 +1910,8 @@ export default function EditorPage() {
                               color: "var(--text-heading)",
                               fontSize: "0.85rem",
                               fontWeight: 700,
-                              cursor: currentVal <= 0 || isResolving ? "not-allowed" : "pointer",
-                              opacity: currentVal <= 0 || isResolving ? 0.35 : 1,
+                              cursor: currentVal <= 1 || isResolving ? "not-allowed" : "pointer",
+                              opacity: currentVal <= 1 || isResolving ? 0.35 : 1,
                               display: "flex",
                               alignItems: "center",
                               justifyContent: "center",
@@ -1831,16 +1919,16 @@ export default function EditorPage() {
                           >
                             −
                           </button>
-                          
+
                           <span style={{ fontSize: "0.82rem", fontWeight: 700, minWidth: "20px", textAlign: "center", color: "var(--primary)" }}>
                             {currentVal}
                           </span>
-                          
+
                           <button
                             onClick={() => {
-                              setOtherDeptLimits((prev) => ({
+                              setSubjectLimits((prev) => ({
                                 ...prev,
-                                [dept]: Math.min(maxCount, currentVal + 1),
+                                [sub.courseCode]: Math.min(maxCount, currentVal + 1),
                               }));
                             }}
                             disabled={currentVal >= maxCount || isResolving}
@@ -1864,8 +1952,9 @@ export default function EditorPage() {
                           </button>
                         </div>
                       </div>
-                    );
-                  })}
+                    </div>
+                  );
+                })}
               </div>
 
               {/* Apply button */}
@@ -1873,9 +1962,10 @@ export default function EditorPage() {
                 onClick={handleApplyFacultyLimit}
                 disabled={
                   isResolving ||
-                  Object.entries(otherDeptLimits).every(([dept, val]) => {
-                    const originalCount = deptCounts.breakdown[dept] ?? 0;
-                    return val === originalCount;
+                  otherDeptSubjects.length === 0 ||
+                  Object.entries(subjectLimits).every(([courseCode, val]) => {
+                    const originalSub = otherDeptSubjects.find((s) => s.courseCode === courseCode);
+                    return val === originalSub?.currentLimit;
                   })
                 }
                 className="btn btn-primary"
