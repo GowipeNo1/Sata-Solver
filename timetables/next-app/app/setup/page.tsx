@@ -650,12 +650,12 @@ export default function SetupPage() {
                           ) : (
                             // Row Static Display
                             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
-                              {t.assigned_faculty_ids.map((fid) => {
+                              {t.assigned_faculty_ids.map((fid, fIdx) => {
                                 const isTBD = fid.startsWith("TBD_");
                                 const resolvedName = profile.faculties.find((f) => f.faculty_id === fid)?.name || fid;
                                 return (
                                   <span
-                                    key={fid}
+                                    key={`${fid}-${fIdx}`}
                                     className="badge"
                                     style={{
                                       background: isTBD ? "rgba(210, 153, 34, 0.12)" : "rgba(63, 185, 80, 0.12)",
@@ -797,7 +797,7 @@ export default function SetupPage() {
             </thead>
             <tbody>
               {filteredFaculties.map((f, i) => (
-                <tr key={f.faculty_id} style={{ borderBottom: "1px solid var(--border-color)" }}>
+                <tr key={`${f.faculty_id}-${i}`} style={{ borderBottom: "1px solid var(--border-color)" }}>
                   <td style={{ padding: "0.55rem 0.75rem", color: "var(--text-muted)", fontSize: "0.75rem" }}>{i + 1}</td>
                   <td style={{ padding: "0.55rem 0.75rem", color: "var(--text-heading)", fontWeight: 500 }}>{f.name}</td>
                   <td style={{ padding: "0.55rem 0.75rem" }}>
