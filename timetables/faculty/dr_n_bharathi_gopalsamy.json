@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 8,
+  "total_active_periods": 12,
   "grid_data": {
-    "17": [
+    "22": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC302J",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSC302J",
@@ -32,11 +32,26 @@
           "Y3_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_2'"
+      },
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSC302J",
+        "course_name": "COMPUTER NETWORKS",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_1'"
       }
     ],
-    "8": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSC302J",
@@ -53,7 +68,7 @@
         "conflict_details": null
       }
     ],
-    "1": [
+    "27": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_3",
         "course_code": "21CSC302J",
@@ -66,11 +81,9 @@
           "Y3_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "9": [
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_0'"
+      },
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC302J",
@@ -83,11 +96,11 @@
           "Y3_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_3'"
       }
     ],
-    "0": [
+    "33": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC302J",
@@ -104,9 +117,9 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "17": [
       {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_2",
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
         "room_assigned": "BW304",
@@ -123,15 +136,100 @@
     ],
     "18": [
       {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_3",
-        "course_code": "21CSC302J",
-        "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW304",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
         "instructors": [
           "Dr. N. Bharathi Gopalsamy"
         ],
         "cohorts": [
-          "Y3_B.Tech-AIML-Sec-B"
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_3",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_4",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_5",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,

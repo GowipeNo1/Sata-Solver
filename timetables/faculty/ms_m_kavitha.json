@@ -2,9 +2,45 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 16,
   "grid_data": {
-    "13": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-7",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-7",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
         "room_assigned": "LAB-1",
@@ -20,48 +56,12 @@
         "conflict_details": null
       }
     ],
-    "14": [
+    "27": [
       {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
         "room_assigned": "LAB-1",
-        "instructors": [
-          "NF-4",
-          "Ms. M. Kavitha"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "22": [
-      {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSC203P",
-        "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-2",
-        "instructors": [
-          "NF-4",
-          "Ms. M. Kavitha"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "23": [
-      {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSC203P",
-        "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-2",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -79,7 +79,7 @@
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -97,7 +97,7 @@
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -110,12 +110,12 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-5",
+        "room_assigned": "LAB-3",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -128,12 +128,12 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "7": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-5",
+        "room_assigned": "LAB-3",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -146,7 +146,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE326T",
@@ -163,7 +163,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE326T",
@@ -180,7 +180,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSE326T",
@@ -197,15 +197,15 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "15": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21GNP301L_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21GNP301L",
         "course_name": "COMMUNITY CONNECT",
         "room_assigned": "BW302",
         "instructors": [
-          "Ms. S. Dhivya",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "Ms. S. Dhivya"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-A"
@@ -215,7 +215,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "14": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSE326T",
@@ -232,7 +232,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "35": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSE326T",
@@ -249,7 +249,7 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSE326T",
@@ -266,15 +266,15 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21GNP301L",
         "course_name": "COMMUNITY CONNECT",
         "room_assigned": "BW304",
         "instructors": [
-          "Ms. S. Dhivya",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "Ms. S. Dhivya"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"

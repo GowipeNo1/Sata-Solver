@@ -2,7 +2,7 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 3,
   "grid_data": {
-    "15": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_0",
         "course_code": "21ECO550T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "17": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_1",
         "course_code": "21ECO550T",
@@ -36,7 +36,7 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21ECO550T_Y2_M.Tech_Sec_A_occ_2",
         "course_code": "21ECO550T",

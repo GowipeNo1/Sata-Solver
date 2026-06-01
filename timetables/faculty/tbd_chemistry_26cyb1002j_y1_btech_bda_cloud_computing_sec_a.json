@@ -2,18 +2,54 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 4,
   "grid_data": {
-    "8": [
+    "0": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_0",
         "course_code": "26CYB1002J",
         "course_name": "Chemistry for Computer Science",
-        "room_assigned": "CW102",
+        "room_assigned": "CW107",
         "instructors": [
           "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_1",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "BW207",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_2",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "DW303",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -22,52 +58,16 @@
     ],
     "16": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_1",
-        "course_code": "26CYB1002J",
-        "course_name": "Chemistry for Computer Science",
-        "room_assigned": "CW106",
-        "instructors": [
-          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
-        ],
-        "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "24": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_2",
-        "course_code": "26CYB1002J",
-        "course_name": "Chemistry for Computer Science",
-        "room_assigned": "BW207",
-        "instructors": [
-          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
-        ],
-        "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "33": [
-      {
         "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_3",
         "course_code": "26CYB1002J",
         "course_name": "Chemistry for Computer Science",
-        "room_assigned": "DW302",
+        "room_assigned": "CW105",
         "instructors": [
           "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

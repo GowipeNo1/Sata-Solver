@@ -50,8 +50,10 @@ class GraphSolverEngine:
         self.events_dict = {e.id: e for e in events}
         
         # Resource -> list of (optional) intervals for NoOverlap
-        # Key: (resource_type, resource_id)  Value: list of IntervalVar
-        self._resource_intervals: Dict[Tuple[ResourceType, str], List[Any]] = {}
+        # Key: (resource_type, resource_id, suffix)  Value: list of IntervalVar
+        self._resource_intervals: Dict[Tuple[ResourceType, str, str], List[Any]] = {}
+        # Custom tracking for faculty intervals with course codes to allow combined elective overlaps
+        self._custom_faculty_intervals: Dict[Tuple[str, str], List[Tuple[Any, str]]] = {}
 
         # Identify non-anchor elective events to bypass cohort NoOverlap constraints
         self._elective_event_ids: Set[str] = set()
@@ -71,8 +73,20 @@ class GraphSolverEngine:
                     self._non_anchor_event_ids.add(evt_id)
 
     def _add_resource_interval(self, res_type: ResourceType, res_id: str, interval_var: Any, is_y4: bool = False):
-        suffix = "Y4" if is_y4 else "Y1-Y3"
-        key = (res_type, res_id, suffix)
+        if res_type == ResourceType.STUDENT_COHORT and is_y4:
+            return  # Skip Y4 section overlaps since electives are not modeled as ElectiveGroups
+            
+        # Faculty overlaps are tracked in custom pairwise checks, so skip here
+        if res_type == ResourceType.FACULTY:
+            return
+
+        # LAB rooms are shared across all years, so use suffix 'CONCURRENT' to prevent Y1-Y3 and Y4 overlaps
+        if res_type == ResourceType.ROOM and res_id.startswith("LAB-"):
+            key = (res_type, res_id, "CONCURRENT")
+        else:
+            suffix = "Y4" if is_y4 else "Y1-Y3"
+            key = (res_type, res_id, suffix)
+            
         if key not in self._resource_intervals:
             self._resource_intervals[key] = []
         self._resource_intervals[key].append(interval_var)
@@ -161,8 +175,7 @@ class GraphSolverEngine:
             else:
                 allowed_rooms = [r for r in self.rooms if r.room_type == event.required_room_type]
                 if is_y4:
-                    room_ids = {rm.id for rm in self.rooms}
-                    allowed_rooms = [r for r in allowed_rooms if not (f"{r.id}_Y4" in room_ids)]
+                    allowed_rooms = [r for r in allowed_rooms if r.id.endswith("_Y4")]
                 else:
                     allowed_rooms = [r for r in allowed_rooms if not r.id.endswith("_Y4")]
                 room_vars: Dict[str, Any] = {}
@@ -194,9 +207,13 @@ class GraphSolverEngine:
                 "start_day": start_day,
             }
 
-            # Register fixed interval for faculty and cohort NoOverlap
+            # Register fixed interval for faculty (custom track) and cohort NoOverlap
             for f_id in event.required_faculty_ids:
-                self._add_resource_interval(ResourceType.FACULTY, f_id, fixed_interval, is_y4=is_y4)
+                key = (f_id, "CONCURRENT")
+                if key not in self._custom_faculty_intervals:
+                    self._custom_faculty_intervals[key] = []
+                self._custom_faculty_intervals[key].append((fixed_interval, event.subject_code))
+
             for c_id in event.required_cohort_ids:
                 if event.id not in self._non_anchor_event_ids:
                     self._add_resource_interval(ResourceType.STUDENT_COHORT, c_id, fixed_interval, is_y4=is_y4)
@@ -210,8 +227,22 @@ class GraphSolverEngine:
             if len(intervals) > 1:
                 self.model.AddNoOverlap(intervals)
 
+        # Faculty custom pairwise overlap checks across all years (allowing same course code overlap)
+        for (f_id, suffix), intervals_with_codes in self._custom_faculty_intervals.items():
+            n_intervals = len(intervals_with_codes)
+            for i in range(n_intervals):
+                for j in range(i + 1, n_intervals):
+                    int1, code1 = intervals_with_codes[i]
+                    int2, code2 = intervals_with_codes[j]
+                    if code1 != code2:
+                        self.model.AddNoOverlap([int1, int2])
+
         # 2. Day Spreading: instances of the same event spread across different days
         for event in self.events:
+            is_y4 = any(c_id.startswith("Y4") or "Y4" in c_id for c_id in event.required_cohort_ids)
+            if is_y4:
+                continue  # Skip day spreading check for Y4 since they are pre-pinned
+                
             insts_for_evt = [i for i in self.instances if i.parent_event_id == event.id]
             if len(insts_for_evt) <= 1:
                 continue
@@ -450,8 +481,7 @@ class GraphSolverEngine:
             is_y4 = any(c_id.startswith("Y4") or "Y4" in c_id for c_id in event.required_cohort_ids)
             allowed_rooms = [r for r in self.rooms if r.room_type == event.required_room_type]
             if is_y4:
-                room_ids = {rm.id for rm in self.rooms}
-                allowed_rooms = [r for r in allowed_rooms if not (f"{r.id}_Y4" in room_ids)]
+                allowed_rooms = [r for r in allowed_rooms if r.id.endswith("_Y4")]
             else:
                 allowed_rooms = [r for r in allowed_rooms if not r.id.endswith("_Y4")]
             for room in allowed_rooms:

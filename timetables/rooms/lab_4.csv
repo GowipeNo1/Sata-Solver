@@ -1,3 +1,5 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Tuesday,3,26MEE1001L,"Workshop Practice",LAB-4,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",NO,NO
-Tuesday,4,26MEE1001L,"Workshop Practice",LAB-4,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",NO,NO
+Monday,6,21CSC307P,"Machine Learning for Data Analytics",LAB-4,"TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A",NO,NO
+Monday,7,21CSC307P,"Machine Learning for Data Analytics",LAB-4,"TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A",NO,NO
+Tuesday,1,26MEE1001L,"Workshop Practice",LAB-4,"TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A",NO,NO
+Tuesday,2,26MEE1001L,"Workshop Practice",LAB-4,"TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A",NO,NO

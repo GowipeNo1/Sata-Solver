@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 3,
   "grid_data": {
-    "9": [
+    "11": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "DW304",
+        "room_assigned": "BW207",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A"
         ],
@@ -19,12 +19,12 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "23": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "CW107",
+        "room_assigned": "BW206",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A"
         ],
@@ -41,7 +41,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "BW202",
+        "room_assigned": "CW102",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A"
         ],

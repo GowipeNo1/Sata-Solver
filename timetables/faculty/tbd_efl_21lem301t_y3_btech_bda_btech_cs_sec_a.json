@@ -2,7 +2,7 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 1,
   "grid_data": {
-    "0": [
+    "11": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM301T_occ_0",
         "course_code": "21LEM301T",
@@ -12,8 +12,8 @@
           "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

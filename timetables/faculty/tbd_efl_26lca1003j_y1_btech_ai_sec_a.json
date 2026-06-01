@@ -7,7 +7,24 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_0",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "DW304",
+        "room_assigned": "CW106",
+        "instructors": [
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
+        "room_assigned": "BW208",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
         ],
@@ -21,27 +38,10 @@
     ],
     "16": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_1",
-        "course_code": "26LCA1003J",
-        "course_name": "French",
-        "room_assigned": "DW304",
-        "instructors": [
-          "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AI-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "34": [
-      {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_2",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW307",
+        "room_assigned": "DW304",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
         ],

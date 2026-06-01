@@ -2,15 +2,15 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 24,
   "grid_data": {
-    "35": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -20,15 +20,15 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -38,15 +38,15 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "26": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -56,15 +56,15 @@
         "conflict_details": null
       }
     ],
-    "6": [
+    "23": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -74,7 +74,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC202J",
@@ -91,7 +91,7 @@
         "conflict_details": null
       }
     ],
-    "29": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC202J",
@@ -108,7 +108,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSC202J",
@@ -125,7 +125,7 @@
         "conflict_details": null
       }
     ],
-    "14": [
+    "25": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSC202J",
@@ -147,7 +147,7 @@
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -165,7 +165,7 @@
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -178,12 +178,12 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-5",
+        "room_assigned": "LAB-3",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -196,12 +196,12 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "7": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC203P_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC203P",
         "course_name": "Advanced Programming Practice",
-        "room_assigned": "LAB-5",
+        "room_assigned": "LAB-3",
         "instructors": [
           "NF-4",
           "Ms. M. Kavitha"
@@ -214,7 +214,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSS201T",
@@ -231,7 +231,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSS201T",
@@ -248,7 +248,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "27": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSS201T",
@@ -265,7 +265,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSS201T",
@@ -282,12 +282,12 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "29": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-3",
         "instructors": [
           "Dr. Neelam Sanjeev Kumar"
         ],
@@ -299,12 +299,12 @@
         "conflict_details": null
       }
     ],
-    "38": [
+    "30": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-3",
         "instructors": [
           "Dr. Neelam Sanjeev Kumar"
         ],
@@ -316,7 +316,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "35": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21LEM201T_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21LEM201T",
@@ -333,7 +333,7 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21MAB201T",
@@ -367,7 +367,7 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21MAB201T",
@@ -384,7 +384,7 @@
         "conflict_details": null
       }
     ],
-    "13": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21MAB201T",
@@ -401,7 +401,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "34": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21PDM201L_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21PDM201L",

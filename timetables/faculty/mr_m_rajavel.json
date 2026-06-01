@@ -1,80 +1,80 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 8,
+  "total_active_periods": 10,
   "grid_data": {
-    "23": [
+    "26": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_0",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW204",
+        "room_assigned": "BW202",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "26": [
+    "19": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_1",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW305",
+        "room_assigned": "BW207",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "6": [
+    "34": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_2",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW302",
+        "room_assigned": "DW304",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "8": [
+    "7": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_3",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW305",
+        "room_assigned": "CW102",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "17": [
+    "0": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21GNP301L_occ_0",
         "course_code": "21GNP301L",
@@ -84,15 +84,15 @@
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "3": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_0",
         "course_code": "21GNH401T",
@@ -109,7 +109,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_1",
         "course_code": "21GNH401T",
@@ -126,9 +126,43 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_3",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "39": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21GNH401T_Y4_B.Tech-BDA_Sec_A_occ_4",
         "course_code": "21GNH401T",
         "course_name": "Behavorial Psychology",
         "room_assigned": "BW206_Y4",

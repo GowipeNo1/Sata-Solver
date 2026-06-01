@@ -1,105 +1,52 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 23,
+  "total_active_periods": 20,
   "grid_data": {
-    "37": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26BTB1001T_occ_1",
-        "course_code": "26BTB1001T",
-        "course_name": "Introduction to Computational Biology",
-        "room_assigned": "CW105",
-        "instructors": [
-          "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
-        ],
-        "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "3": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_0",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "CW105",
-        "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "11": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_3",
-        "course_code": "21CSS201T",
-        "course_name": "Computer Organization and Architecture",
-        "room_assigned": "CW105",
-        "instructors": [
-          "Dr. R. Preetha"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
     "16": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1004J_Y1_B.Tech-AI_Sec_A_occ_1",
-        "course_code": "26LCA1004J",
-        "course_name": "German",
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_3",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
         "room_assigned": "CW105",
         "instructors": [
-          "TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A"
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_B.Tech-AI-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "2": [
+    "15": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_1",
-        "course_code": "26LCA1003J",
-        "course_name": "French",
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_2",
+        "course_code": "21CSC301T",
+        "course_name": "FORMAL LANGUAGE AND AUTOMATA",
         "room_assigned": "CW105",
         "instructors": [
-          "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
+          "NF-7"
         ],
         "cohorts": [
-          "Y1_B.Tech-CS-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "35": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -109,15 +56,15 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -127,15 +74,15 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "26": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -145,15 +92,15 @@
         "conflict_details": null
       }
     ],
-    "6": [
+    "23": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW105",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
@@ -163,7 +110,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC202J",
@@ -180,7 +127,7 @@
         "conflict_details": null
       }
     ],
-    "29": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC202J",
@@ -197,7 +144,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSC202J",
@@ -214,7 +161,7 @@
         "conflict_details": null
       }
     ],
-    "14": [
+    "25": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC202J_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSC202J",
@@ -231,7 +178,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSS201T",
@@ -248,7 +195,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSS201T",
@@ -265,7 +212,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "27": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSS201T",
@@ -282,7 +229,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSS201T_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSS201T",
@@ -299,7 +246,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "35": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21LEM201T_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21LEM201T",
@@ -316,7 +263,7 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21MAB201T",
@@ -350,7 +297,7 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21MAB201T",
@@ -367,7 +314,7 @@
         "conflict_details": null
       }
     ],
-    "13": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21MAB201T_Y2_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21MAB201T",
@@ -384,7 +331,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "34": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21PDM201L_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21PDM201L",

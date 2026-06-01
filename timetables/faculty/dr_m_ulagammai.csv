@@ -1,5 +1,5 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,3,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
-Tuesday,4,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
-Wednesday,2,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
-Thursday,2,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Monday,2,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Tuesday,1,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Thursday,4,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Friday,7,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO

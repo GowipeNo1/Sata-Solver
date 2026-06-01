@@ -1,57 +1,5 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 3,
-  "grid_data": {
-    "2": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_0",
-        "course_code": "21CSE458T",
-        "course_name": "Wireless and Mobile Communication",
-        "room_assigned": "BW207_Y4",
-        "instructors": [
-          "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "35": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_1",
-        "course_code": "21CSE458T",
-        "course_name": "Wireless and Mobile Communication",
-        "room_assigned": "BW207_Y4",
-        "instructors": [
-          "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "24": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_2",
-        "course_code": "21CSE458T",
-        "course_name": "Wireless and Mobile Communication",
-        "room_assigned": "BW207_Y4",
-        "instructors": [
-          "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ]
-  }
+  "total_active_periods": 0,
+  "grid_data": {}
 }

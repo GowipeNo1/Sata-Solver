@@ -1,24 +1,24 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,21MAC505T,"Linear Algebra and Statistical Methods",DW301,"TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",NO,NO
-Monday,2,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
-Monday,3,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Monday,2,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
 Monday,4,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Monday,6,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
-Monday,7,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
-Tuesday,1,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
-Tuesday,2,21MAC505T,"Linear Algebra and Statistical Methods",DW301,"TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",NO,NO
-Tuesday,3,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Tuesday,4,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
-Tuesday,6,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
+Monday,6,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Monday,8,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
+Tuesday,1,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Tuesday,2,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
+Tuesday,3,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Tuesday,4,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
 Wednesday,1,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Wednesday,2,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
-Wednesday,3,21MAC505T,"Linear Algebra and Statistical Methods",DW301,"TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",NO,NO
-Wednesday,4,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Wednesday,4,21CSM501L,"PROFESSIONAL SOFT SKILLS-I",DW301,"TBD_EFL_21CSM501L_Y1_M.Tech_Sec_A",NO,NO
+Wednesday,6,21MAC505T,"Linear Algebra and Statistical Methods",DW301,"TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",NO,NO
 Thursday,1,21MAC505T,"Linear Algebra and Statistical Methods",DW301,"TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",NO,NO
-Thursday,2,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
-Thursday,3,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
-Thursday,4,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
-Friday,1,21CSM501L,"PROFESSIONAL SOFT SKILLS-I",DW301,"TBD_EFL_21CSM501L_Y1_M.Tech_Sec_A",NO,NO
-Friday,2,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Friday,3,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Thursday,2,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
+Thursday,4,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO
+Thursday,6,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
+Thursday,8,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Friday,1,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Friday,2,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
+Friday,3,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
 Friday,4,21CSC534J,"Python for Data Science",DW301,"Dr. P. Jayanthi",NO,NO
+Friday,6,21MAC505T,"Linear Algebra and Statistical Methods",DW301,"TBD_MATHS_21MAC505T_Y1_M.Tech_Sec_A",NO,NO
+Friday,7,21CSC528J,"Applied Machine Learning Algorithms",DW301,"Dr. M. Ulagammai",NO,NO

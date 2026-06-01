@@ -707,9 +707,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -726,9 +726,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -745,9 +745,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -1227,9 +1227,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1246,9 +1246,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1265,9 +1265,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -2283,8 +2283,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -2301,8 +2301,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -2319,8 +2319,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -3572,8 +3572,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3591,8 +3591,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3610,8 +3610,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3629,8 +3629,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3647,8 +3647,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3665,8 +3665,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3683,8 +3683,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3701,8 +3701,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3719,8 +3719,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3737,8 +3737,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3755,8 +3755,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3773,8 +3773,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3791,8 +3791,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -3809,8 +3809,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4449,8 +4449,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4467,8 +4467,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4485,8 +4485,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4503,8 +4503,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4521,8 +4521,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4539,8 +4539,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4557,8 +4557,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4575,8 +4575,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4593,8 +4593,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4611,8 +4611,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4629,8 +4629,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4867,8 +4867,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4885,8 +4885,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4903,8 +4903,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4921,8 +4921,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4939,8 +4939,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4957,8 +4957,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4975,8 +4975,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4993,8 +4993,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5011,8 +5011,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5029,8 +5029,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5047,8 +5047,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5303,8 +5303,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5322,8 +5322,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5341,8 +5341,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5360,8 +5360,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5378,8 +5378,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5396,8 +5396,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5414,8 +5414,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5432,8 +5432,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5450,8 +5450,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5468,8 +5468,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5486,8 +5486,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5504,8 +5504,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5522,8 +5522,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5540,8 +5540,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -6954,8 +6954,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -6972,8 +6972,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -6990,8 +6990,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7008,8 +7008,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7026,8 +7026,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7044,8 +7044,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7062,8 +7062,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7080,8 +7080,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7098,8 +7098,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7404,8 +7404,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7422,8 +7422,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7440,8 +7440,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7458,8 +7458,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7476,8 +7476,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7494,8 +7494,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7512,8 +7512,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7530,8 +7530,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7548,8 +7548,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -8264,7 +8264,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -8296,7 +8296,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -8328,7 +8328,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -8360,7 +8360,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -8392,7 +8392,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -8424,7 +8424,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -9055,7 +9055,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -9087,7 +9087,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -9119,7 +9119,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -9151,7 +9151,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -9183,7 +9183,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -9215,7 +9215,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -10767,8 +10767,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10786,8 +10786,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10805,8 +10805,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10824,8 +10824,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11121,8 +11121,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11139,8 +11139,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11157,8 +11157,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11175,8 +11175,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11377,8 +11377,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11396,8 +11396,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11415,8 +11415,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11434,8 +11434,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11826,8 +11826,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": true,
@@ -11859,8 +11859,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11877,8 +11877,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11895,8 +11895,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -12379,8 +12379,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -12397,8 +12397,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13208,8 +13208,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13226,8 +13226,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13244,8 +13244,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": true,
@@ -13277,8 +13277,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13514,8 +13514,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13532,8 +13532,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13550,8 +13550,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13568,8 +13568,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13655,9 +13655,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13674,9 +13674,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13693,9 +13693,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13712,9 +13712,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13731,9 +13731,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13750,9 +13750,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13838,8 +13838,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13856,8 +13856,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13874,8 +13874,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13892,8 +13892,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13910,8 +13910,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -14082,9 +14082,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14101,9 +14101,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14120,9 +14120,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14139,9 +14139,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14158,9 +14158,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14177,9 +14177,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -15005,7 +15005,7 @@
       "label": "Ms. R. Praba",
       "dto": {
         "view_status": "PROJECTIONS_STABLE",
-        "total_active_periods": 7,
+        "total_active_periods": 10,
         "grid_data": {
           "24": [
             {
@@ -15014,8 +15014,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -15023,6 +15023,36 @@
               "is_elective": false,
               "conflict": false,
               "conflict_details": null
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW202_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-A"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3'"
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW204_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-B"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             }
           ],
           "22": [
@@ -15032,8 +15062,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -15050,8 +15080,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -15093,6 +15123,36 @@
               "is_elective": false,
               "conflict": false,
               "conflict_details": null
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW202_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-A"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4'"
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW204_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-B"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             }
           ],
           "9": [
@@ -15127,6 +15187,132 @@
               "is_elective": false,
               "conflict": false,
               "conflict_details": null
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW202_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-A"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2'"
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW204_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-B"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2'"
+            }
+          ],
+          "18": [
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW202_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-A"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0'"
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW204_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-B"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0'"
+            }
+          ],
+          "19": [
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW202_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-A"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1'"
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW204_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-B"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1'"
+            }
+          ],
+          "26": [
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW202_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-A"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5'"
+            },
+            {
+              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5",
+              "course_code": "21CSE421T",
+              "course_name": "Business Intelligence and Analytics",
+              "room_assigned": "BW204_Y4",
+              "instructors": [
+                "Ms. R. Praba"
+              ],
+              "cohorts": [
+                "Y4_B.Tech-AIML-Sec-B"
+              ],
+              "is_elective": false,
+              "conflict": true,
+              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             }
           ]
         }
@@ -15466,9 +15652,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -15485,9 +15671,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -15504,9 +15690,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -15523,9 +15709,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -15542,9 +15728,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -15561,9 +15747,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -15580,8 +15766,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -15598,8 +15784,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -15616,8 +15802,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -16285,8 +16471,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -16303,8 +16489,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -16321,8 +16507,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -17822,8 +18008,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -17840,8 +18026,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18184,8 +18370,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18281,8 +18467,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -22706,201 +22892,8 @@
       "label": "mba",
       "dto": {
         "view_status": "PROJECTIONS_STABLE",
-        "total_active_periods": 6,
-        "grid_data": {
-          "18": [
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-A"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0'"
-            },
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-B"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0'"
-            }
-          ],
-          "19": [
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-A"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1'"
-            },
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-B"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1'"
-            }
-          ],
-          "21": [
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-A"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2'"
-            },
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-B"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2'"
-            }
-          ],
-          "24": [
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-A"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3'"
-            },
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-B"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3'"
-            }
-          ],
-          "25": [
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-A"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4'"
-            },
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-B"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4'"
-            }
-          ],
-          "26": [
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-A"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5'"
-            },
-            {
-              "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5",
-              "course_code": "21CSE421T",
-              "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
-              "instructors": [
-                "mba"
-              ],
-              "cohorts": [
-                "Y4_B.Tech-AIML-Sec-B"
-              ],
-              "is_elective": false,
-              "conflict": true,
-              "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5'"
-            }
-          ]
-        }
+        "total_active_periods": 0,
+        "grid_data": {}
       },
       "files": {
         "html": "faculty/mba.html",
@@ -23180,8 +23173,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23198,8 +23191,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23315,9 +23308,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23334,9 +23327,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23353,9 +23346,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23744,9 +23737,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -23763,9 +23756,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -23782,9 +23775,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
+                "Ms. Sowmiya V",
                 "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya",
-                "Ms. Sowmiya V"
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -24156,8 +24149,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -24174,8 +24167,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -24192,8 +24185,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -24557,8 +24550,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24575,8 +24568,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24812,8 +24805,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25306,8 +25299,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25325,8 +25318,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25801,8 +25794,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25819,8 +25812,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26158,8 +26151,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26176,8 +26169,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26517,8 +26510,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26535,8 +26528,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26807,8 +26800,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27150,8 +27143,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27168,8 +27161,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27186,8 +27179,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27204,8 +27197,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27222,8 +27215,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27442,8 +27435,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27460,8 +27453,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27478,8 +27471,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27769,8 +27762,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27787,8 +27780,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27805,8 +27798,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28623,8 +28616,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28641,8 +28634,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-CS-Sec-A",
-                "Y3_B.Tech-BDA-Sec-A"
+                "Y3_B.Tech-BDA-Sec-A",
+                "Y3_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29290,8 +29283,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29308,8 +29301,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29326,8 +29319,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29871,7 +29864,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -29903,7 +29896,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -29935,7 +29928,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -29967,7 +29960,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -29999,7 +29992,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -30031,7 +30024,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW202_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
@@ -30661,7 +30654,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -30693,7 +30686,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -30725,7 +30718,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -30757,7 +30750,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -30789,7 +30782,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -30821,7 +30814,7 @@
               "course_name": "Business Intelligence and Analytics",
               "room_assigned": "BW204_Y4",
               "instructors": [
-                "mba"
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
@@ -32678,8 +32671,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32696,8 +32689,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-AIML-Sec-A",
-                "Y2_B.Tech-CSBS-Sec-A"
+                "Y2_B.Tech-CSBS-Sec-A",
+                "Y2_B.Tech-AIML-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32916,8 +32909,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32934,8 +32927,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,

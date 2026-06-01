@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 6,
+  "total_active_periods": 10,
   "grid_data": {
-    "34": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_0",
         "course_code": "21IPC501J",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_1",
         "course_code": "21IPC501J",
@@ -36,7 +36,7 @@
         "conflict_details": null
       }
     ],
-    "1": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_2",
         "course_code": "21IPC501J",
@@ -53,7 +53,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "31": [
       {
         "event_id": "inst_std_evt_Y1_M.Tech-Sec-A_21IPC501J_Y1_M.Tech_Sec_A_occ_3",
         "course_code": "21IPC501J",
@@ -68,7 +68,9 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
+      }
+    ],
+    "16": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21CSE419T",
@@ -85,7 +87,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21CSE419T",
@@ -102,9 +104,60 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_5",
         "course_code": "21CSE419T",
         "course_name": "Usability Design of Software Applications",
         "room_assigned": "BW207_Y4",

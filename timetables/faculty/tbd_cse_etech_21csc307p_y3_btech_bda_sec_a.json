@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 2,
   "grid_data": {
-    "10": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSC307P_Y3_B.Tech-BDA_Sec_A_occ_0",
         "course_code": "21CSC307P",
         "course_name": "Machine Learning for Data Analytics",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-4",
         "instructors": [
           "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A"
         ],
@@ -19,12 +19,12 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSC307P_Y3_B.Tech-BDA_Sec_A_occ_0",
         "course_code": "21CSC307P",
         "course_name": "Machine Learning for Data Analytics",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-4",
         "instructors": [
           "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A"
         ],

@@ -1,10 +1,14 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
-Monday,3,21CSE383T,"Security Governance, Risk and compliance",BW305,"Ms. J. Nivitha",NO,NO
-Monday,4,21GNH401T,"Behavorial Psychology",BW204,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
-Tuesday,1,21GNH401T,"Behavorial Psychology",BW204,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
-Tuesday,2,21CSE383T,"Security Governance, Risk and compliance",BW305,"Ms. J. Nivitha",NO,NO
-Tuesday,4,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
-Wednesday,1,21GNH401T,"Behavorial Psychology",BW204,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
-Thursday,1,21CSE383T,"Security Governance, Risk and compliance",BW305,"Ms. J. Nivitha",NO,NO
-Friday,3,21GNH401T,"Behavorial Psychology",BW202,"Dr. R. Dayana; Ms. J. Nivitha",NO,NO
+Monday,1,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Monday,2,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Monday,4,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Monday,6,21CSE383T,"Security Governance, Risk and compliance",BW305,"Ms. J. Nivitha",NO,NO
+Monday,7,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Monday,8,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Tuesday,2,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Tuesday,6,21GNH401T,"Behavorial Psychology",BW204,"Ms. J. Nivitha",NO,NO
+Tuesday,7,21CSE383T,"Security Governance, Risk and compliance",BW305,"Ms. J. Nivitha",NO,NO
+Wednesday,4,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Wednesday,6,21CSE383T,"Security Governance, Risk and compliance",BW305,"Ms. J. Nivitha",NO,NO
+Thursday,1,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Friday,4,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO

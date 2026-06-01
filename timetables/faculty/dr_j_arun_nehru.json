@@ -1,13 +1,13 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 2,
+  "total_active_periods": 6,
   "grid_data": {
-    "21": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21CSE420T",
         "course_name": "IT Workshop using Scilab",
-        "room_assigned": "LAB-1",
+        "room_assigned": "BW207_Y4",
         "instructors": [
           "Dr. J. Arun Nehru"
         ],
@@ -19,12 +19,80 @@
         "conflict_details": null
       }
     ],
-    "22": [
+    "7": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21CSE420T",
         "course_name": "IT Workshop using Scilab",
-        "room_assigned": "LAB-1",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "15": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_5",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
         "instructors": [
           "Dr. J. Arun Nehru"
         ],

@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 13,
+  "total_active_periods": 11,
   "grid_data": {
-    "17": [
+    "19": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1004T_occ_1",
         "course_code": "26GNN1004T",
@@ -12,40 +12,40 @@
           "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "32": [
+    "2": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_0",
-        "course_code": "21CSS201T",
-        "course_name": "Computer Organization and Architecture",
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26GNN1005L_occ_0",
+        "course_code": "26GNN1005L",
+        "course_name": "National Cadet Corps",
         "room_assigned": "DW304",
         "instructors": [
-          "Dr. R. Preetha"
+          "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "24": [
+    "18": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_2",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC202J_occ_1",
+        "course_code": "21CSC202J",
+        "course_name": "Operating Systems",
         "room_assigned": "DW304",
         "instructors": [
-          "Dr. C. Mahesh"
+          "Dr. S. Bharathi"
         ],
         "cohorts": [
           "Y2_B.Tech-BDA-Sec-A",
@@ -56,17 +56,18 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "34": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_0",
-        "course_code": "26LCA1003J",
-        "course_name": "French",
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_2",
+        "course_code": "21CSC302J",
+        "course_name": "COMPUTER NETWORKS",
         "room_assigned": "DW304",
         "instructors": [
-          "TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A"
+          "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y1_B.Tech-AI-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -75,7 +76,7 @@
     ],
     "16": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_1",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1003J_Y1_B.Tech-AI_Sec_A_occ_2",
         "course_code": "26LCA1003J",
         "course_name": "French",
         "room_assigned": "DW304",
@@ -90,17 +91,17 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "1": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_0",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26LCA1004J",
         "course_name": "German",
         "room_assigned": "DW304",
         "instructors": [
-          "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A"
+          "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B"
         ],
         "cohorts": [
-          "Y1_B.Tech-AIML-Sec-A"
+          "Y1_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,
@@ -109,12 +110,12 @@
     ],
     "8": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_0",
-        "course_code": "26LCA1005J",
-        "course_name": "Japanese",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_1",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
         "room_assigned": "DW304",
         "instructors": [
-          "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -124,17 +125,17 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "9": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_1",
-        "course_code": "26LCA1005J",
-        "course_name": "Japanese",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1003J_Y1_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
         "room_assigned": "DW304",
         "instructors": [
-          "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-BDA_Sec_A"
         ],
         "cohorts": [
-          "Y1_B.Tech-CS-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -143,7 +144,7 @@
     ],
     "26": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_2",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_1",
         "course_code": "26LCA1004J",
         "course_name": "German",
         "room_assigned": "DW304",
@@ -158,41 +159,7 @@
         "conflict_details": null
       }
     ],
-    "11": [
-      {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_1",
-        "course_code": "26LCA1005J",
-        "course_name": "Japanese",
-        "room_assigned": "DW304",
-        "instructors": [
-          "TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "35": [
-      {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_Cloud Computing_Sec_A_occ_0",
-        "course_code": "26LCA1005J",
-        "course_name": "Japanese",
-        "room_assigned": "DW304",
-        "instructors": [
-          "TBD_EFL_26LCA1005J_Y1_Cloud Computing_Sec_A"
-        ],
-        "cohorts": [
-          "Y1_Cloud Computing-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "18": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y1_Cloud Computing-Sec-A_26GNN1007J_Y1_Cloud Computing_Sec_A_occ_0",
         "course_code": "26GNN1007J",
@@ -209,7 +176,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "27": [
       {
         "event_id": "inst_std_evt_Y1_Cloud Computing-Sec-A_26GNN1007J_Y1_Cloud Computing_Sec_A_occ_1",
         "course_code": "26GNN1007J",

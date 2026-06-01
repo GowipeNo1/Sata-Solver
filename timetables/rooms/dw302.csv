@@ -1,15 +1,17 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Monday,2,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
-Monday,4,26GNN1005L,"National Cadet Corps",DW302,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Tuesday,1,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Monday,1,21CSC201J,"Data Structures and Algorithms",DW302,"Dr. C. Mahesh",NO,NO
+Monday,2,21PDM201L,"Verbal Reasoning",DW302,"TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A",NO,NO
+Monday,6,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Monday,7,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Monday,8,21LEM201T,"Professional Ethics",DW302,"TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO
+Tuesday,1,21CSC202J,"Operating Systems",DW302,"Dr. S. Bharathi",NO,NO
 Tuesday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Wednesday,1,26LCA1005J,"Japanese",DW302,"TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",NO,NO
+Tuesday,3,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Tuesday,8,26LCA1005J,"Japanese",DW302,"TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B",NO,NO
 Wednesday,2,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
-Wednesday,3,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Thursday,2,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
-Thursday,3,26LCA1003J,"French",DW302,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
-Thursday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Thursday,7,26GNN1004T,"National Service Scheme",DW302,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Friday,2,26CYB1002J,"Chemistry for Computer Science",DW302,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Friday,4,21PDM201L,"Verbal Reasoning",DW302,"TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A",NO,NO
+Wednesday,3,26LCA1004J,"German",DW302,"TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",NO,NO
+Wednesday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Thursday,1,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Thursday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Thursday,3,26LCA1004J,"German",DW302,"TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",NO,NO
+Friday,2,26LCA1004J,"German",DW302,"TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",NO,NO

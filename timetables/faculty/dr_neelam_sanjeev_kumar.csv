@@ -1,9 +1,8 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Wednesday,3,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",NO,NO
-Wednesday,3,21CSC402P,"Report Writing",LAB-1,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",NO,NO
-Wednesday,4,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",NO,NO
-Wednesday,4,21CSC402P,"Report Writing",LAB-1,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",NO,NO
-Wednesday,6,21CSC402P,"Report Writing",LAB-3,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",NO,NO
-Wednesday,7,21CSC402P,"Report Writing",LAB-3,"Dr. Theresa Cenate C F; Dr. Neelam Sanjeev Kumar",NO,NO
-Friday,6,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",NO,NO
-Friday,7,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",NO,NO
+Tuesday,1,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
+Tuesday,3,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
+Tuesday,4,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
+Tuesday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
+Tuesday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
+Thursday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
+Thursday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO

@@ -2,42 +2,45 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 28,
   "grid_data": {
-    "10": [
+    "25": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_1",
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_0",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
         "room_assigned": "BW304",
         "instructors": [
-          "Dr. C. Mahesh"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y2_B.Tech-BDA-Sec-A",
-          "Y2_B.Tech-CS-Sec-A"
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "11": [
+    "6": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_1",
-        "course_code": "26LCA1004J",
-        "course_name": "German",
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_1",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
         "room_assigned": "BW304",
         "instructors": [
-          "TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "3": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC301T",
@@ -54,7 +57,7 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC301T",
@@ -71,7 +74,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "24": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC301T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSC301T",
@@ -88,7 +91,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "27": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC302J",
@@ -105,7 +108,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "33": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC302J",
@@ -122,7 +125,7 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSC302J",
@@ -139,7 +142,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC302J_Y3_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21CSC302J",
@@ -156,7 +159,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "14": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSE326T",
@@ -173,7 +176,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "35": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSE326T",
@@ -190,7 +193,7 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE326T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSE326T",
@@ -207,7 +210,7 @@
         "conflict_details": null
       }
     ],
-    "31": [
+    "15": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSE375T",
@@ -224,7 +227,7 @@
         "conflict_details": null
       }
     ],
-    "1": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSE375T",
@@ -241,7 +244,7 @@
         "conflict_details": null
       }
     ],
-    "21": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE375T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSE375T",
@@ -258,7 +261,7 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSE377T",
@@ -275,7 +278,7 @@
         "conflict_details": null
       }
     ],
-    "29": [
+    "26": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSE377T",
@@ -292,7 +295,7 @@
         "conflict_details": null
       }
     ],
-    "38": [
+    "23": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSE377T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSE377T",
@@ -309,7 +312,7 @@
         "conflict_details": null
       }
     ],
-    "17": [
+    "34": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21EEO302T",
@@ -326,7 +329,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "29": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21EEO302T",
@@ -343,7 +346,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21EEO302T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21EEO302T",
@@ -360,15 +363,15 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21GNP301L",
         "course_name": "COMMUNITY CONNECT",
         "room_assigned": "BW304",
         "instructors": [
-          "Ms. S. Dhivya",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "Ms. S. Dhivya"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"
@@ -378,7 +381,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21LEM301T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21LEM301T",
@@ -395,7 +398,7 @@
         "conflict_details": null
       }
     ],
-    "30": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21MAB302T",
@@ -412,7 +415,7 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21MAB302T",
@@ -429,7 +432,7 @@
         "conflict_details": null
       }
     ],
-    "13": [
+    "19": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21MAB302T",
@@ -446,7 +449,7 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21MAB302T_Y3_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "21MAB302T",
@@ -463,7 +466,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21PDM301L_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21PDM301L",

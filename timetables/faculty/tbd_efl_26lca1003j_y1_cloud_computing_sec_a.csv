@@ -1,4 +1,4 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Tuesday,4,26LCA1003J,"French",CW102,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
-Thursday,3,26LCA1003J,"French",DW302,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
-Friday,4,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
+Tuesday,2,26LCA1003J,"French",CW102,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
+Wednesday,3,26LCA1003J,"French",DW303,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
+Thursday,3,26LCA1003J,"French",BW207,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO

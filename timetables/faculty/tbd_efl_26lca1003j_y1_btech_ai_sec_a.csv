@@ -1,4 +1,4 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO
+Monday,1,26LCA1003J,"French",CW106,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO
 Wednesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO
-Friday,3,26LCA1003J,"French",BW307,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO
+Friday,2,26LCA1003J,"French",BW208,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO

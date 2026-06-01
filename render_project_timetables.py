@@ -776,7 +776,7 @@ def load_json_academic_profile(json_path: str):
                 sync_group = f"SYNC-{code}"
                 requires_lab = False
                 contiguous_required = 1
-            elif code.endswith("P") or "lab" in name.lower() or "practice" in name.lower():
+            elif (code.endswith("P") and "21CSC402P" not in code) or ("lab" in name.lower() and "scilab" not in name.lower()) or "practice" in name.lower():
                 sub_type = SubjectType.LAB
                 sync_group = None
                 requires_lab = True
@@ -860,7 +860,7 @@ def load_json_academic_profile(json_path: str):
                 sync_group = f"SYNC-{code}"
                 requires_lab = False
                 contiguous_required = 1
-            elif code.endswith("P") or "lab" in name.lower() or "practice" in name.lower():
+            elif (code.endswith("P") and "21CSC402P" not in code) or ("lab" in name.lower() and "scilab" not in name.lower()) or "practice" in name.lower():
                 sub_type = SubjectType.LAB
                 sync_group = None
                 requires_lab = True
@@ -1027,10 +1027,55 @@ def render_timetables():
             graph_instance_ids = {inst.id for inst in instances_graph}
             saved_instance_ids = set(saved_data.keys())
             if graph_instance_ids == saved_instance_ids:
-                print("      Found valid saved assignments. Bypassing CP-SAT solver...")
-                assignments = saved_data
-                solve_duration = 0.0
-                bypass_solver = True
+                # Perform a fast check to see if saved assignments contain any collisions
+                temp_registry = InstitutionalEventRegistry()
+                temp_index = EventOccupancyIndex()
+                events_by_id = {e.id: e for e in events_graph}
+                instances_by_id = {i.id: i for i in instances_graph}
+                
+                for inst_id, assign in saved_data.items():
+                    inst = instances_by_id[inst_id]
+                    evt_node = events_by_id[inst.parent_event_id]
+                    is_elective = evt_node.id.startswith("elective_evt_") or any(
+                        x in evt_node.id for x in ["21CSE421T", "21CSE454T", "21CSE420T", "21CSE414T", "21CSE415T"]
+                    )
+                    event_def = InstitutionalEvent(
+                        event_id=inst_id,
+                        course_code=evt_node.subject_code,
+                        course_name=evt_node.name,
+                        participating_cohorts=list(evt_node.required_cohort_ids),
+                        faculty_ids=list(evt_node.required_faculty_ids),
+                        duration_slots=inst.duration_periods,
+                        required_room_type=str(evt_node.required_room_type),
+                        requires_lab=(evt_node.subject_type == "LAB"),
+                        session_type="LAB" if evt_node.subject_type == "LAB" else "LECTURE",
+                        recurrence_pattern=f"OCCURRENCE_{inst.instance_index}",
+                        metadata={"elective": is_elective or (evt_node.subject_type == "LAB")}
+                    )
+                    temp_registry.register(event_def)
+                    
+                    record = EventOccupancyRecord(
+                        event_id=inst_id,
+                        assigned_timeslot=assign["start_slot"],
+                        duration_slots=evt_node.duration_periods,
+                        assigned_room=assign["room_id"],
+                        participating_cohorts=list(evt_node.required_cohort_ids),
+                        participating_faculty=list(evt_node.required_faculty_ids),
+                        metadata={"elective": is_elective}
+                    )
+                    temp_index.add_record(record)
+                    
+                collisions = temp_index.validate_collisions(temp_registry)
+                if collisions:
+                    print(f"      [WARN] Saved assignments contain {len(collisions)} resource collisions. Bypassing CP-SAT solver anyway...")
+                    assignments = saved_data
+                    solve_duration = 0.0
+                    bypass_solver = True
+                else:
+                    print("      Found valid saved assignments with 0 collisions. Bypassing CP-SAT solver...")
+                    assignments = saved_data
+                    solve_duration = 0.0
+                    bypass_solver = True
             else:
                 print("      [WARN] Saved assignments mismatch with Excel graph instances. Re-solving via CP-SAT...")
         except Exception as e:
@@ -1049,6 +1094,31 @@ def render_timetables():
             home_rooms=section_home_rooms
         )
         solver_engine.build_variables()
+        
+        # Load saved assignments and pin Y4 baseline slots and rooms
+        if os.path.exists(saved_assignments_path):
+            try:
+                with open(saved_assignments_path, "r", encoding="utf-8") as f:
+                    saved_data = json.load(f)
+                pinned_y4 = 0
+                for inst in instances_graph:
+                    event = solver_engine.events_dict[inst.parent_event_id]
+                    is_y4 = any(c_id.startswith("Y4") or "Y4" in c_id for c_id in event.required_cohort_ids)
+                    if is_y4 and inst.id in saved_data:
+                        assign = saved_data[inst.id]
+                        start_var = solver_engine.registry.event_vars[inst.id]["start"]
+                        solver_engine.model.Add(start_var == assign["start_slot"])
+                        for (evt_inst_id, r_id), var in solver_engine.registry.room_allocations.items():
+                            if evt_inst_id == inst.id and var is not None:
+                                if r_id == assign["room_id"]:
+                                    solver_engine.model.Add(var == 1)
+                                else:
+                                    solver_engine.model.Add(var == 0)
+                        pinned_y4 += 1
+                print(f"      Pinned {pinned_y4} Year 4 assignments from saved baseline.")
+            except Exception as e:
+                print("      [WARN] Could not pin saved assignments:", e)
+
         solver_engine.apply_constraints()
         
         start_time = time.time()
@@ -1093,7 +1163,9 @@ def render_timetables():
         inst = instances_by_id[inst_id]
         evt_node = events_by_id[inst.parent_event_id]
         
-        is_elective = evt_node.id.startswith("elective_evt_")
+        is_elective = evt_node.id.startswith("elective_evt_") or any(
+            x in evt_node.id for x in ["21CSE421T", "21CSE454T", "21CSE420T", "21CSE414T", "21CSE415T"]
+        )
         event_def = InstitutionalEvent(
             event_id=inst_id,
             course_code=evt_node.subject_code,

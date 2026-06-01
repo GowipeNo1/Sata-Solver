@@ -1,4 +1,4 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,26LCA1004J,"German",BW305,"TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",NO,NO
-Wednesday,1,26LCA1004J,"German",CW105,"TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",NO,NO
-Friday,3,26LCA1004J,"German",BW204,"TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",NO,NO
+Wednesday,1,26LCA1004J,"German",BW207,"TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",NO,NO
+Friday,2,26LCA1004J,"German",DW302,"TBD_EFL_26LCA1004J_Y1_B.Tech-AI_Sec_A",NO,NO

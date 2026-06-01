@@ -1,8 +1,63 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 5,
+  "total_active_periods": 14,
   "grid_data": {
+    "1": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26BTB1001T_occ_0",
+        "course_code": "26BTB1001T",
+        "course_name": "Introduction to Computational Biology",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_0",
+        "course_code": "26CSE1001J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "CW107",
+        "instructors": [
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
     "0": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CYB1002J_occ_0",
+        "course_code": "26CYB1002J",
+        "course_name": "Chemistry for Computer Science",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26MAB1001T_occ_1",
         "course_code": "26MAB1001T",
@@ -12,56 +67,111 @@
           "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "32": [
+    "19": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1004J_Y1_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "26LCA1004J",
-        "course_name": "German",
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_2",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
         "room_assigned": "CW107",
         "instructors": [
-          "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_A"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y1_B.Tech-AIML-Sec-A"
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "9": [
+    "21": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1005J_Y1_B.Tech-AIML_Sec_A_occ_0",
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSS201T_occ_0",
+        "course_code": "21CSS201T",
+        "course_name": "Computer Organization and Architecture",
+        "room_assigned": "CW107",
+        "instructors": [
+          "Dr. R. Preetha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_0",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW107",
+        "instructors": [
+          "Dr. C. Mahesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_1",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
         "room_assigned": "CW107",
         "instructors": [
-          "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_A"
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
         ],
         "cohorts": [
-          "Y1_B.Tech-AIML-Sec-A"
+          "Y1_B.Tech-AI-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "3": [
+    "16": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1005J_Y1_B.Tech-AIML_Sec_A_occ_2",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_2",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
         "room_assigned": "CW107",
         "instructors": [
-          "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_A"
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "23": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-A_26LCA1003J_Y1_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "26LCA1003J",
+        "course_name": "French",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_A"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-A"
@@ -71,9 +181,9 @@
         "conflict_details": null
       }
     ],
-    "1": [
+    "15": [
       {
-        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_1",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "26LCA1004J",
         "course_name": "German",
         "room_assigned": "CW107",
@@ -82,6 +192,57 @@
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "18": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "26LCA1004J",
+        "course_name": "German",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1004J_Y1_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "26LCA1004J",
+        "course_name": "German",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_elective_evt_EG-LCA-Y1_Cloud Computing-Sec-A_26LCA1005J_Y1_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
+        "room_assigned": "CW107",
+        "instructors": [
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

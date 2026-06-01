@@ -2,72 +2,54 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 26,
   "grid_data": {
-    "34": [
+    "27": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_0",
         "course_code": "21CSC301T",
         "course_name": "FORMAL LANGUAGE AND AUTOMATA",
-        "room_assigned": "CW106",
+        "room_assigned": "BW202",
         "instructors": [
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "22": [
+    "2": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_1",
         "course_code": "21CSC301T",
         "course_name": "FORMAL LANGUAGE AND AUTOMATA",
-        "room_assigned": "BW204",
+        "room_assigned": "BW305",
         "instructors": [
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "27": [
+    "15": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC301T_occ_2",
         "course_code": "21CSC301T",
         "course_name": "FORMAL LANGUAGE AND AUTOMATA",
-        "room_assigned": "BW207",
+        "room_assigned": "CW105",
         "instructors": [
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "23": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_0",
-        "course_code": "21CSC302J",
-        "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW204",
-        "instructors": [
-          "Mr. M. Rajavel"
-        ],
-        "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -76,59 +58,77 @@
     ],
     "26": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_1",
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_0",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW305",
+        "room_assigned": "BW202",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "6": [
+    "19": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_1",
+        "course_code": "21CSC302J",
+        "course_name": "COMPUTER NETWORKS",
+        "room_assigned": "BW207",
+        "instructors": [
+          "Mr. M. Rajavel"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "34": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_2",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW302",
+        "room_assigned": "DW304",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "8": [
+    "7": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_3",
         "course_code": "21CSC302J",
         "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW305",
+        "room_assigned": "CW102",
         "instructors": [
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "17": [
+    "0": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21GNP301L_occ_0",
         "course_code": "21GNP301L",
@@ -138,15 +138,15 @@
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "0": [
+    "11": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM301T_occ_0",
         "course_code": "21LEM301T",
@@ -156,15 +156,15 @@
           "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y3_B.Tech-BDA-Sec-A",
+          "Y3_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "11": [
+    "35": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_0",
         "course_code": "21CSC308T",
@@ -181,7 +181,7 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_1",
         "course_code": "21CSC308T",
@@ -198,7 +198,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "22": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSC308T_Y3_B.Tech-CS_Sec_A_occ_2",
         "course_code": "21CSC308T",
@@ -215,7 +215,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_0",
         "course_code": "21CSE383T",
@@ -232,7 +232,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "14": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_1",
         "course_code": "21CSE383T",
@@ -249,7 +249,7 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE383T_Y3_B.Tech-CS_Sec_A_occ_2",
         "course_code": "21CSE383T",
@@ -283,7 +283,7 @@
         "conflict_details": null
       }
     ],
-    "13": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_1",
         "course_code": "21CSE399J",
@@ -300,7 +300,7 @@
         "conflict_details": null
       }
     ],
-    "29": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21CSE399J_Y3_B.Tech-CS_Sec_A_occ_2",
         "course_code": "21CSE399J",
@@ -317,7 +317,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_0",
         "course_code": "21MAB302T",
@@ -334,7 +334,7 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_1",
         "course_code": "21MAB302T",
@@ -351,7 +351,7 @@
         "conflict_details": null
       }
     ],
-    "1": [
+    "24": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_2",
         "course_code": "21MAB302T",
@@ -368,7 +368,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MAB302T_Y3_B.Tech-CS_Sec_A_occ_3",
         "course_code": "21MAB302T",
@@ -385,7 +385,7 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_0",
         "course_code": "21MEO106T",
@@ -402,7 +402,7 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "25": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_1",
         "course_code": "21MEO106T",
@@ -419,7 +419,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21MEO106T_Y3_B.Tech-CS_Sec_A_occ_2",
         "course_code": "21MEO106T",
@@ -436,7 +436,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-CS-Sec-A_21PDM301L_Y3_B.Tech-CS_Sec_A_occ_0",
         "course_code": "21PDM301L",

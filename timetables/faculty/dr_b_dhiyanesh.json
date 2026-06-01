@@ -1,16 +1,16 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 12,
+  "total_active_periods": 14,
   "grid_data": {
-    "3": [
+    "25": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_0",
         "course_code": "21CSC201J",
         "course_name": "Data Structures and Algorithms",
-        "room_assigned": "CW105",
+        "room_assigned": "BW304",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
           "Y2_B.Tech-CSBS-Sec-A",
@@ -19,7 +19,170 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_1",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_2",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW107",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "38": [
+      {
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_3",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "DW303",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-CSBS-Sec-A",
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "23": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_3",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
+        "room_assigned": "CW105",
+        "instructors": [
+          "Dr. Jayalakshmi S",
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0'"
       },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0'"
+      }
+    ],
+    "17": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE415T",
@@ -32,46 +195,40 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "8": [
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1'"
+      },
       {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_1",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "BW307",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW204_Y4",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
+          "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1'"
       }
     ],
-    "25": [
+    "27": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_2",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "BW207",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
+          "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2'"
       },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2",
@@ -85,104 +242,77 @@
           "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2'"
       }
     ],
-    "21": [
+    "29": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21CSC201J_occ_3",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "BW206",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
         "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
+          "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
+          "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3'"
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4'"
       }
     ],
     "35": [
       {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "CW105",
-        "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "9": [
-      {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_1",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "CW105",
-        "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "27": [
-      {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_2",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "CW105",
-        "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "6": [
-      {
-        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21CSC201J_Y2_B.Tech-AIML_Sec_B_occ_3",
-        "course_code": "21CSC201J",
-        "course_name": "Data Structures and Algorithms",
-        "room_assigned": "CW105",
-        "instructors": [
-          "Dr. B. Dhiyanesh",
-          "Dr. Jayalakshmi S"
-        ],
-        "cohorts": [
-          "Y2_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "18": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5",
         "course_code": "21CSE415T",
         "course_name": "Fuzzy Loginc and its applications",
         "room_assigned": "BW202_Y4",
@@ -193,30 +323,11 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "26": [
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5'"
+      },
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "21CSE415T",
-        "course_name": "Fuzzy Loginc and its applications",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. B. Dhiyanesh"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "37": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5",
         "course_code": "21CSE415T",
         "course_name": "Fuzzy Loginc and its applications",
         "room_assigned": "BW204_Y4",
@@ -227,25 +338,8 @@
           "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "5": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1",
-        "course_code": "21CSE415T",
-        "course_name": "Fuzzy Loginc and its applications",
-        "room_assigned": "BW204_Y4",
-        "instructors": [
-          "Dr. B. Dhiyanesh"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5'"
       }
     ]
   }

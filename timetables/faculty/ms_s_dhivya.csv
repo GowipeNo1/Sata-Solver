@@ -1,13 +1,19 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,2,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,NO
-Monday,7,21CSC305P,"MACHINE LEARNING",LAB-1,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Monday,8,21CSC305P,"MACHINE LEARNING",LAB-1,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Tuesday,2,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Tuesday,3,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Tuesday,3,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,NO
-Tuesday,4,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Wednesday,2,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Wednesday,4,21GNP301L,"COMMUNITY CONNECT",BW302,"Ms. S. Dhivya; Ms. M. Kavitha",NO,NO
-Thursday,1,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,NO
-Thursday,4,21GNP301L,"COMMUNITY CONNECT",BW304,"Ms. S. Dhivya; Ms. M. Kavitha",NO,NO
-Friday,1,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,NO
+Monday,6,21GNP301L,"COMMUNITY CONNECT",BW304,"Ms. M. Kavitha; Ms. S. Dhivya",NO,NO
+Monday,7,21CSC305P,"MACHINE LEARNING",LAB-5,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Monday,8,21CSC305P,"MACHINE LEARNING",LAB-5,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Tuesday,6,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Tuesday,7,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Tuesday,8,21GNP301L,"COMMUNITY CONNECT",BW302,"Ms. M. Kavitha; Ms. S. Dhivya",NO,NO
+Wednesday,1,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,YES
+Wednesday,1,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
+Wednesday,2,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,YES
+Wednesday,2,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
+Thursday,4,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,YES
+Thursday,4,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
+Thursday,6,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,YES
+Thursday,6,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
+Friday,3,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,YES
+Friday,3,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES
+Friday,4,21CSE414T,"IoT Concepts and applications",BW202,"Ms. S. Dhivya",NO,YES
+Friday,4,21CSE414T,"IoT Concepts and applications",BW204,"Ms. S. Dhivya",NO,YES

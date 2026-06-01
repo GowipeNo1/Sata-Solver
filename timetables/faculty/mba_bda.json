@@ -1,0 +1,108 @@
+{
+  "view_status": "PROJECTIONS_STABLE",
+  "total_active_periods": 6,
+  "grid_data": {
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "mba_bda"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_1",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "mba_bda"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_2",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "mba_bda"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_3",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "mba_bda"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_4",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "mba_bda"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_5",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW206_Y4",
+        "instructors": [
+          "mba_bda"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
+}

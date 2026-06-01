@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 1,
   "grid_data": {
-    "38": [
+    "7": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21LEM201T_occ_0",
         "course_code": "21LEM201T",
         "course_name": "Professional Ethics",
-        "room_assigned": "BW204",
+        "room_assigned": "DW302",
         "instructors": [
           "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],

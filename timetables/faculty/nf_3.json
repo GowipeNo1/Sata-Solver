@@ -2,7 +2,7 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 6,
   "grid_data": {
-    "8": [
+    "37": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_0",
         "course_code": "26CSE1002J",
@@ -20,7 +20,7 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "25": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_1",
         "course_code": "26CSE1002J",
@@ -38,7 +38,7 @@
         "conflict_details": null
       }
     ],
-    "22": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26CSE1002J_Y1_B.Tech-AI_Sec_A_occ_2",
         "course_code": "26CSE1002J",
@@ -56,7 +56,7 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_0",
         "course_code": "21CSE326T",
@@ -73,7 +73,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_1",
         "course_code": "21CSE326T",
@@ -90,7 +90,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSE326T_Y3_B.Tech-BDA_Sec_A_occ_2",
         "course_code": "21CSE326T",

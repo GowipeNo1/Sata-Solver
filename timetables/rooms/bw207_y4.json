@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 21,
+  "total_active_periods": 35,
   "grid_data": {
-    "19": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21CSE419T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21CSE419T",
@@ -36,7 +36,7 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_2",
         "course_code": "21CSE419T",
@@ -53,7 +53,250 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE419T_Y4_B.Tech-CSBS_Sec_A_occ_5",
+        "course_code": "21CSE419T",
+        "course_name": "Usability Design of Software Applications",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. Jessy Sujana G"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "mba_csbs"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
+      }
+    ],
+    "7": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_1'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "mba_csbs"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_1'"
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "mba_csbs"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_3'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "mba_csbs"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_3'"
+      }
+    ],
+    "15": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_4'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "mba_csbs"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_4'"
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_5",
+        "course_code": "21CSE420T",
+        "course_name": "IT Workshop using Scilab",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Dr. J. Arun Nehru"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_5",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "mba_csbs"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
+      }
+    ],
+    "30": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21CSE424T",
@@ -70,7 +313,7 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "31": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21CSE424T",
@@ -87,7 +330,7 @@
         "conflict_details": null
       }
     ],
-    "17": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_2",
         "course_code": "21CSE424T",
@@ -104,14 +347,14 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "33": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_0",
-        "course_code": "21CSE453T",
-        "course_name": "Speech Recognition",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+          "Dr. Jayalakshmi S"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -121,14 +364,14 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "34": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_1",
-        "course_code": "21CSE453T",
-        "course_name": "Speech Recognition",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+          "Dr. Jayalakshmi S"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -140,12 +383,12 @@
     ],
     "37": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE453T_Y4_B.Tech-CSBS_Sec_A_occ_2",
-        "course_code": "21CSE453T",
-        "course_name": "Speech Recognition",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE424T_Y4_B.Tech-CSBS_Sec_A_occ_5",
+        "course_code": "21CSE424T",
+        "course_name": "Deep Learning for Data Analytics",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A"
+          "Dr. Jayalakshmi S"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -155,14 +398,14 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "0": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_0",
-        "course_code": "21CSE458T",
-        "course_name": "Wireless and Mobile Communication",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_0",
+        "course_code": "21GNH401TA",
+        "course_name": "Behavioral Psychology",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
+          "Ms. J. Nivitha"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -172,14 +415,31 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "1": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_1",
-        "course_code": "21CSE458T",
-        "course_name": "Wireless and Mobile Communication",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_1",
+        "course_code": "21GNH401TA",
+        "course_name": "Behavioral Psychology",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
+          "Ms. J. Nivitha"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21GNH401TA",
+        "course_name": "Behavioral Psychology",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "Ms. J. Nivitha"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -191,12 +451,12 @@
     ],
     "24": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE458T_Y4_B.Tech-CSBS_Sec_A_occ_2",
-        "course_code": "21CSE458T",
-        "course_name": "Wireless and Mobile Communication",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21GNH401TA",
+        "course_name": "Behavioral Psychology",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A"
+          "Ms. J. Nivitha"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -206,14 +466,14 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "35": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401T_Y4_B.Tech-CSBS_Sec_A_occ_0",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401TA_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21GNH401TA",
+        "course_name": "Behavioral Psychology",
         "room_assigned": "BW207_Y4",
         "instructors": [
-          "Dr. S. Bharathi"
+          "Ms. J. Nivitha"
         ],
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
@@ -223,41 +483,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401T_Y4_B.Tech-CSBS_Sec_A_occ_1",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW207_Y4",
-        "instructors": [
-          "Dr. S. Bharathi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "18": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21GNH401T_Y4_B.Tech-CSBS_Sec_A_occ_2",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW207_Y4",
-        "instructors": [
-          "Dr. S. Bharathi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "26": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21MGH401T",
@@ -274,7 +500,7 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21MGH401T",
@@ -291,9 +517,60 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21MGH401T",
+        "course_name": "Entrepreneurship and Family Business Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "38": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21MGH401T",
+        "course_name": "Entrepreneurship and Family Business Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "39": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21MGH401T",
+        "course_name": "Entrepreneurship and Family Business Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_5",
         "course_code": "21MGH401T",
         "course_name": "Entrepreneurship and Family Business Management",
         "room_assigned": "BW207_Y4",
@@ -325,7 +602,7 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21MGH402T",
@@ -342,9 +619,60 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21MGH402T",
+        "course_name": "Services Science and Service Operations Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21MGH402T",
+        "course_name": "Services Science and Service Operations Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "23": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21MGH402T",
+        "course_name": "Services Science and Service Operations Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH402T_Y4_B.Tech-CSBS_Sec_A_occ_5",
         "course_code": "21MGH402T",
         "course_name": "Services Science and Service Operations Management",
         "room_assigned": "BW207_Y4",

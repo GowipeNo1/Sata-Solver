@@ -1,8 +1,20 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Monday,7,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Monday,8,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. Sowmiya V; Ms. R. Praba",NO,NO
 Tuesday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Tuesday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
-Wednesday,2,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
-Wednesday,3,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Thursday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Thursday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. R. Praba; Ms. Sowmiya V",NO,NO
+Wednesday,3,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,YES
+Wednesday,3,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
+Wednesday,4,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,YES
+Wednesday,4,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
+Wednesday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Wednesday,6,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,YES
+Wednesday,6,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
+Wednesday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. Sowmiya V; Ms. R. Praba",NO,NO
+Thursday,1,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. Sowmiya V; Ms. R. Praba",NO,NO
+Thursday,1,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,YES
+Thursday,1,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
+Thursday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Thursday,2,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,YES
+Thursday,2,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES
+Thursday,3,21CSE421T,"Business Intelligence and Analytics",BW202,"Ms. R. Praba",NO,YES
+Thursday,3,21CSE421T,"Business Intelligence and Analytics",BW204,"Ms. R. Praba",NO,YES

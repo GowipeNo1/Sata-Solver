@@ -2,7 +2,7 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 2,
   "grid_data": {
-    "2": [
+    "23": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-BDA-Sec-A_26GNN1007J_Y1_B.Tech-BDA_Sec_A_occ_0",
         "course_code": "26GNN1007J",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-BDA-Sec-A_26GNN1007J_Y1_B.Tech-BDA_Sec_A_occ_1",
         "course_code": "26GNN1007J",

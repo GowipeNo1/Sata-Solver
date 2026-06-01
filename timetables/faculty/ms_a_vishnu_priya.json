@@ -1,256 +1,39 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 14,
+  "total_active_periods": 18,
   "grid_data": {
-    "1": [
+    "3": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_0",
         "course_code": "26CSE1001J",
         "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW307",
+        "room_assigned": "CW107",
         "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "34": [
+    "17": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_1",
         "course_code": "26CSE1001J",
         "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW207",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW204_Y4",
-        "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "29": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_2",
-        "course_code": "26CSE1001J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW206",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "19": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
         "room_assigned": "BW202",
         "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "35": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW202",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "5": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW202",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "8": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW204",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_3",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
           "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "21": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_1",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW204",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "32": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_2",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW204",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "16": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "25": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -259,34 +42,93 @@
     ],
     "24": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_1",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW204_Y4",
+        "event_id": "inst_shared_evt_SB-CG-Y1_B.Tech-BDA_Cloud Computing-Sec-A-26CSE1001J_occ_2",
+        "course_code": "26CSE1001J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW207",
         "instructors": [
           "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "9": [
+    "18": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_2",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW204_Y4",
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW202",
         "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW202",
+        "instructors": [
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-A_26CSE1002J_Y1_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW202",
+        "instructors": [
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
+        "instructors": [
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,
@@ -295,16 +137,189 @@
     ],
     "2": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC401J_Y4_B.Tech-AIML_Sec_B_occ_3",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW204_Y4",
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_1",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
         "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
+        "instructors": [
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "32": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "37": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "7": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "30": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_6",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "31": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_7",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_8",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

@@ -1,22 +1,42 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Monday,3,21CSE458T,"Wireless and Mobile Communication",BW207,"TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Monday,4,21CSE453T,"Speech Recognition",BW207,"TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Monday,6,21GNH401T,"Behavorial Psychology",BW207,"Dr. S. Bharathi",NO,NO
+Monday,1,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Monday,2,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Monday,3,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Monday,4,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Monday,6,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Monday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
+Monday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"mba_csbs",NO,YES
+Monday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
+Monday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"mba_csbs",NO,YES
 Tuesday,1,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Tuesday,2,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Tuesday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Tuesday,4,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Wednesday,1,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Wednesday,2,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
-Wednesday,3,21GNH401T,"Behavorial Psychology",BW207,"Dr. S. Bharathi",NO,NO
-Wednesday,4,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Thursday,1,21CSE458T,"Wireless and Mobile Communication",BW207,"TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Thursday,2,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Thursday,3,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Thursday,4,21CSE453T,"Speech Recognition",BW207,"TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Friday,1,21GNH401T,"Behavorial Psychology",BW207,"Dr. S. Bharathi",NO,NO
-Friday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Friday,3,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Friday,4,21CSE458T,"Wireless and Mobile Communication",BW207,"TBD_CSE-ETECH_21CSE458T_Y4_B.Tech-CSBS_Sec_A",NO,NO
-Friday,6,21CSE453T,"Speech Recognition",BW207,"TBD_CSE-ETECH_21CSE453T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Tuesday,2,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Tuesday,3,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Tuesday,4,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
+Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW207,"mba_csbs",NO,YES
+Tuesday,6,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Tuesday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
+Tuesday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"mba_csbs",NO,YES
+Tuesday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
+Tuesday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"mba_csbs",NO,YES
+Wednesday,1,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Wednesday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Wednesday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Wednesday,4,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Wednesday,6,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Wednesday,7,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Wednesday,8,21MGH402T,"Services Science and Service Operations Management",BW207,"TBD_MBA_21MGH402T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Thursday,1,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Thursday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,4,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,6,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
+Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW207,"mba_csbs",NO,YES
+Thursday,7,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Thursday,8,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Friday,1,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Friday,2,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Friday,3,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Friday,4,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
+Friday,6,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. Jayalakshmi S",NO,NO
+Friday,7,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO
+Friday,8,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A",NO,NO

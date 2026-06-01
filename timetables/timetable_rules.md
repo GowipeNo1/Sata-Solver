@@ -100,8 +100,10 @@ Section profiles are organized in a clean collapsable accordion system by their 
 *   **🎓 IV Year** (Senior Cohorts)
 *   Folders collapse and expand dynamically with smooth arrow-icon (`▶` / `▼`) rotations, allowing you to easily browse and enter a class timetable schedule.
 
-### 5.3 Decoupled Fourth-Year (7th Semester) Identity
-*   **Rule:** The 4th Year student cohorts attend sessions on different calendar months than the 1st, 2nd, and 3rd year cohorts.
-*   **Independent Resource Allocation:** To prevent unnecessary resource bottlenecks, 4th-year events are allocated independently on Room and Faculty resources. They are permitted to overlap weekly timeslots with Year 1-3 classes since they do not run simultaneously in the physical calendar.
-*   **Validation:** Both the backend CP-SAT optimizer and the interactive web editor validation engine decouple Y4 overlaps from other years on Rooms and Faculty.
+### 5.3 Concurrent Fourth-Year (7th Semester) Timetabling
+*   **Rule:** The 4th Year student cohorts attend classes concurrently (at the same time) as all other cohorts (Years 1–3, M.Tech).
+*   **Concurrent Resource Allocation:** To prevent physical-world resource collisions, all faculty members and shared laboratory rooms (`LAB-1` to `LAB-8`) are treated as concurrent resources. A faculty member or lab room cannot be double-booked across any year group (including Year 4) at any timeslot.
+*   **Classroom Separation:** Year 1 and Year 4 sections share the same classroom room names (e.g., `BW202` and `BW202_Y4`). Since both cohorts require full workloads, they are allocated to separate physical classrooms/shifts (modeled as separate room entities in the solver), but they strictly respect the concurrent faculty and shared lab restrictions.
+*   **Validation:** Both the backend CP-SAT optimizer and the validation engine strictly enforce concurrent no-overlap rules for faculty and shared rooms across all cohorts.
+
 

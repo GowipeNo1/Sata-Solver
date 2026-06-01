@@ -1,25 +1,25 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Monday,2,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
-Monday,3,21CSC202J,"Operating Systems",BW206,"Dr. S. Bharathi",NO,NO
-Monday,4,21CSC201J,"Data Structures and Algorithms",CW102,"Dr. C. Mahesh",NO,NO
-Tuesday,1,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Monday,1,21CSC201J,"Data Structures and Algorithms",DW302,"Dr. C. Mahesh",NO,NO
+Monday,2,21PDM201L,"Verbal Reasoning",DW302,"TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A",NO,NO
+Monday,3,21DCS201P,"Design Thinking and Methodology",LAB-5,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",YES,NO
+Monday,4,21DCS201P,"Design Thinking and Methodology",LAB-5,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",YES,NO
+Monday,6,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Monday,7,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Monday,8,21LEM201T,"Professional Ethics",DW302,"TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO
+Tuesday,1,21CSC202J,"Operating Systems",DW302,"Dr. S. Bharathi",NO,NO
 Tuesday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Tuesday,3,21CSC201J,"Data Structures and Algorithms",BW304,"Dr. C. Mahesh",NO,NO
-Tuesday,4,21CSC202J,"Operating Systems",BW206,"Dr. S. Bharathi",NO,NO
-Wednesday,1,21CSC202J,"Operating Systems",BW207,"Dr. S. Bharathi",NO,NO
+Tuesday,3,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Tuesday,4,21CSC201J,"Data Structures and Algorithms",CW107,"Dr. C. Mahesh",NO,NO
+Tuesday,6,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
+Tuesday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
+Wednesday,1,21CSC201J,"Data Structures and Algorithms",CW106,"Dr. C. Mahesh",NO,NO
 Wednesday,2,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
-Wednesday,3,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Thursday,1,21CSC201J,"Data Structures and Algorithms",DW304,"Dr. C. Mahesh",NO,NO
-Thursday,2,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
-Thursday,3,21DCS201P,"Design Thinking and Methodology",LAB-3,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",YES,NO
-Thursday,4,21DCS201P,"Design Thinking and Methodology",LAB-3,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",YES,NO
-Thursday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
-Thursday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
-Thursday,8,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
-Friday,1,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
-Friday,2,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
-Friday,3,21CSC201J,"Data Structures and Algorithms",BW206,"Dr. C. Mahesh",NO,NO
-Friday,4,21PDM201L,"Verbal Reasoning",DW302,"TBD_CDC_21PDM201L_Y2_B.Tech-CS_Sec_A",NO,NO
-Friday,6,21CSC202J,"Operating Systems",BW207,"Dr. S. Bharathi",NO,NO
-Friday,7,21LEM201T,"Professional Ethics",BW204,"TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO
+Wednesday,3,21CSC202J,"Operating Systems",DW304,"Dr. S. Bharathi",NO,NO
+Wednesday,6,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",YES,NO
+Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",YES,NO
+Thursday,1,21MAB206T,"Numerical Methods and Analysis",DW302,"TBD_MATHS_21MAB206T_Y2_B.Tech-CS_Sec_A",NO,NO
+Thursday,2,21CSS201T,"Computer Organization and Architecture",DW302,"Ms. R. Praba",NO,NO
+Thursday,3,21CSC202J,"Operating Systems",CW106,"Dr. S. Bharathi",NO,NO
+Thursday,7,21CSC201J,"Data Structures and Algorithms",BW302,"Dr. C. Mahesh",NO,NO
+Friday,1,21CSC202J,"Operating Systems",CW106,"Dr. S. Bharathi",NO,NO

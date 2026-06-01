@@ -1,4 +1,4 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,6,21CSC308T,"Security Risk Management Principles",BW305,"TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",NO,NO
-Tuesday,4,21CSC308T,"Security Risk Management Principles",BW305,"TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",NO,NO
-Wednesday,4,21CSC308T,"Security Risk Management Principles",BW305,"TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",NO,NO
+Tuesday,6,21CSC308T,"Security Risk Management Principles",BW305,"TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",NO,NO
+Wednesday,7,21CSC308T,"Security Risk Management Principles",BW305,"TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",NO,NO
+Friday,4,21CSC308T,"Security Risk Management Principles",BW305,"TBD_CSE-ETECH_21CSC308T_Y3_B.Tech-CS_Sec_A",NO,NO

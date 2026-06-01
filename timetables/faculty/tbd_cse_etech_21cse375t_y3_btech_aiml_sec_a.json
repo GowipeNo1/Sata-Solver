@@ -2,7 +2,7 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 3,
   "grid_data": {
-    "13": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE375T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "24": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE375T",

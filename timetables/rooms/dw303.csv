@@ -1,12 +1,17 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21MAB210T,"Statistical Modeling",DW303,"TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Monday,1,21PDM201L,"Verbal Reasoning",DW303,"TBD_CDC_21PDM201L_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Monday,2,21MAB210T,"Statistical Modeling",DW303,"TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Monday,3,21MGH201T,"Human Resource Management",DW303,"TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Monday,4,21MGH202T,"Financial Management",DW303,"TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Monday,6,21LEM201T,"Professional Ethics",DW303,"TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B",NO,NO
+Tuesday,1,21CSS201T,"Computer Organization and Architecture",DW303,"Dr. R. Preetha",NO,NO
 Tuesday,2,21MAB210T,"Statistical Modeling",DW303,"TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Tuesday,3,21MGH202T,"Financial Management",DW303,"TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Tuesday,6,21PDM201L,"Verbal Reasoning",DW303,"TBD_CDC_21PDM201L_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Tuesday,4,26CYB1002J,"Chemistry for Computer Science",DW303,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
 Wednesday,1,21MAB210T,"Statistical Modeling",DW303,"TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Thursday,1,21MAB210T,"Statistical Modeling",DW303,"TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Thursday,3,26LCA1004J,"German",DW303,"TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",NO,NO
-Thursday,4,21MGH201T,"Human Resource Management",DW303,"TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Friday,2,21MGH202T,"Financial Management",DW303,"TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Friday,3,21MGH201T,"Human Resource Management",DW303,"TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A",NO,NO
-Friday,4,21LEM201T,"Professional Ethics",DW303,"TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B",NO,NO
+Wednesday,2,21MGH202T,"Financial Management",DW303,"TBD_MBA_21MGH202T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Wednesday,3,26LCA1003J,"French",DW303,"TBD_EFL_26LCA1003J_Y1_Cloud Computing_Sec_A",NO,NO
+Wednesday,7,26GNN1005L,"National Cadet Corps",DW303,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Thursday,3,21MGH201T,"Human Resource Management",DW303,"TBD_MBA_21MGH201T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Friday,1,21MAB210T,"Statistical Modeling",DW303,"TBD_MATHS_21MAB210T_Y2_B.Tech-CSBS_Sec_A",NO,NO
+Friday,2,21CSC202J,"Operating Systems",DW303,"Dr. K. Meenakshi",NO,NO
+Friday,7,21CSC201J,"Data Structures and Algorithms",DW303,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO

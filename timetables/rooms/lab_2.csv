@@ -1,9 +1,7 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Tuesday,3,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Tuesday,4,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Tuesday,6,21CSC206P,"Advanced Object Oriented Programming",LAB-2,"Dr. P. Chitra",NO,NO
-Tuesday,7,21CSC206P,"Advanced Object Oriented Programming",LAB-2,"Dr. P. Chitra",NO,NO
-Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
-Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
-Friday,3,26MEE1001L,"Workshop Practice",LAB-2,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B",NO,NO
-Friday,4,26MEE1001L,"Workshop Practice",LAB-2,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B",NO,NO
+Monday,6,21CSC206P,"Advanced Object Oriented Programming",LAB-2,"Dr. P. Chitra",NO,NO
+Monday,7,21CSC206P,"Advanced Object Oriented Programming",LAB-2,"Dr. P. Chitra",NO,NO
+Tuesday,6,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Tuesday,7,21CSC305P,"MACHINE LEARNING",LAB-2,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO

@@ -1,5 +1,42 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 0,
-  "grid_data": {}
+  "total_active_periods": 2,
+  "grid_data": {
+    "2": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-7",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "3": [
+      {
+        "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-A_21CSC203P_Y2_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC203P",
+        "course_name": "Advanced Programming Practice",
+        "room_assigned": "LAB-7",
+        "instructors": [
+          "NF-4",
+          "Ms. M. Kavitha"
+        ],
+        "cohorts": [
+          "Y2_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ]
+  }
 }

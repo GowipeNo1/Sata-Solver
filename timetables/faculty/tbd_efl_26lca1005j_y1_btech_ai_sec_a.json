@@ -19,12 +19,12 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "33": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_1",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "DW302",
+        "room_assigned": "CW107",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
         ],
@@ -36,12 +36,12 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "16": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AI-Sec-A_26LCA1005J_Y1_B.Tech-AI_Sec_A_occ_2",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "BW305",
+        "room_assigned": "CW107",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A"
         ],

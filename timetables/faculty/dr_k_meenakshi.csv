@@ -1,13 +1,13 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,3,21CSC202J,"Operating Systems",CW106,"Dr. K. Meenakshi",NO,NO
+Monday,1,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
 Monday,4,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Tuesday,3,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Tuesday,7,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Monday,8,21CSC202J,"Operating Systems",BW305,"Dr. K. Meenakshi",NO,NO
+Tuesday,4,21CSC202J,"Operating Systems",CW106,"Dr. K. Meenakshi",NO,YES
+Tuesday,4,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,YES
 Wednesday,1,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Wednesday,2,21CSC202J,"Operating Systems",BW207,"Dr. K. Meenakshi",NO,NO
-Wednesday,4,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
-Thursday,3,21CSC202J,"Operating Systems",CW106,"Dr. K. Meenakshi",NO,NO
-Thursday,6,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Wednesday,3,21CSC202J,"Operating Systems",CW106,"Dr. K. Meenakshi",NO,NO
+Thursday,2,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Thursday,6,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
 Friday,1,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
-Friday,2,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO
-Friday,6,21CSC202J,"Operating Systems",BW307,"Dr. K. Meenakshi",NO,NO
+Friday,2,21CSC202J,"Operating Systems",DW303,"Dr. K. Meenakshi",NO,NO
+Friday,3,21CSC536J,"Principles of Data Engineering",DW301,"Dr. K. Meenakshi",NO,NO

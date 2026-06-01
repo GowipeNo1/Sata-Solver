@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 3,
   "grid_data": {
-    "8": [
+    "25": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW207",
+        "room_assigned": "BW206",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -19,12 +19,12 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "8": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "CW105",
+        "room_assigned": "DW304",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -36,12 +36,12 @@
         "conflict_details": null
       }
     ],
-    "21": [
+    "35": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW207",
+        "room_assigned": "BW204",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],

@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 2,
   "grid_data": {
-    "26": [
+    "2": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21DCS201P_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-3",
+        "room_assigned": "LAB-5",
         "instructors": [
           "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
@@ -20,12 +20,12 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "3": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21DCS201P_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-3",
+        "room_assigned": "LAB-5",
         "instructors": [
           "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],

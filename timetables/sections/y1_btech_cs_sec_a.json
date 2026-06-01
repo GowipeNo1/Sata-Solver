@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 24,
   "grid_data": {
-    "8": [
+    "25": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW207",
+        "room_assigned": "BW206",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -22,7 +22,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "BW206",
+        "room_assigned": "BW207",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -37,7 +37,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "DW304",
+        "room_assigned": "BW302",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -49,12 +49,12 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "8": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "CW105",
+        "room_assigned": "DW304",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -84,7 +84,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "DW304",
+        "room_assigned": "BW206",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -96,12 +96,12 @@
         "conflict_details": null
       }
     ],
-    "21": [
+    "35": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1003J_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW207",
+        "room_assigned": "BW204",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -116,7 +116,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1004J_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "BW305",
+        "room_assigned": "BW207",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -131,7 +131,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "CW102",
+        "room_assigned": "BW202",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
         ],
@@ -143,7 +143,7 @@
         "conflict_details": null
       }
     ],
-    "1": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26BTB1001T",
@@ -160,7 +160,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "29": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26BTB1001T_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26BTB1001T",
@@ -177,15 +177,15 @@
         "conflict_details": null
       }
     ],
-    "14": [
+    "24": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26CSE1001J",
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW206",
         "instructors": [
-          "Ms. R. Praba",
-          "Ms. Sowmiya V"
+          "Ms. Sowmiya V",
+          "Ms. R. Praba"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -195,15 +195,15 @@
         "conflict_details": null
       }
     ],
-    "17": [
+    "22": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26CSE1001J",
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW206",
         "instructors": [
-          "Ms. R. Praba",
-          "Ms. Sowmiya V"
+          "Ms. Sowmiya V",
+          "Ms. R. Praba"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -213,15 +213,15 @@
         "conflict_details": null
       }
     ],
-    "30": [
+    "7": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CSE1001J_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26CSE1001J",
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW206",
         "instructors": [
-          "Ms. R. Praba",
-          "Ms. Sowmiya V"
+          "Ms. Sowmiya V",
+          "Ms. R. Praba"
         ],
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
@@ -231,7 +231,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26CYB1002J",
@@ -248,7 +248,7 @@
         "conflict_details": null
       }
     ],
-    "13": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26CYB1002J",
@@ -265,7 +265,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26CYB1002J",
@@ -282,7 +282,7 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26CYB1002J_Y1_B.Tech-CS_Sec_A_occ_3",
         "course_code": "26CYB1002J",
@@ -299,7 +299,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1004T_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26GNN1004T",
@@ -316,7 +316,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "27": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1004T_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26GNN1004T",
@@ -333,7 +333,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1005L_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26GNN1005L",
@@ -350,7 +350,7 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "33": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1005L_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26GNN1005L",
@@ -367,7 +367,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1007J_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26GNN1007J",
@@ -384,7 +384,7 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26GNN1007J_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26GNN1007J",
@@ -401,7 +401,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "26": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26MAB1001T",
@@ -418,7 +418,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "19": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_1",
         "course_code": "26MAB1001T",
@@ -435,7 +435,7 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_2",
         "course_code": "26MAB1001T",
@@ -452,7 +452,7 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MAB1001T_Y1_B.Tech-CS_Sec_A_occ_3",
         "course_code": "26MAB1001T",
@@ -469,12 +469,12 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MEE1001L_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26MEE1001L",
         "course_name": "Workshop Practice",
-        "room_assigned": "LAB-4",
+        "room_assigned": "LAB-1",
         "instructors": [
           "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A"
         ],
@@ -486,12 +486,12 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MEE1001L_Y1_B.Tech-CS_Sec_A_occ_0",
         "course_code": "26MEE1001L",
         "course_name": "Workshop Practice",
-        "room_assigned": "LAB-4",
+        "room_assigned": "LAB-1",
         "instructors": [
           "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A"
         ],

@@ -1,25 +1,25 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21LEM201T,"Professional Ethics",CW105,"TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B",NO,NO
-Monday,6,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
-Monday,7,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
+Monday,1,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Monday,2,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
+Monday,3,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
+Monday,4,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",YES,NO
+Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",YES,NO
 Tuesday,1,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
-Tuesday,2,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
-Tuesday,3,21CSC203P,"Advanced Programming Practice",LAB-5,"NF-4; Ms. M. Kavitha",YES,NO
-Tuesday,4,21CSC203P,"Advanced Programming Practice",LAB-5,"NF-4; Ms. M. Kavitha",YES,NO
-Tuesday,6,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
-Tuesday,7,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
-Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",YES,NO
-Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",YES,NO
+Tuesday,2,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
+Tuesday,3,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
+Tuesday,4,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",YES,NO
+Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",YES,NO
 Wednesday,3,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
-Wednesday,4,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Wednesday,6,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
+Wednesday,8,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
 Thursday,1,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
-Thursday,2,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
-Thursday,3,21PDM201L,"Verbal Reasoning",CW105,"TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_B",NO,NO
-Thursday,4,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
-Thursday,6,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Thursday,2,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
+Thursday,3,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
+Thursday,4,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
+Thursday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Thursday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
 Friday,1,21CSC202J,"Operating Systems",CW105,"Dr. K. Meenakshi",NO,NO
-Friday,2,21CSS201T,"Computer Organization and Architecture",CW105,"Dr. R. Preetha",NO,NO
-Friday,3,21MAB201T,"Transforms and Boundary Value Problems",CW105,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_B",NO,NO
-Friday,4,21CSC201J,"Data Structures and Algorithms",CW105,"Dr. B. Dhiyanesh; Dr. Jayalakshmi S",NO,NO
-Friday,6,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",YES,NO
-Friday,7,21DCS201P,"Design Thinking and Methodology",LAB-1,"Dr. Neelam Sanjeev Kumar",YES,NO
+Friday,3,21PDM201L,"Verbal Reasoning",CW105,"TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_B",NO,NO
+Friday,4,21LEM201T,"Professional Ethics",CW105,"TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_B",NO,NO

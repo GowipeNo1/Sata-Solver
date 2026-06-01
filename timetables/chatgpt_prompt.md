@@ -104,3 +104,19 @@ If you want to bypass ChatGPT and add the solution directly to your codebase, he
 ### Why this CP-SAT formulation is optimal:
 1. **Uses Indicator Variables (`OnlyEnforceIf`):** It bridges the integer day variable (`start_day_var`) to a boolean switch (`is_on_day`) cleanly, which CP-SAT solves at peak efficiency.
 2. **Dynamic Workload Eligibility:** It checks `if len(cohort_instances) >= 5` before enforcing, ensuring it doesn't break the model for low-credit courses (like a minor subject section that might only have 2 or 3 total periods per week).
+
+---
+
+## 🕒 Year 4 (IV Year) Fast-Track 7-Period Timing Structure
+
+Year 4 cohorts follow a 7-period daily structure (skipping the standard morning break). In the 8-period system database model, Period 5 (slot index 4 of each day) is locked as Lunch, and the 7 academic periods map to:
+- Period 1 (8:00-8:50) -> Slot index 0
+- Period 2 (8:50-9:40) -> Slot index 1
+- Morning Break -> Skipped
+- Period 3 (10:00-10:50) -> Slot index 2
+- Period 4 (10:50-11:40) -> Slot index 3
+- Lunch Break (11:40-12:30) -> Slot index 4 (Locked / Empty)
+- Period 5 (12:30-1:15) -> Slot index 5
+- Period 6 (1:15-2:00) -> Slot index 6
+- Period 7 (2:00-2:45) -> Slot index 7
+

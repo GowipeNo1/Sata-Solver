@@ -1,8 +1,11 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,2,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
-Tuesday,1,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
-Tuesday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Wednesday,4,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
-Wednesday,4,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Friday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Friday,3,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Monday,6,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Tuesday,3,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Wednesday,1,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Wednesday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Wednesday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,4,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
+Thursday,8,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO
+Friday,1,21IPC501J,"Research Methodology",DW301,"Dr. Jessy Sujana G",NO,NO

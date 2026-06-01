@@ -2,7 +2,7 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 4,
   "grid_data": {
-    "2": [
+    "14": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26MAB1001T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26MAB1001T",
@@ -53,7 +53,7 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "26MAB1001T",

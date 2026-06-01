@@ -1,4 +1,4 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Tuesday,8,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
-Wednesday,2,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
-Friday,3,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
+Monday,1,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
+Tuesday,2,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO
+Wednesday,6,21ECO550T,"Applying Machine learning in imaging systems",BW208,"TBD_ECE_21ECO550T_Y2_M.Tech_Sec_A",NO,NO

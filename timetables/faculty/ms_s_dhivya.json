@@ -1,13 +1,13 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 11,
+  "total_active_periods": 12,
   "grid_data": {
-    "6": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC305P",
         "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "Dr. R. Dayana",
           "Ms. S. Dhivya"
@@ -20,12 +20,12 @@
         "conflict_details": null
       }
     ],
-    "7": [
+    "14": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC305P",
         "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "Dr. R. Dayana",
           "Ms. S. Dhivya"
@@ -38,15 +38,15 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "15": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21GNP301L_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21GNP301L",
         "course_name": "COMMUNITY CONNECT",
         "room_assigned": "BW302",
         "instructors": [
-          "Ms. S. Dhivya",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "Ms. S. Dhivya"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-A"
@@ -56,12 +56,12 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC305P",
         "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-2",
+        "room_assigned": "LAB-5",
         "instructors": [
           "Dr. R. Dayana",
           "Ms. S. Dhivya"
@@ -72,6 +72,91 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
+      }
+    ],
+    "7": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC305P",
+        "course_name": "MACHINE LEARNING",
+        "room_assigned": "LAB-5",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21GNP301L",
+        "course_name": "COMMUNITY CONNECT",
+        "room_assigned": "BW304",
+        "instructors": [
+          "Ms. M. Kavitha",
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0'"
+      }
+    ],
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1'"
       },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1",
@@ -85,81 +170,11 @@
           "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "11": [
-      {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSC305P",
-        "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-2",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y3_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1'"
       }
     ],
     "27": [
-      {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21GNP301L_Y3_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21GNP301L",
-        "course_name": "COMMUNITY CONNECT",
-        "room_assigned": "BW304",
-        "instructors": [
-          "Ms. S. Dhivya",
-          "Ms. M. Kavitha"
-        ],
-        "cohorts": [
-          "Y3_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "24": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21CSE414T",
-        "course_name": "IoT Concepts and applications",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "9": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSE414T",
-        "course_name": "IoT Concepts and applications",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "17": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSE414T",
@@ -172,28 +187,9 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "1": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSE414T",
-        "course_name": "IoT Concepts and applications",
-        "room_assigned": "BW204_Y4",
-        "instructors": [
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "32": [
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2'"
+      },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "21CSE414T",
@@ -206,8 +202,104 @@
           "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2'"
+      }
+    ],
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3'"
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4'"
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5'"
       }
     ]
   }

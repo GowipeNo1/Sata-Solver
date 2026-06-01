@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 3,
+  "total_active_periods": 6,
   "grid_data": {
-    "10": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21MEO110T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21MEO110T",
@@ -36,9 +36,60 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "15": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_5",
         "course_code": "21MEO110T",
         "course_name": "Energy Systems for Sustainable Buildings",
         "room_assigned": "BW202_Y4",

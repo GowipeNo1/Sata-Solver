@@ -1,9 +1,15 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,NO
-Monday,2,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,NO
-Tuesday,1,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,NO
-Tuesday,2,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,NO
-Wednesday,2,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,NO
-Wednesday,3,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,NO
-Thursday,1,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,NO
-Friday,3,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,NO
+Monday,4,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,NO
+Tuesday,2,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,YES
+Tuesday,2,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,YES
+Wednesday,2,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,NO
+Wednesday,3,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,NO
+Wednesday,4,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,NO
+Wednesday,6,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,NO
+Wednesday,7,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,NO
+Thursday,1,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,NO
+Thursday,2,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,NO
+Thursday,3,21CSE454T,"Computer Vision",BW204,"Dr. N. Bharathi Gopalsamy",NO,NO
+Thursday,4,21CSC302J,"COMPUTER NETWORKS",BW302,"Dr. N. Bharathi Gopalsamy",NO,YES
+Thursday,4,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,YES
+Friday,2,21CSC302J,"COMPUTER NETWORKS",BW304,"Dr. N. Bharathi Gopalsamy",NO,NO

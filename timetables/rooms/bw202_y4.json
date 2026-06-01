@@ -1,16 +1,32 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 19,
+  "total_active_periods": 35,
   "grid_data": {
-    "16": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC401J",
         "course_name": "Deep Learning Techniques",
         "room_assigned": "BW202_Y4",
         "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "1": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
@@ -22,31 +38,12 @@
     ],
     "32": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSC401J",
-        "course_name": "Deep Learning Techniques",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "25": [
-      {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSC401J",
         "course_name": "Deep Learning Techniques",
         "room_assigned": "BW202_Y4",
         "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
@@ -56,15 +53,14 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "37": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_3",
         "course_code": "21CSC401J",
         "course_name": "Deep Learning Techniques",
         "room_assigned": "BW202_Y4",
         "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. R. Preetha"
+          "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
@@ -74,7 +70,143 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "7": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "30": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_6",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "31": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_7",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "33": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC401J_Y4_B.Tech-AIML_Sec_A_occ_8",
+        "course_code": "21CSC401J",
+        "course_name": "Deep Learning Techniques",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "9": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. Theresa Cenate C F"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "10": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. Theresa Cenate C F"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. Theresa Cenate C F"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "16": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE414T",
@@ -87,45 +219,9 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "9": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSE414T",
-        "course_name": "IoT Concepts and applications",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "17": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "21CSE414T",
-        "course_name": "IoT Concepts and applications",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "18": [
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0'"
+      },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE415T",
@@ -138,11 +234,26 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0'"
       }
     ],
-    "3": [
+    "17": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1'"
+      },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE415T",
@@ -155,11 +266,26 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1'"
       }
     ],
-    "26": [
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2'"
+      },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSE415T",
@@ -172,19 +298,374 @@
           "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2'"
       }
     ],
-    "33": [
+    "29": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3'"
+      }
+    ],
+    "34": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4'"
+      }
+    ],
+    "35": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSE414T",
+        "course_name": "IoT Concepts and applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSE415T",
+        "course_name": "Fuzzy Loginc and its applications",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. B. Dhiyanesh"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5'"
+      }
+    ],
+    "18": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_0'"
+      },
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE454T",
         "course_name": "Computer Vision",
         "room_assigned": "BW202_Y4",
         "instructors": [
-          "Ullagammi",
-          "Dr. S. Bharathi"
+          "Ullagammi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0'"
+      }
+    ],
+    "19": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_1'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1'"
+      }
+    ],
+    "21": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2'"
+      }
+    ],
+    "24": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_3'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3'"
+      }
+    ],
+    "25": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_4'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4'"
+      }
+    ],
+    "26": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSE421T",
+        "course_name": "Business Intelligence and Analytics",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ms. R. Praba"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_5'"
+      },
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_5",
+        "course_code": "21CSE454T",
+        "course_name": "Computer Vision",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Ullagammi"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": true,
+        "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5'"
+      }
+    ],
+    "8": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "22": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_1",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "23": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "38": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "39": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana"
         ],
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
@@ -195,96 +676,6 @@
       }
     ],
     "2": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21CSE454T",
-        "course_name": "Computer Vision",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ullagammi",
-          "Dr. S. Bharathi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "19": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "21CSE454T",
-        "course_name": "Computer Vision",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Ullagammi",
-          "Dr. S. Bharathi"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "0": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "11": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_1",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "34": [
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_2",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "10": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21MEO110T",
@@ -301,7 +692,7 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21MEO110T",
@@ -318,9 +709,60 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_2",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21MEO110T",
+        "course_name": "Energy Systems for Sustainable Buildings",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "TBD_MECH_21MEO110T_Y4_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "15": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21MEO110T_Y4_B.Tech-AIML_Sec_A_occ_5",
         "course_code": "21MEO110T",
         "course_name": "Energy Systems for Sustainable Buildings",
         "room_assigned": "BW202_Y4",

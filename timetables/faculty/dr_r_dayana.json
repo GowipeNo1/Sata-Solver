@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 14,
+  "total_active_periods": 17,
   "grid_data": {
-    "32": [
+    "24": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_0",
         "course_code": "21CSS202T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_1",
         "course_code": "21CSS202T",
@@ -34,25 +34,9 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW202_Y4",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
       }
     ],
-    "18": [
+    "34": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_2",
         "course_code": "21CSS202T",
@@ -69,7 +53,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "19": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_3",
         "course_code": "21CSS202T",
@@ -84,25 +68,9 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_2",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW204_Y4",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
       }
     ],
-    "29": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-BDA-Sec-A_21CSS202T_Y2_B.Tech-BDA_Sec_A_occ_4",
         "course_code": "21CSS202T",
@@ -119,7 +87,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "16": [
       {
         "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_0",
         "course_code": "21CSE647T",
@@ -136,7 +104,7 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_1",
         "course_code": "21CSE647T",
@@ -151,25 +119,9 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_1",
-        "course_code": "21GNH401T",
-        "course_name": "Behavorial Psychology",
-        "room_assigned": "BW204_Y4",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
       }
     ],
-    "13": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y2_M.Tech-Sec-A_21CSE647T_Y2_M.Tech_Sec_A_occ_2",
         "course_code": "21CSE647T",
@@ -186,18 +138,54 @@
         "conflict_details": null
       }
     ],
-    "6": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC305P",
         "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-2",
         "instructors": [
           "Dr. R. Dayana",
           "Ms. S. Dhivya"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "14": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSC305P",
+        "course_name": "MACHINE LEARNING",
+        "room_assigned": "LAB-2",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
+        "course_code": "21CSC305P",
+        "course_name": "MACHINE LEARNING",
+        "room_assigned": "LAB-5",
+        "instructors": [
+          "Dr. R. Dayana",
+          "Ms. S. Dhivya"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,
@@ -206,28 +194,10 @@
     ],
     "7": [
       {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC305P_Y3_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21CSC305P",
-        "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-1",
-        "instructors": [
-          "Dr. R. Dayana",
-          "Ms. S. Dhivya"
-        ],
-        "cohorts": [
-          "Y3_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "10": [
-      {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC305P",
         "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-2",
+        "room_assigned": "LAB-5",
         "instructors": [
           "Dr. R. Dayana",
           "Ms. S. Dhivya"
@@ -240,31 +210,31 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "8": [
       {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-B_21CSC305P_Y3_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSC305P",
-        "course_name": "MACHINE LEARNING",
-        "room_assigned": "LAB-2",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
         "instructors": [
-          "Dr. R. Dayana",
-          "Ms. S. Dhivya"
+          "Dr. R. Dayana"
         ],
         "cohorts": [
-          "Y3_B.Tech-AIML-Sec-B"
+          "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
+      }
+    ],
+    "22": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21GNH401T",
         "course_name": "Behavorial Psychology",
         "room_assigned": "BW202_Y4",
         "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
+          "Dr. R. Dayana"
         ],
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
@@ -274,15 +244,14 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "23": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21GNH401T",
         "course_name": "Behavorial Psychology",
         "room_assigned": "BW202_Y4",
         "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
+          "Dr. R. Dayana"
         ],
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
@@ -292,18 +261,34 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "38": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21GNH401T_Y4_B.Tech-AIML_Sec_B_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_3",
         "course_code": "21GNH401T",
         "course_name": "Behavorial Psychology",
-        "room_assigned": "BW204_Y4",
+        "room_assigned": "BW202_Y4",
         "instructors": [
-          "Dr. R. Dayana",
-          "Ms. J. Nivitha"
+          "Dr. R. Dayana"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
+          "Y4_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "39": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21GNH401T_Y4_B.Tech-AIML_Sec_A_occ_4",
+        "course_code": "21GNH401T",
+        "course_name": "Behavorial Psychology",
+        "room_assigned": "BW202_Y4",
+        "instructors": [
+          "Dr. R. Dayana"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

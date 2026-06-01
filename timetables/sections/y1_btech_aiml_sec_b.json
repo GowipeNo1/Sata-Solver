@@ -2,12 +2,12 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 24,
   "grid_data": {
-    "10": [
+    "34": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1003J_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW207",
+        "room_assigned": "BW204",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -22,7 +22,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "BW204",
+        "room_assigned": "BW307",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -37,7 +37,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "BW307",
+        "room_assigned": "CW102",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -54,7 +54,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1003J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26LCA1003J",
         "course_name": "French",
-        "room_assigned": "BW204",
+        "room_assigned": "BW207",
         "instructors": [
           "TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -69,7 +69,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "CW107",
+        "room_assigned": "DW304",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -84,7 +84,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "CW106",
+        "room_assigned": "BW204",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -96,7 +96,7 @@
         "conflict_details": null
       }
     ],
-    "17": [
+    "15": [
       {
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1003J_Y1_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "26LCA1003J",
@@ -116,7 +116,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1004J_Y1_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "26LCA1004J",
         "course_name": "German",
-        "room_assigned": "CW102",
+        "room_assigned": "CW107",
         "instructors": [
           "TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -131,7 +131,7 @@
         "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-AIML-Sec-B_26LCA1005J_Y1_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "26LCA1005J",
         "course_name": "Japanese",
-        "room_assigned": "BW305",
+        "room_assigned": "DW302",
         "instructors": [
           "TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -143,7 +143,7 @@
         "conflict_details": null
       }
     ],
-    "13": [
+    "7": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26BTB1001T_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26BTB1001T",
@@ -160,7 +160,7 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26BTB1001T_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26BTB1001T",
@@ -177,15 +177,15 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "13": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26CSE1002J",
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW204",
         "instructors": [
-          "Dr. Theresa Cenate C F",
           "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
           "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
@@ -196,34 +196,15 @@
         "conflict_details": null
       }
     ],
-    "21": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26CSE1002J",
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW204",
         "instructors": [
-          "Dr. Theresa Cenate C F",
           "Ms. Sowmiya V",
-          "Ms. A. Vishnu Priya"
-        ],
-        "cohorts": [
-          "Y1_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "32": [
-      {
-        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_2",
-        "course_code": "26CSE1002J",
-        "course_name": "Programming for Problem Solving",
-        "room_assigned": "BW204",
-        "instructors": [
           "Dr. Theresa Cenate C F",
-          "Ms. Sowmiya V",
           "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
@@ -235,6 +216,25 @@
       }
     ],
     "16": [
+      {
+        "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CSE1002J_Y1_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "26CSE1002J",
+        "course_name": "Programming for Problem Solving",
+        "room_assigned": "BW204",
+        "instructors": [
+          "Ms. Sowmiya V",
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
+        ],
+        "cohorts": [
+          "Y1_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "25": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26CYB1002J",
@@ -251,7 +251,7 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "33": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26CYB1002J",
@@ -268,7 +268,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_2",
         "course_code": "26CYB1002J",
@@ -285,7 +285,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26CYB1002J_Y1_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "26CYB1002J",
@@ -319,7 +319,7 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1004T_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26GNN1004T",
@@ -336,7 +336,7 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1005L_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26GNN1005L",
@@ -353,7 +353,7 @@
         "conflict_details": null
       }
     ],
-    "29": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1005L_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26GNN1005L",
@@ -370,7 +370,7 @@
         "conflict_details": null
       }
     ],
-    "33": [
+    "19": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1007J_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26GNN1007J",
@@ -387,7 +387,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26GNN1007J_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26GNN1007J",
@@ -404,7 +404,7 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "14": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26MAB1001T",
@@ -421,7 +421,7 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "26MAB1001T",
@@ -455,7 +455,7 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "0": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MAB1001T_Y1_B.Tech-AIML_Sec_B_occ_3",
         "course_code": "26MAB1001T",
@@ -472,12 +472,12 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MEE1001L_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26MEE1001L",
         "course_name": "Workshop Practice",
-        "room_assigned": "LAB-2",
+        "room_assigned": "LAB-5",
         "instructors": [
           "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B"
         ],
@@ -489,12 +489,12 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y1_B.Tech-AIML-Sec-B_26MEE1001L_Y1_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "26MEE1001L",
         "course_name": "Workshop Practice",
-        "room_assigned": "LAB-2",
+        "room_assigned": "LAB-5",
         "instructors": [
           "TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B"
         ],

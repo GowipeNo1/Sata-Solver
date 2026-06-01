@@ -1,8 +1,8 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 3,
+  "total_active_periods": 6,
   "grid_data": {
-    "26": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_0",
         "course_code": "21MGH401T",
@@ -19,7 +19,7 @@
         "conflict_details": null
       }
     ],
-    "34": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_1",
         "course_code": "21MGH401T",
@@ -36,9 +36,60 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_2",
+        "course_code": "21MGH401T",
+        "course_name": "Entrepreneurship and Family Business Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "38": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_3",
+        "course_code": "21MGH401T",
+        "course_name": "Entrepreneurship and Family Business Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "39": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_4",
+        "course_code": "21MGH401T",
+        "course_name": "Entrepreneurship and Family Business Management",
+        "room_assigned": "BW207_Y4",
+        "instructors": [
+          "TBD_MBA_21MGH401T_Y4_B.Tech-CSBS_Sec_A"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-CSBS-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "13": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21MGH401T_Y4_B.Tech-CSBS_Sec_A_occ_5",
         "course_code": "21MGH401T",
         "course_name": "Entrepreneurship and Family Business Management",
         "room_assigned": "BW207_Y4",

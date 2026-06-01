@@ -1,0 +1,168 @@
+
+==================== PAGE 1 ====================
+                                   SRM INSTITUTE OF SCIENCE AND TECHNOLOGY, VADAPALANI CAMPUS
+                                                                                                              TIME TABLE
+          DEPT: CSE (ETECH)       CLASS& SEC:  IV CSE - AIML A                                                           SEM: VII                                         BATCH: 2023-2027
+          ACADEMIC YEAR:  2026- 2027                                                    VERSION: 01                                                                                  EFFECTIVE: 01.06.2026
+
+                   TIME               8.00-8:50             8:50-9:40            9:40 -10:00           10:00-10:50           10:50-11:40           11:40-12:30           12:30-1:15             1:15-2:00             2:00-2:45
+                PERIOD                      1                     2                                           3                     4                                           5                     6                     7
+                      1                              DLT                                                             OE-III                                                 OE-III                        DLT LAB
+                      2                    BP                   RW                      B                              RW                                 L                                       OE-III
+                                                                                        R                                                                 U
+                      3                            PE-VI                                E                             PE-V                                N                  PE-V                               BP
+                                                                                        A                                                                 C
+                      4                             PE-V                                K                  PE-V                 PE-VI                     H                 PE-VI                         DLT LAB
+
+                      5                              DLT                                                         PE-VI-LAB                                                    DLT                               BP
+
+                 SL.         MNEMO                                                                                                                                                                     No. of         Handling
+                 NO.            NICS               SUB CODE                           SUBJECT NAME                                     FACULTY                                                         hours              Dept
+
+                   1              BP               21GNH401T                Behavioral        Psychology                                                 Dr.S.Bharathi                                     5            CSE ET
+                   2             DLT               21CSC401J                Deep Learning Techniques                                                     Mrs.A.Vishnu Priya                              5+4            CSE ET
+                   3             RW                21CSC402P                Report Writing                                                               Dr.Theresa Cenate C F                             3            CSE ET
+                                                   21CSE421T                Business Intelligence and Analytics                                          Mrs.R.Prabha                                      6            CSE ET
+                   4           PE-V                 21CSE454T               Computer Vision                                                              Dr.Ulagammai M                                    6
+                                                                                                                                                                                                           6          CSE ET
+                   5                               21CSE414T       IoT Concepts and Applications                                                         Mrs.Dhivya S
+                               PE-VI
+                                                   21CSE415T                                                                                             Mr.K.Virupakshan                     6                         CSE ET
+                                                                            Fuzzy Logic and its Applications
+                   6          OE-III              21MEO110T     Energy Systems for Sustainable Buildings                                                 Dr Anbarasu K G                                   6           MECH
+
+                   Classroom:  BW202                                             Class In-charge: Dr. R. Dayana                                        Class Counsellor: Ms.J.Nivitha
+
+
+
+             Time Table Coordinator                                     HoD/CSE(ETECH)                              Vice-Principal [Academics & Placements]                          Dean [FET]
+
+
+
+
+
+==================== PAGE 2 ====================
+                                  SRM INSTITUTE OF SCIENCE AND TECHNOLOGY, VADAPALANI CAMPUS
+                                                                                                            TIME TABLE
+          DEPT: CSE (ETECH)      CLASS& SEC:  IV CSE - AIML B                                                           SEM: VII                                  BATCH: 2023-2027
+          ACADEMIC YEAR:  2026- 2027                                                    VERSION: 01                                                                                  EFFECTIVE: 01.06.2026
+
+
+                TIME               8.00-8:50            8:50-9:40           9:40 -10:00          10:00-10:50           10:50-11:40          11:40-12:30           12:30-1:15             1:15-2:00            2:00-2:45
+              PERIOD                     1                    2                                          3                    4                                          5                    6                     7
+                   1                             DLT                                                  DLT                    BP                                       DLT                               BP
+                   2                   RW                    BP                    B                             RW                                L                    BP                        DLT LAB
+                                                                                   R                                                               U
+                   3                            PE-VI                              E                            PE-V                               N                  PE-V                        DLT LAB
+                                                                                   A                                                               C
+                   4                            PE-V                               K                  PE-V                PE-VI                    H                 PE-VI                           OE-III
+
+                   5                           OE-III                                                       PE-VI-LAB                                                 DLT                            OE-III
+
+              SL.           MNEMO                                                                                                                                                                 No. of        Handling
+              NO.              NICS              SUB CODE                           SUBJECT NAME                                     FACULTY                                                      hours             Dept
+                1                BP              21GNH401T                Behavioral Psychology                                                     Mr.M.Rajavel                                     5            CSE ET
+                2               DLT               21CSC401J               Deep Learning Techniques                                                  Dr.R.Preetha                                   5+4            CSE ET
+                3               RW                21CSC402P               Report Writing                                                            Dr.Neelam Sanjeev Kumar                          3            CSE ET
+                4             PE-V                21CSE421T               Business Intelligence and Analytics                                       Mrs.R.Prabha                                     6            CSE ET
+                                                  21CSE454T               Computer Vision                                                           Dr.N.Bharathi Gopalsamy                          6
+                                                                                                                                                                                                     6          CSE ET
+                5                                 21CSE414T       IoT Concepts and Applications                                                     Mrs.S.Dhivya
+                               PE-VI
+                                                  21CSE415T                                                                                         Mr.K.Virupakshan                     6                        CSE ET
+                                                                          Fuzzy Logic and its Applications
+                6            OE-III              21MEO110T     Energy Systems for Sustainable Buildings                                             Dr. A. Lalitha Saravanan                         6           MECH
+
+         Classroom: BW204                                               Class In-charge: Dr. Neelam Sanjeev Kumar                                               Class Counsellor: Dr. Dhiyanesh B
+
+
+                   Time Table Coordinator                                 HoD/ CSE(ETECH)                   Vice-Principal [Academics & Placements]                           Dean [FET]
+
+
+
+
+==================== PAGE 3 ====================
+                                   SRM INSTITUTE OF SCIENCE AND TECHNOLOGY, VADAPALANI CAMPUS
+                                                                                                                 TIME TABLE
+                    DEPT: CSE (ETECH)      CLASS& SEC:  IV CSE - BDA                                                           SEM: VII                                  BATCH: 2023-2027
+                     ACADEMIC YEAR:  2026- 2027                                                    VERSION: 01                                                                         EFFECTIVE: 1.06.2026
+
+
+                 TIME               8.00-8:50              8:50-9:40            9:40 -10:00           10:00-10:50           10:50-11:40           11:40-12:30            12:30-1:15              1:15-2:00             2:00-2:45
+              PERIOD                      1                      2                                           3                      4                                           5                      6                     7
+                    1                           PE-VIII                                                     BP                  PE-V                                         PE-V                           PE-VIII
+                    2                             PE-VI                                B                           PE-VIII                                L                  BP                          PE-VII LAB
+                                                                                       R                                                                  U
+                    3                             PE-VI                                E                            PE-VII                                N                    BP                             PE-VI
+                                                                                       A                                                                  C
+                    4                            OE-III                                K                OE-III                  PE-V                      H                                        PE-V
+
+                    5                            OE-III                                                  OE-III                   BP                                                   PE-VII                               BP
+
+               SL.         MNEMO                                                                                                                                                                            No. of          Handling
+              NO.             NICS                SUB CODE                             SUBJECT NAME                                       FACULTY                                                           hours               Dept
+
+                 1             BP                21GNH401T      Behavioral Psychology                                                                      Ms.V.Sowmiya                                         5           CSE ET
+
+                 2           PE-V                 21CSE421T      Business Intelligence and Analytics                                                       Dr.S.Kannan                                          6             MBA
+
+                                                  21CSE423T                                                                                                                                                     6           CSE ET
+                 3           PE-VI                                          Big Data Visualization                                                         Dr.R.Gayathri
+                                                  21CSE295T                                                                                                                                                                      VF
+                 4          PE-VII                                          Statistical Data Analytics and Interpretation                                  Mr.K.Virupakshan                       6
+
+                 5          PE-VIII               21CSE424T      Deep Learning for Data Analytics                                                          Dr. S.Jayalakshmi                                    6           CSE ET
+
+                 6          OE-III               21MEO110T                                                                                                 Dr.R.Naveenkumar                      6                            MECH
+                                                                            Energy Systems for Sustainable Buildings
+       Classroom:  BW206                                            Class In-charge: Dr. R. Gayathri                                  Class Counsellor: Dr. Meenakshi K
+
+
+
+       Time Table Coordinator                         HoD/ CSE(ETECH)                      Vice-Principal [Academics & Placements]                                Dean [FET]
+
+
+
+==================== PAGE 4 ====================
+                                   SRM INSTITUTE OF SCIENCE AND TECHNOLOGY, VADAPALANI CAMPUS
+                                                                                                               TIME TABLE
+                    DEPT: CSE (ETECH)     CLASS& SEC:  IV CSBS                                                           SEM: VII                                        BATCH: 2023-2027
+                  ACADEMIC YEAR:  2026- 2027                                                    VERSION: 01                                                                  EFFECTIVE: 1.06.2026
+
+
+                 TIME                 8.00-8:50              8:50-9:40             9:40 -10:00            10:00-10:50            10:50-11:40             11:40-12:30             12:30-1:15              1:15-2:00              2:00-2:45
+               PERIOD                       1                      2                                              3                      4                                              5                      6                      7
+
+                    1                                 BP                                                                 EFBM                                                      EFBM                                PE-V
+
+                    2                             SSSOM                                   B                  SSSOM                    PE-V                      L                                           PE-V
+                                                                                          R                                                                     U
+                    3                              PE-VI                                  E                   PE-VI                    BP                       N                                         SSSOM
+                                                                                          A                                                                     C
+                    4                     BP              PE-VI                           K                              PE-VI                                  H                                         PE-VII
+
+
+                    5                              PE-VII                                                    PE-VII                     BP                                                                 EFBM
+
+
+    SL.         MNEMONI                     SUB CODE                                          SUBJECT NAME                                                      FACULTY                                             No. of            Handling
+   NO.                 CS                                                                                                                                                                                           hours                Dept
+      1             EFBM            21MGH401T       Entrepreneurship and Family Business Management      NF                                                      6
+
+      2            SSSOM                  21MGH402T                   Services Science and Service Operations Management                                     Mr.K.Virupakshan                                          6                  VF
+      3                BP              21GNH401TA      Behavioral Psychology                                                    Mrs.J.Nivitha                                      5                                                  CSE ET
+
+                                           21CSE421T        Business Intelligence and Analytics                                Dr.S.Kannan                                       6                                                        VF
+      4              PE-V
+                                           21CSE420T        IT Workshop using Scilab                                                                         Dr. J. Arun Nehru                                         6             CSE ET
+
+      5                                    21CSE419T        Usability Design of Software Applications                                                                                                                  6              CSE ET
+                    PE-VI                                                                                                                                    Dr. Jessy Sujana G
+
+      6            PE-VII                  21CSE424T                                                                                                         Dr. P. Jayanthi                                    6                     CSE ET
+                                                                      Deep Learning for Data                Analytics
+                 Classroom:      BW207                                            Class In-charge:              Dr. J. Arun Nehru                                             Class Counsellor: Ms. S. Poornima
+
+
+
+            Time Table Coordinator                            HoD/ CSE(ETECH)                                         Vice-Principal [ Academics &Placements]                Dean [FET]

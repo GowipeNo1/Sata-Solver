@@ -146,10 +146,12 @@ class EventOccupancyIndex:
                     faculty_slots[fac] = {}
                 for slot in record.occupied_slots:
                     if slot in faculty_slots[fac]:
-                        other_record = self._records.get(faculty_slots[fac][slot])
-                        if other_record and (is_y4_record(record) != is_y4_record(other_record)):
-                            # One Y4 and one Y1-Y3 event - no monthly overlap, so no collision!
-                            continue
+                        if registry:
+                            evt_a = registry.get_by_id(faculty_slots[fac][slot])
+                            evt_b = registry.get_by_id(record.event_id)
+                            if evt_a and evt_b and evt_a.course_code == evt_b.course_code:
+                                # Same subject taught by the same teacher (combined elective class)
+                                continue
                         errors.append(
                             f"Faculty Overlap! Instructor '{fac}' is double booked at slot {slot} "
                             f"between event '{faculty_slots[fac][slot]}' and event '{record.event_id}'."
@@ -166,11 +168,6 @@ class EventOccupancyIndex:
                     room_slots[room] = {}
                 for slot in record.occupied_slots:
                     if slot in room_slots[room]:
-                        other_record = self._records.get(room_slots[room][slot])
-                        if other_record and (is_y4_record(record) != is_y4_record(other_record)):
-                            # One Y4 and one Y1-Y3 event - no monthly overlap, so no collision!
-                            continue
-                            
                         # Apply the same elective-aware bypass as section collision detection
                         is_real_collision = True
                         if registry:

@@ -2,112 +2,42 @@
   "view_status": "PROJECTIONS_STABLE",
   "total_active_periods": 28,
   "grid_data": {
-    "6": [
+    "30": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y3_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC302J_occ_2",
-        "course_code": "21CSC302J",
-        "course_name": "COMPUTER NETWORKS",
+        "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-BDA_B.Tech-CS-Sec-A-21CSC201J_occ_2",
+        "course_code": "21CSC201J",
+        "course_name": "Data Structures and Algorithms",
         "room_assigned": "BW302",
         "instructors": [
-          "Mr. M. Rajavel"
+          "Dr. C. Mahesh"
         ],
         "cohorts": [
-          "Y3_B.Tech-CS-Sec-A",
-          "Y3_B.Tech-BDA-Sec-A"
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "1": [
+    "25": [
       {
-        "event_id": "inst_shared_evt_SB-CG-Y4_B.Tech-AIML_B.Tech-BDA_B.Tech-CSBS-Sec-A-21CSE421T_occ_0",
-        "course_code": "21CSE421T",
-        "course_name": "Business Intelligence and Analytics",
+        "event_id": "inst_elective_evt_EG-LCA-Y1_B.Tech-CS-Sec-A_26LCA1005J_Y1_B.Tech-CS_Sec_A_occ_0",
+        "course_code": "26LCA1005J",
+        "course_name": "Japanese",
         "room_assigned": "BW302",
         "instructors": [
-          "mba"
+          "TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A",
-          "Y4_B.Tech-AIML-Sec-A",
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_3",
-        "course_code": "21CSC302J",
-        "course_name": "COMPUTER NETWORKS",
-        "room_assigned": "BW302",
-        "instructors": [
-          "Dr. N. Bharathi Gopalsamy"
-        ],
-        "cohorts": [
-          "Y3_B.Tech-AIML-Sec-A"
+          "Y1_B.Tech-CS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "38": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y4_B.Tech-AIML_B.Tech-BDA_B.Tech-CSBS-Sec-A-21CSE421T_occ_1",
-        "course_code": "21CSE421T",
-        "course_name": "Business Intelligence and Analytics",
-        "room_assigned": "BW302",
-        "instructors": [
-          "mba"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A",
-          "Y4_B.Tech-AIML-Sec-A",
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "13": [
-      {
-        "event_id": "inst_shared_evt_SB-CG-Y4_B.Tech-AIML_B.Tech-BDA_B.Tech-CSBS-Sec-A-21CSE421T_occ_2",
-        "course_code": "21CSE421T",
-        "course_name": "Business Intelligence and Analytics",
-        "room_assigned": "BW302",
-        "instructors": [
-          "mba"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-CSBS-Sec-A",
-          "Y4_B.Tech-AIML-Sec-A",
-          "Y4_B.Tech-BDA-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_0",
-        "course_code": "21CSE375T",
-        "course_name": "Computational Neuro Science",
-        "room_assigned": "BW302",
-        "instructors": [
-          "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A"
-        ],
-        "cohorts": [
-          "Y3_B.Tech-AIML-Sec-A"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
-      }
-    ],
-    "34": [
+    "35": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC301T",
@@ -124,7 +54,7 @@
         "conflict_details": null
       }
     ],
-    "29": [
+    "26": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSC301T",
@@ -141,7 +71,7 @@
         "conflict_details": null
       }
     ],
-    "5": [
+    "17": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC301T_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSC301T",
@@ -158,7 +88,7 @@
         "conflict_details": null
       }
     ],
-    "17": [
+    "22": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSC302J",
@@ -175,7 +105,7 @@
         "conflict_details": null
       }
     ],
-    "24": [
+    "9": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSC302J",
@@ -192,7 +122,7 @@
         "conflict_details": null
       }
     ],
-    "8": [
+    "3": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSC302J",
@@ -209,7 +139,24 @@
         "conflict_details": null
       }
     ],
-    "9": [
+    "27": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSC302J_Y3_B.Tech-AIML_Sec_A_occ_3",
+        "course_code": "21CSC302J",
+        "course_name": "COMPUTER NETWORKS",
+        "room_assigned": "BW302",
+        "instructors": [
+          "Dr. N. Bharathi Gopalsamy"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "0": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE326T",
@@ -226,7 +173,7 @@
         "conflict_details": null
       }
     ],
-    "26": [
+    "10": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE326T",
@@ -243,7 +190,7 @@
         "conflict_details": null
       }
     ],
-    "18": [
+    "21": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE326T_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSE326T",
@@ -260,7 +207,24 @@
         "conflict_details": null
       }
     ],
-    "3": [
+    "16": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_0",
+        "course_code": "21CSE375T",
+        "course_name": "Computational Neuro Science",
+        "room_assigned": "BW302",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSE375T_Y3_B.Tech-AIML_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-AIML-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "24": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE375T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE375T",
@@ -294,7 +258,7 @@
         "conflict_details": null
       }
     ],
-    "16": [
+    "19": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21CSE377T",
@@ -311,7 +275,7 @@
         "conflict_details": null
       }
     ],
-    "25": [
+    "11": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21CSE377T",
@@ -328,7 +292,7 @@
         "conflict_details": null
       }
     ],
-    "37": [
+    "32": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21CSE377T_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21CSE377T",
@@ -345,7 +309,7 @@
         "conflict_details": null
       }
     ],
-    "11": [
+    "29": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21EEO302T",
@@ -362,7 +326,7 @@
         "conflict_details": null
       }
     ],
-    "30": [
+    "23": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21EEO302T",
@@ -379,7 +343,7 @@
         "conflict_details": null
       }
     ],
-    "2": [
+    "6": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21EEO302T_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21EEO302T",
@@ -396,15 +360,15 @@
         "conflict_details": null
       }
     ],
-    "19": [
+    "15": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21GNP301L_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21GNP301L",
         "course_name": "COMMUNITY CONNECT",
         "room_assigned": "BW302",
         "instructors": [
-          "Ms. S. Dhivya",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "Ms. S. Dhivya"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-A"
@@ -414,7 +378,7 @@
         "conflict_details": null
       }
     ],
-    "35": [
+    "2": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21LEM301T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21LEM301T",
@@ -431,7 +395,7 @@
         "conflict_details": null
       }
     ],
-    "21": [
+    "18": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21MAB302T",
@@ -448,7 +412,7 @@
         "conflict_details": null
       }
     ],
-    "0": [
+    "8": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_1",
         "course_code": "21MAB302T",
@@ -465,7 +429,7 @@
         "conflict_details": null
       }
     ],
-    "32": [
+    "5": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_2",
         "course_code": "21MAB302T",
@@ -482,7 +446,7 @@
         "conflict_details": null
       }
     ],
-    "10": [
+    "34": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21MAB302T_Y3_B.Tech-AIML_Sec_A_occ_3",
         "course_code": "21MAB302T",
@@ -499,7 +463,7 @@
         "conflict_details": null
       }
     ],
-    "27": [
+    "1": [
       {
         "event_id": "inst_std_evt_Y3_B.Tech-AIML-Sec-A_21PDM301L_Y3_B.Tech-AIML_Sec_A_occ_0",
         "course_code": "21PDM301L",

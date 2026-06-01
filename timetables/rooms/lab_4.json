@@ -1,35 +1,69 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 2,
+  "total_active_periods": 4,
   "grid_data": {
-    "10": [
+    "8": [
       {
-        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MEE1001L_Y1_B.Tech-CS_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0",
         "course_code": "26MEE1001L",
         "course_name": "Workshop Practice",
         "room_assigned": "LAB-4",
         "instructors": [
-          "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A"
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
         ],
         "cohorts": [
-          "Y1_B.Tech-CS-Sec-A"
+          "Y1_B.Tech-AI-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "11": [
+    "9": [
       {
-        "event_id": "inst_std_evt_Y1_B.Tech-CS-Sec-A_26MEE1001L_Y1_B.Tech-CS_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y1_B.Tech-AI-Sec-A_26MEE1001L_Y1_B.Tech-AI_Sec_A_occ_0",
         "course_code": "26MEE1001L",
         "course_name": "Workshop Practice",
         "room_assigned": "LAB-4",
         "instructors": [
-          "TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A"
+          "TBD_MECH_26MEE1001L_Y1_B.Tech-AI_Sec_A"
         ],
         "cohorts": [
-          "Y1_B.Tech-CS-Sec-A"
+          "Y1_B.Tech-AI-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "5": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSC307P_Y3_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSC307P",
+        "course_name": "Machine Learning for Data Analytics",
+        "room_assigned": "LAB-4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "6": [
+      {
+        "event_id": "inst_std_evt_Y3_B.Tech-BDA-Sec-A_21CSC307P_Y3_B.Tech-BDA_Sec_A_occ_0",
+        "course_code": "21CSC307P",
+        "course_name": "Machine Learning for Data Analytics",
+        "room_assigned": "LAB-4",
+        "instructors": [
+          "TBD_CSE-ETECH_21CSC307P_Y3_B.Tech-BDA_Sec_A"
+        ],
+        "cohorts": [
+          "Y3_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

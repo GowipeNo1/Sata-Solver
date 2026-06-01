@@ -1,13 +1,13 @@
 {
   "view_status": "PROJECTIONS_STABLE",
-  "total_active_periods": 6,
+  "total_active_periods": 7,
   "grid_data": {
-    "18": [
+    "13": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21DCS201P_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-3",
         "instructors": [
           "Dr. Neelam Sanjeev Kumar"
         ],
@@ -18,30 +18,14 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSC402P",
-        "course_name": "Report Writing",
-        "room_assigned": "LAB-1",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Dr. Neelam Sanjeev Kumar"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
       }
     ],
-    "19": [
+    "14": [
       {
         "event_id": "inst_shared_evt_SB-CG-Y2_B.Tech-AIML_B.Tech-CSBS-Sec-A-21DCS201P_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-3",
         "instructors": [
           "Dr. Neelam Sanjeev Kumar"
         ],
@@ -52,30 +36,14 @@
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
-      },
-      {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0",
-        "course_code": "21CSC402P",
-        "course_name": "Report Writing",
-        "room_assigned": "LAB-1",
-        "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Dr. Neelam Sanjeev Kumar"
-        ],
-        "cohorts": [
-          "Y4_B.Tech-AIML-Sec-B"
-        ],
-        "is_elective": false,
-        "conflict": false,
-        "conflict_details": null
       }
     ],
-    "37": [
+    "29": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-3",
         "instructors": [
           "Dr. Neelam Sanjeev Kumar"
         ],
@@ -87,12 +55,12 @@
         "conflict_details": null
       }
     ],
-    "38": [
+    "30": [
       {
         "event_id": "inst_std_evt_Y2_B.Tech-AIML-Sec-B_21DCS201P_Y2_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21DCS201P",
         "course_name": "Design Thinking and Methodology",
-        "room_assigned": "LAB-1",
+        "room_assigned": "LAB-3",
         "instructors": [
           "Dr. Neelam Sanjeev Kumar"
         ],
@@ -104,36 +72,51 @@
         "conflict_details": null
       }
     ],
-    "21": [
+    "8": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_0",
         "course_code": "21CSC402P",
         "course_name": "Report Writing",
-        "room_assigned": "LAB-3",
+        "room_assigned": "BW204_Y4",
         "instructors": [
-          "Dr. Theresa Cenate C F",
           "Dr. Neelam Sanjeev Kumar"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
+          "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,
         "conflict_details": null
       }
     ],
-    "22": [
+    "10": [
       {
-        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSC402P_Y4_B.Tech-AIML_Sec_A_occ_0",
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_1",
         "course_code": "21CSC402P",
         "course_name": "Report Writing",
-        "room_assigned": "LAB-3",
+        "room_assigned": "BW204_Y4",
         "instructors": [
-          "Dr. Theresa Cenate C F",
           "Dr. Neelam Sanjeev Kumar"
         ],
         "cohorts": [
-          "Y4_B.Tech-AIML-Sec-A"
+          "Y4_B.Tech-AIML-Sec-B"
+        ],
+        "is_elective": false,
+        "conflict": false,
+        "conflict_details": null
+      }
+    ],
+    "11": [
+      {
+        "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSC402P_Y4_B.Tech-AIML_Sec_B_occ_2",
+        "course_code": "21CSC402P",
+        "course_name": "Report Writing",
+        "room_assigned": "BW204_Y4",
+        "instructors": [
+          "Dr. Neelam Sanjeev Kumar"
+        ],
+        "cohorts": [
+          "Y4_B.Tech-AIML-Sec-B"
         ],
         "is_elective": false,
         "conflict": false,
