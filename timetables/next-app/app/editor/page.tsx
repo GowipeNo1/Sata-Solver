@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState, useMemo, Fragment } from "react";
-import { DAYS, TimetableData } from "@/types/timetable";
+import { useEffect, useState, useMemo, Fragment, useCallback } from "react";
+import { DAYS, TimetableData, AcademicProfile, Faculty } from "@/types/timetable";
 
 // ─── Interfaces ──────────────────────────────────────────────────────────────
 
@@ -45,6 +45,7 @@ interface OccupancyMaps {
 // ──────────────────────────────────────────────────────────────────────────────
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || "").replace(/\/$/, "");
+const HOME_DEPARTMENT = "CSE-ETECH";
 
 export default function EditorPage() {
   // Database loaded states
@@ -72,6 +73,11 @@ export default function EditorPage() {
   // Notifications (Toasts)
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
   const [isSaving, setIsSaving] = useState<boolean>(false);
+
+  // ─── Other-Dept Faculty Limit ───────────────────────────────────────────────
+  const [academicProfile, setAcademicProfile] = useState<AcademicProfile | null>(null);
+  const [otherDeptLimits, setOtherDeptLimits] = useState<Record<string, number>>({});
+  const [isResolving, setIsResolving] = useState<boolean>(false);
   const [saveAttempt, setSaveAttempt] = useState<number>(0);
 
   // ─── Initial Load ───────────────────────────────────────────────────────────
@@ -157,6 +163,30 @@ export default function EditorPage() {
       }
     }
     loadData();
+  }, []);
+
+  // ─── Load Academic Profile (for faculty department data) ────────────────────
+
+  useEffect(() => {
+    async function loadProfile() {
+      try {
+        const response = await fetch(`${API_URL}/api/profile`);
+        if (!response.ok) throw new Error("Failed to fetch profile");
+        const profile: AcademicProfile = await response.json();
+        setAcademicProfile(profile);
+        // Calculate initial other-dept counts per department
+        const initialLimits: Record<string, number> = {};
+        (profile.faculties || []).forEach((f) => {
+          if (f.department !== HOME_DEPARTMENT) {
+            initialLimits[f.department] = (initialLimits[f.department] || 0) + 1;
+          }
+        });
+        setOtherDeptLimits(initialLimits);
+      } catch (err) {
+        console.error("Profile load error:", err);
+      }
+    }
+    loadProfile();
   }, []);
 
   // ─── Occupancy maps computed dynamically on derived state changes ───────────
@@ -249,6 +279,125 @@ export default function EditorPage() {
     }
     return emptyDays;
   }, [selectedSection, sectionOccupancy]);
+
+  // ─── Other-Dept Faculty Computations ──────────────────────────────────────────
+
+  const deptCounts = useMemo(() => {
+    if (!academicProfile) return { home: 0, other: 0, total: 0, breakdown: {} as Record<string, number>, maxOther: 0 };
+    const breakdown: Record<string, number> = {};
+    let home = 0;
+    let other = 0;
+    for (const f of academicProfile.faculties || []) {
+      if (f.department === HOME_DEPARTMENT) {
+        home++;
+      } else {
+        other++;
+        breakdown[f.department] = (breakdown[f.department] || 0) + 1;
+      }
+    }
+    return { home, other, total: home + other, breakdown, maxOther: other };
+  }, [academicProfile]);
+
+  async function handleApplyFacultyLimit() {
+    if (isResolving) return;
+
+    if (hasChanges) {
+      const proceed = window.confirm(
+        "You have unsaved edits in the timetable editor. Applying the faculty limit will discard them and re-solve the entire timetable.\n\nContinue?"
+      );
+      if (!proceed) return;
+    }
+
+    setIsResolving(true);
+    showToast("🔄 Applying faculty limits and re-solving timetable...", "info");
+
+    try {
+      const response = await fetch(`${API_URL}/api/profile/faculty-limit`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ limits: otherDeptLimits }),
+      });
+
+      if (!response.ok) {
+        const err = await response.json().catch(() => ({ detail: "Unknown error" }));
+        throw new Error(err.detail || "Failed to apply faculty limits");
+      }
+
+      const result = await response.json();
+      showToast(`✅ ${result.message}`, "success");
+
+      // Reload timetable data
+      const ttResponse = await fetch(`${API_URL}/api/schedule`);
+      if (ttResponse.ok) {
+        const ttData = await ttResponse.json();
+        setDb(ttData);
+        setSectionsList(Object.keys(ttData.sections).sort());
+
+        // Re-reconstruct instances
+        const insts: Record<string, Instance> = {};
+        const origAssigns: Record<string, Assignment> = {};
+        for (const secId in ttData.sections) {
+          const grid = ttData.sections[secId].dto.grid_data;
+          for (const slotStr in grid) {
+            const slot = parseInt(slotStr, 10);
+            const evts = grid[slotStr];
+            for (const ev of evts) {
+              if (!ev || !ev.event_id) continue;
+              const id = ev.event_id;
+              if (!insts[id]) {
+                insts[id] = {
+                  id, slots: [], room_id: ev.room_assigned, course_code: ev.course_code,
+                  course_name: ev.course_name, instructors: [], cohorts: [],
+                  is_elective: ev.is_elective || false, start_slot: -1, duration: 0,
+                };
+              }
+              if (!insts[id].slots.includes(slot)) insts[id].slots.push(slot);
+              if (ev.cohorts) {
+                ev.cohorts.forEach((c: string) => { if (!insts[id].cohorts.includes(c)) insts[id].cohorts.push(c); });
+              } else if (!insts[id].cohorts.includes(secId)) {
+                insts[id].cohorts.push(secId);
+              }
+              if (ev.instructors) {
+                ev.instructors.forEach((f: string) => { if (!insts[id].instructors.includes(f)) insts[id].instructors.push(f); });
+              }
+            }
+          }
+        }
+        for (const id in insts) {
+          const inst = insts[id];
+          inst.slots.sort((a, b) => a - b);
+          inst.start_slot = inst.slots[0];
+          inst.duration = inst.slots.length;
+          origAssigns[id] = { start_slot: inst.start_slot, end_slot: inst.start_slot + inst.duration, room_id: inst.room_id };
+        }
+        setInstances(insts);
+        setOriginalAssignments(origAssigns);
+        setCurrentAssignments(JSON.parse(JSON.stringify(origAssigns)));
+        setPendingMoves([]);
+        setUndoStack([]);
+        setRedoStack([]);
+      }
+
+      // Reload profile
+      const profResponse = await fetch(`${API_URL}/api/profile`);
+      if (profResponse.ok) {
+        const profile: AcademicProfile = await profResponse.json();
+        setAcademicProfile(profile);
+        const initialLimits: Record<string, number> = {};
+        (profile.faculties || []).forEach((f) => {
+          if (f.department !== HOME_DEPARTMENT) {
+            initialLimits[f.department] = (initialLimits[f.department] || 0) + 1;
+          }
+        });
+        setOtherDeptLimits(initialLimits);
+      }
+    } catch (err: any) {
+      showToast(`❌ ${err.message || "Failed to apply faculty limits"}`, "error");
+      console.error("Faculty limit error:", err);
+    } finally {
+      setIsResolving(false);
+    }
+  }
 
   // ─── Toast Notifications Helper ─────────────────────────────────────────────
 
@@ -1593,6 +1742,169 @@ export default function EditorPage() {
               </select>
             </div>
           </div>
+
+          {/* ── Other-Dept Faculty Limit Panel ──────────────────────── */}
+          {academicProfile && (
+            <div
+              className="card animate-fade-in"
+              style={{
+                padding: "1.1rem",
+                background: "linear-gradient(135deg, rgba(79, 70, 229, 0.08), rgba(59, 130, 246, 0.06))",
+                border: "1px solid rgba(99, 102, 241, 0.25)",
+                display: "flex",
+                flexDirection: "column",
+                gap: "0.75rem",
+              }}
+            >
+              <h4
+                style={{
+                  fontSize: "0.85rem",
+                  fontWeight: 700,
+                  color: "var(--text-heading)",
+                  borderBottom: "1px solid var(--border-color)",
+                  paddingBottom: "0.4rem",
+                  margin: 0,
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "0.4rem",
+                }}
+              >
+                <span>🏫</span> Other Dept. Faculty Limits
+              </h4>
+
+              {/* Department steppers container */}
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "0.6rem",
+                  maxHeight: "220px",
+                  overflowY: "auto",
+                  paddingRight: "0.25rem",
+                }}
+              >
+                {Object.entries(deptCounts.breakdown)
+                  .sort((a, b) => b[1] - a[1])
+                  .map(([dept, maxCount]) => {
+                    const currentVal = otherDeptLimits[dept] ?? maxCount;
+                    return (
+                      <div
+                        key={dept}
+                        style={{
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "space-between",
+                          background: "rgba(0, 0, 0, 0.15)",
+                          padding: "0.4rem 0.6rem",
+                          borderRadius: "var(--radius-md)",
+                          border: "1px solid rgba(255, 255, 255, 0.02)",
+                        }}
+                      >
+                        <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--text-heading)" }}>
+                          {dept}
+                        </span>
+                        
+                        <div style={{ display: "flex", alignItems: "center", gap: "0.4rem" }}>
+                          <button
+                            onClick={() => {
+                              setOtherDeptLimits((prev) => ({
+                                ...prev,
+                                [dept]: Math.max(0, currentVal - 1),
+                              }));
+                            }}
+                            disabled={currentVal <= 0 || isResolving}
+                            style={{
+                              width: "22px",
+                              height: "22px",
+                              borderRadius: "4px",
+                              border: "1px solid var(--border-color)",
+                              background: "var(--bg-color)",
+                              color: "var(--text-heading)",
+                              fontSize: "0.85rem",
+                              fontWeight: 700,
+                              cursor: currentVal <= 0 || isResolving ? "not-allowed" : "pointer",
+                              opacity: currentVal <= 0 || isResolving ? 0.35 : 1,
+                              display: "flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                            }}
+                          >
+                            −
+                          </button>
+                          
+                          <span style={{ fontSize: "0.82rem", fontWeight: 700, minWidth: "20px", textAlign: "center", color: "var(--primary)" }}>
+                            {currentVal}
+                          </span>
+                          
+                          <button
+                            onClick={() => {
+                              setOtherDeptLimits((prev) => ({
+                                ...prev,
+                                [dept]: Math.min(maxCount, currentVal + 1),
+                              }));
+                            }}
+                            disabled={currentVal >= maxCount || isResolving}
+                            style={{
+                              width: "22px",
+                              height: "22px",
+                              borderRadius: "4px",
+                              border: "1px solid var(--border-color)",
+                              background: "var(--bg-color)",
+                              color: "var(--text-heading)",
+                              fontSize: "0.85rem",
+                              fontWeight: 700,
+                              cursor: currentVal >= maxCount || isResolving ? "not-allowed" : "pointer",
+                              opacity: currentVal >= maxCount || isResolving ? 0.35 : 1,
+                              display: "flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                            }}
+                          >
+                            +
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+              </div>
+
+              {/* Apply button */}
+              <button
+                onClick={handleApplyFacultyLimit}
+                disabled={
+                  isResolving ||
+                  Object.entries(otherDeptLimits).every(([dept, val]) => {
+                    const originalCount = deptCounts.breakdown[dept] ?? 0;
+                    return val === originalCount;
+                  })
+                }
+                className="btn btn-primary"
+                style={{
+                  fontSize: "0.78rem",
+                  padding: "0.5rem 0.75rem",
+                  width: "100%",
+                  opacity: isResolving ? 0.5 : 1,
+                  cursor: isResolving ? "not-allowed" : "pointer",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "0.4rem",
+                  marginTop: "0.25rem",
+                }}
+              >
+                {isResolving ? (
+                  <>
+                    <span style={{ animation: "spin 1s linear infinite", display: "inline-block" }}>⏳</span>
+                    Re-solving...
+                  </>
+                ) : (
+                  <>
+                    🔄 Apply Limits & Re-solve
+                  </>
+                )}
+              </button>
+            </div>
+          )}
 
           {/* Section Curriculum / Subjects */}
           {selectedSection && sectionSubjects.length > 0 && (

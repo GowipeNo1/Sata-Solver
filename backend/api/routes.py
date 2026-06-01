@@ -120,52 +120,77 @@ HOME_DEPARTMENT = "CSE-ETECH"
 @router.post("/api/profile/faculty-limit")
 async def update_faculty_limit(body: Dict[str, Any], background_tasks: BackgroundTasks):
     """
-    Adjust the maximum number of other-department faculty slots.
-    Accepts: { "max_other_dept_faculty": N }
-    Trims TBD_ placeholder faculty from non-home departments to respect the limit,
-    then re-runs the solver pipeline.
+    Adjust the maximum number of other-department faculty slots (globally or per-department).
+    Accepts: { "limits": { "DEPT_1": limit1, ... } } or { "max_other_dept_faculty": N }
+    Trims TBD_ placeholder faculty to respect the limits, then re-runs the solver pipeline.
     """
     try:
-        max_limit = int(body.get("max_other_dept_faculty", -1))
-        if max_limit < 0:
-            raise HTTPException(status_code=400, detail="max_other_dept_faculty must be a non-negative integer.")
-
-        # 1. Load current profile
         profile = storage.load_academic_profile()
         faculties = profile.get("faculties", [])
         teachings = profile.get("teachings", [])
 
-        # 2. Identify other-dept TBD faculty IDs currently used in teachings
-        other_dept_faculty_ids = {
-            f["faculty_id"] for f in faculties
-            if f.get("department", "") != HOME_DEPARTMENT
-        }
-        # Count how many TBD_ other-dept faculty are actively assigned
-        tbd_other_dept_in_use = set()
-        for t in teachings:
-            for fid in t.get("assigned_faculty_ids", []):
-                if fid.startswith("TBD_") and fid in other_dept_faculty_ids:
-                    tbd_other_dept_in_use.add(fid)
+        home_faculties = [f["faculty_id"] for f in faculties if f.get("department", "") == HOME_DEPARTMENT]
+        fallback_fac = home_faculties[0] if home_faculties else "TBD_CSE_GENERAL"
 
-        # Real (non-TBD) other-dept faculty are always kept
-        real_other_dept = {
-            f["faculty_id"] for f in faculties
-            if f.get("department", "") != HOME_DEPARTMENT and not f["faculty_id"].startswith("TBD_")
-        }
-        real_count = len(real_other_dept)
+        to_remove = set()
 
-        # The limit applies to TBD slots only (real faculty are always kept)
-        max_tbd_allowed = max(0, max_limit - real_count)
-        tbd_sorted = sorted(tbd_other_dept_in_use)
+        limits = body.get("limits")
+        if limits is not None and isinstance(limits, dict):
+            # Per-department limit logic
+            for dept, limit_val in limits.items():
+                if dept == HOME_DEPARTMENT:
+                    continue
+                dept_limit = int(limit_val)
+                
+                # Get all faculty in this department
+                dept_faculties = [f for f in faculties if f.get("department", "") == dept]
+                
+                # Separate real and TBD
+                real_dept_fac = {f["faculty_id"] for f in dept_faculties if not f["faculty_id"].startswith("TBD_")}
+                real_count = len(real_dept_fac)
+                
+                # Active TBD faculty in teachings for this department
+                tbd_dept_in_use = set()
+                for t in teachings:
+                    for fid in t.get("assigned_faculty_ids", []):
+                        if fid.startswith("TBD_") and any(f["faculty_id"] == fid and f.get("department", "") == dept for f in dept_faculties):
+                            tbd_dept_in_use.add(fid)
+                
+                max_tbd_allowed = max(0, dept_limit - real_count)
+                tbd_sorted = sorted(tbd_dept_in_use)
+                
+                if len(tbd_sorted) > max_tbd_allowed:
+                    to_remove.update(tbd_sorted[max_tbd_allowed:])
+        else:
+            # Backward compatible global limit logic
+            max_limit = int(body.get("max_other_dept_faculty", -1))
+            if max_limit < 0:
+                raise HTTPException(status_code=400, detail="max_other_dept_faculty must be a non-negative integer.")
 
-        if len(tbd_sorted) > max_tbd_allowed:
-            # Remove excess TBD faculty
-            to_remove = set(tbd_sorted[max_tbd_allowed:])
+            other_dept_faculty_ids = {
+                f["faculty_id"] for f in faculties
+                if f.get("department", "") != HOME_DEPARTMENT
+            }
+            tbd_other_dept_in_use = set()
+            for t in teachings:
+                for fid in t.get("assigned_faculty_ids", []):
+                    if fid.startswith("TBD_") and fid in other_dept_faculty_ids:
+                        tbd_other_dept_in_use.add(fid)
 
-            # Remove from teachings: replace removed TBD with a generic CSE-ETECH placeholder
-            home_faculties = [f["faculty_id"] for f in faculties if f.get("department", "") == HOME_DEPARTMENT]
-            fallback_fac = home_faculties[0] if home_faculties else "TBD_CSE_GENERAL"
+            real_other_dept = {
+                f["faculty_id"] for f in faculties
+                if f.get("department", "") != HOME_DEPARTMENT and not f["faculty_id"].startswith("TBD_")
+            }
+            real_count = len(real_other_dept)
 
+            max_tbd_allowed = max(0, max_limit - real_count)
+            tbd_sorted = sorted(tbd_other_dept_in_use)
+
+            if len(tbd_sorted) > max_tbd_allowed:
+                to_remove.update(tbd_sorted[max_tbd_allowed:])
+
+        if to_remove:
+            # Replace removed TBD with fallback in teachings
             for t in teachings:
                 new_fids = []
                 for fid in t.get("assigned_faculty_ids", []):
@@ -175,7 +200,7 @@ async def update_faculty_limit(body: Dict[str, Any], background_tasks: Backgroun
                         new_fids.append(fid)
                 t["assigned_faculty_ids"] = new_fids
 
-            # Remove faculty entries
+            # Remove from faculties list
             profile["faculties"] = [f for f in faculties if f["faculty_id"] not in to_remove]
 
         # 3. Save updated profile
@@ -203,10 +228,17 @@ async def update_faculty_limit(body: Dict[str, Any], background_tasks: Backgroun
         updated_faculties = updated_profile.get("faculties", [])
         other_count = sum(1 for f in updated_faculties if f.get("department", "") != HOME_DEPARTMENT)
 
+        # Calculate updated counts per department
+        dept_counts = {}
+        for f in updated_faculties:
+            dept = f.get("department", "")
+            dept_counts[dept] = dept_counts.get(dept, 0) + 1
+
         return {
             "status": "success",
-            "message": f"Faculty limit applied. {other_count} other-dept faculty remaining.",
+            "message": f"Faculty limits applied. {other_count} other-dept faculty remaining.",
             "other_dept_count": other_count,
+            "department_counts": dept_counts,
             "total_faculty": len(updated_faculties)
         }
     except HTTPException:
