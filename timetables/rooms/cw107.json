@@ -27,8 +27,8 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "CW107",
         "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-BDA-Sec-A",
@@ -122,8 +122,8 @@
           "Dr. C. Mahesh"
         ],
         "cohorts": [
-          "Y2_B.Tech-BDA-Sec-A",
-          "Y2_B.Tech-CS-Sec-A"
+          "Y2_B.Tech-CS-Sec-A",
+          "Y2_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

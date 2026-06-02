@@ -12,8 +12,8 @@
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-BDA-Sec-A",
-          "Y3_B.Tech-CS-Sec-A"
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -30,8 +30,8 @@
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-BDA-Sec-A",
-          "Y3_B.Tech-CS-Sec-A"
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -48,8 +48,8 @@
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-BDA-Sec-A",
-          "Y3_B.Tech-CS-Sec-A"
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

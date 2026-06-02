@@ -190,8 +190,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -208,8 +208,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -226,8 +226,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -1608,8 +1608,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -1627,8 +1627,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -1646,8 +1646,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -2283,8 +2283,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -2301,8 +2301,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -2319,8 +2319,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -2661,8 +2661,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -2680,8 +2680,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -2699,8 +2699,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -3824,8 +3824,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -3842,8 +3842,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -3860,8 +3860,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -3878,8 +3878,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -4154,8 +4154,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4172,8 +4172,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4190,8 +4190,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4208,8 +4208,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4449,8 +4449,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4467,8 +4467,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4485,8 +4485,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4503,8 +4503,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4521,8 +4521,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4539,8 +4539,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4557,8 +4557,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4575,8 +4575,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4593,8 +4593,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4611,8 +4611,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4629,8 +4629,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4867,8 +4867,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4885,8 +4885,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4903,8 +4903,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4921,8 +4921,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4939,8 +4939,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4957,8 +4957,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4975,8 +4975,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4993,8 +4993,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5011,8 +5011,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5029,8 +5029,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5047,8 +5047,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -6080,8 +6080,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -6098,8 +6098,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -6575,8 +6575,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -6593,8 +6593,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -6954,8 +6954,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -6972,8 +6972,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -6990,8 +6990,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7008,8 +7008,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7026,8 +7026,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7044,8 +7044,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7062,8 +7062,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7080,8 +7080,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7098,8 +7098,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7404,8 +7404,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7422,8 +7422,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7440,8 +7440,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7458,8 +7458,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7476,8 +7476,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7494,8 +7494,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7512,8 +7512,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7530,8 +7530,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -7548,8 +7548,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -8070,7 +8070,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8085,7 +8085,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8102,7 +8102,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8117,7 +8117,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8134,7 +8134,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8149,7 +8149,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8166,7 +8166,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8181,7 +8181,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8198,7 +8198,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8213,7 +8213,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8230,7 +8230,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8245,7 +8245,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8262,7 +8262,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -8294,7 +8294,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -8326,7 +8326,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -8358,7 +8358,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -8390,7 +8390,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -8422,7 +8422,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -8861,7 +8861,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8876,7 +8876,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8893,7 +8893,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8908,7 +8908,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8925,7 +8925,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8940,7 +8940,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8957,7 +8957,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -8972,7 +8972,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -8989,7 +8989,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -9004,7 +9004,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -9021,7 +9021,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -9036,7 +9036,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -9053,7 +9053,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -9085,7 +9085,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -9117,7 +9117,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -9149,7 +9149,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -9181,7 +9181,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -9213,7 +9213,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -10929,8 +10929,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10947,8 +10947,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10965,8 +10965,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10983,8 +10983,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -12771,8 +12771,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -12789,8 +12789,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -12807,8 +12807,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -12825,8 +12825,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -13335,8 +13335,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13368,8 +13368,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13386,8 +13386,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13404,8 +13404,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13502,8 +13502,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -13521,8 +13521,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -13540,8 +13540,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -13742,8 +13742,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13760,8 +13760,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13778,8 +13778,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13796,8 +13796,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13829,8 +13829,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13927,8 +13927,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -13946,8 +13946,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -13965,8 +13965,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -14534,8 +14534,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -14552,8 +14552,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -14570,8 +14570,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -14588,8 +14588,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -14606,8 +14606,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -14624,8 +14624,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -14642,8 +14642,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -14660,8 +14660,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -14831,8 +14831,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -14845,7 +14845,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -14860,7 +14860,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -14879,8 +14879,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -14897,8 +14897,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -14945,7 +14945,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -14960,7 +14960,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15009,7 +15009,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15024,7 +15024,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15041,7 +15041,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15056,7 +15056,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15073,7 +15073,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15088,7 +15088,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15105,7 +15105,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15120,7 +15120,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -15152,7 +15152,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15167,7 +15167,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15184,7 +15184,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15199,7 +15199,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15216,7 +15216,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15231,7 +15231,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15248,7 +15248,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15263,7 +15263,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15280,7 +15280,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15295,7 +15295,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15312,7 +15312,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -15327,7 +15327,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -16246,8 +16246,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -16264,8 +16264,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -16300,8 +16300,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -16318,8 +16318,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -16352,7 +16352,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16367,7 +16367,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16384,7 +16384,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16399,7 +16399,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16416,7 +16416,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16431,7 +16431,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16448,7 +16448,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16463,7 +16463,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16480,7 +16480,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16495,7 +16495,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16512,7 +16512,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16527,7 +16527,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -16705,8 +16705,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -16723,8 +16723,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -16741,8 +16741,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -16925,8 +16925,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -16943,8 +16943,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -16961,8 +16961,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17045,8 +17045,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17063,8 +17063,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17081,8 +17081,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17165,8 +17165,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -17183,8 +17183,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -17201,8 +17201,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -17219,8 +17219,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -17237,8 +17237,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -17255,8 +17255,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -17273,8 +17273,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -17291,8 +17291,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -17461,8 +17461,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -17479,8 +17479,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -17497,8 +17497,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18895,8 +18895,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18913,8 +18913,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -19257,8 +19257,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -19354,8 +19354,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23214,8 +23214,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -23236,8 +23236,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23254,8 +23254,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24212,8 +24212,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -24230,8 +24230,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -24248,8 +24248,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW206",
               "instructors": [
-                "Ms. R. Praba",
-                "Ms. Sowmiya V"
+                "Ms. Sowmiya V",
+                "Ms. R. Praba"
               ],
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
@@ -24537,8 +24537,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -24631,8 +24631,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24868,8 +24868,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25875,8 +25875,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26214,8 +26214,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26232,8 +26232,8 @@
                 "TBD_EFL_21LEM301T_Y3_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26591,8 +26591,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26863,8 +26863,8 @@
                 "NF-7"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27242,8 +27242,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27260,8 +27260,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27278,8 +27278,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27498,8 +27498,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27516,8 +27516,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27534,8 +27534,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28129,8 +28129,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -28147,8 +28147,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -28165,8 +28165,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-3",
-                "NF-1"
+                "NF-1",
+                "NF-3"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -28679,8 +28679,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28697,8 +28697,8 @@
                 "Mr. M. Rajavel"
               ],
               "cohorts": [
-                "Y3_B.Tech-BDA-Sec-A",
-                "Y3_B.Tech-CS-Sec-A"
+                "Y3_B.Tech-CS-Sec-A",
+                "Y3_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29287,8 +29287,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A",
@@ -29382,8 +29382,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29733,7 +29733,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -29748,7 +29748,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -29765,7 +29765,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -29780,7 +29780,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -29797,7 +29797,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -29812,7 +29812,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -29829,7 +29829,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -29844,7 +29844,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -29861,7 +29861,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -29876,7 +29876,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -29893,7 +29893,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -29908,7 +29908,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -29925,7 +29925,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -29957,7 +29957,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -29989,7 +29989,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30021,7 +30021,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30053,7 +30053,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30085,7 +30085,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW202_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30523,7 +30523,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -30538,7 +30538,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -30555,7 +30555,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -30570,7 +30570,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -30587,7 +30587,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -30602,7 +30602,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -30619,7 +30619,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -30634,7 +30634,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -30651,7 +30651,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -30666,7 +30666,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -30683,7 +30683,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE414T",
               "course_name": "IoT Concepts and applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. S. Dhivya"
               ],
@@ -30698,7 +30698,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE415T",
               "course_name": "Fuzzy Loginc and its applications",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Mr. K. Virupakshan"
               ],
@@ -30715,7 +30715,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30747,7 +30747,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30779,7 +30779,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30811,7 +30811,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30843,7 +30843,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -30875,7 +30875,7 @@
               "event_id": "inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5",
               "course_code": "21CSE421T",
               "course_name": "Business Intelligence and Analytics",
-              "room_assigned": "BW204_Y4",
+              "room_assigned": "BW202 / BW204",
               "instructors": [
                 "Ms. R. Praba"
               ],
@@ -32525,8 +32525,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -32543,8 +32543,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -32610,8 +32610,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -32628,8 +32628,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -32680,8 +32680,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -32698,8 +32698,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-2",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
@@ -32767,8 +32767,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -32785,8 +32785,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -32972,8 +32972,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32990,8 +32990,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-BDA-Sec-A",
-                "Y2_B.Tech-CS-Sec-A"
+                "Y2_B.Tech-CS-Sec-A",
+                "Y2_B.Tech-BDA-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -33039,8 +33039,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -33057,8 +33057,8 @@
               "course_name": "MACHINE LEARNING",
               "room_assigned": "LAB-5",
               "instructors": [
-                "Dr. R. Dayana",
-                "Ms. S. Dhivya"
+                "Ms. S. Dhivya",
+                "Dr. R. Dayana"
               ],
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
@@ -33104,8 +33104,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -33122,8 +33122,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "Ms. M. Kavitha",
-                "NF-4"
+                "NF-4",
+                "Ms. M. Kavitha"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"

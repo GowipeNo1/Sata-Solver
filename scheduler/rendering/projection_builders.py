@@ -101,6 +101,9 @@ class SectionProjectionBuilder(BaseProjectionBuilder):
                                 conflict_details = f"Double booked with event '{other.event_id}' ({other.assigned_room})"
                                 break
                             
+                    projected_room = record.assigned_room
+                    if cohort_id in ['Y4_B.Tech-AIML-Sec-A', 'Y4_B.Tech-AIML-Sec-B'] and course_code in ['21CSE414T', '21CSE415T', '21CSE421T']:
+                        projected_room = "BW202 / BW204"
                     dto = ViewCellDTO(
                         slot_id=slot,
                         event_id=record.event_id,
@@ -108,7 +111,7 @@ class SectionProjectionBuilder(BaseProjectionBuilder):
                         course_name=course_name,
                         cohorts=record.participating_cohorts,
                         faculties=record.participating_faculty,
-                        room_id=record.assigned_room,
+                        room_id=projected_room,
                         session_type=session_type,
                         has_conflict=has_conflict,
                         conflict_details=conflict_details,
@@ -165,6 +168,10 @@ class FacultyProjectionBuilder(BaseProjectionBuilder):
                             conflict_details = f"Instructor double booked with event '{other.event_id}'"
                             break
                             
+                    projected_room = record.assigned_room
+                    is_aiml_elective = any(c in ['Y4_B.Tech-AIML-Sec-A', 'Y4_B.Tech-AIML-Sec-B'] for c in record.participating_cohorts) and course_code in ['21CSE414T', '21CSE415T', '21CSE421T']
+                    if is_aiml_elective:
+                        projected_room = "BW202 / BW204"
                     dto = ViewCellDTO(
                         slot_id=slot,
                         event_id=record.event_id,
@@ -172,7 +179,7 @@ class FacultyProjectionBuilder(BaseProjectionBuilder):
                         course_name=course_name,
                         cohorts=record.participating_cohorts,
                         faculties=record.participating_faculty,
-                        room_id=record.assigned_room,
+                        room_id=projected_room,
                         session_type=session_type,
                         has_conflict=has_conflict,
                         conflict_details=conflict_details,
@@ -228,6 +235,10 @@ class RoomProjectionBuilder(BaseProjectionBuilder):
                             conflict_details = f"Room collision with event '{other.event_id}'"
                             break
                             
+                    projected_room = record.assigned_room
+                    is_aiml_elective = any(c in ['Y4_B.Tech-AIML-Sec-A', 'Y4_B.Tech-AIML-Sec-B'] for c in record.participating_cohorts) and course_code in ['21CSE414T', '21CSE415T', '21CSE421T']
+                    if is_aiml_elective:
+                        projected_room = "BW202 / BW204"
                     dto = ViewCellDTO(
                         slot_id=slot,
                         event_id=record.event_id,
@@ -235,7 +246,7 @@ class RoomProjectionBuilder(BaseProjectionBuilder):
                         course_name=course_name,
                         cohorts=record.participating_cohorts,
                         faculties=record.participating_faculty,
-                        room_id=record.assigned_room,
+                        room_id=projected_room,
                         session_type=session_type,
                         has_conflict=has_conflict,
                         conflict_details=conflict_details,

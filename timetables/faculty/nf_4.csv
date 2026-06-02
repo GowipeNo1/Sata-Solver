@@ -1,13 +1,13 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",NO,NO
-Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",NO,NO
-Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"Ms. M. Kavitha; NF-4",NO,NO
-Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"Ms. M. Kavitha; NF-4",NO,NO
+Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",NO,NO
+Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",NO,NO
+Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",NO,NO
+Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",NO,NO
 Tuesday,6,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",NO,NO
 Tuesday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",NO,NO
-Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-2,"Ms. M. Kavitha; NF-4",NO,NO
-Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-2,"Ms. M. Kavitha; NF-4",NO,NO
+Wednesday,1,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
+Wednesday,2,21CSC203P,"Advanced Programming Practice",LAB-2,"NF-4; Ms. M. Kavitha",NO,NO
 Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",NO,NO
 Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",NO,NO
-Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",NO,NO
-Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",NO,NO
+Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
+Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO

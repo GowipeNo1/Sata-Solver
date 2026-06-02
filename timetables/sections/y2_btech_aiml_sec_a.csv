@@ -1,8 +1,8 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,21PDM201L,"Verbal Reasoning",CW102,"TBD_CDC_21PDM201L_Y2_B.Tech-AIML_Sec_A",NO,NO
 Monday,2,21LEM201T,"Professional Ethics",CW102,"TBD_EFL_21LEM201T_Y2_B.Tech-AIML_B.Tech-CSBS_Sec_A",NO,NO
-Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",YES,NO
-Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",YES,NO
+Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",YES,NO
+Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",YES,NO
 Monday,7,21CSC201J,"Data Structures and Algorithms",BW304,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
 Monday,8,21CSC202J,"Operating Systems",BW305,"Dr. K. Meenakshi",NO,NO
 Tuesday,1,21CSS201T,"Computer Organization and Architecture",DW303,"Dr. R. Preetha",NO,NO
@@ -16,8 +16,8 @@ Wednesday,4,21CSC201J,"Data Structures and Algorithms",CW107,"Dr. Jayalakshmi S;
 Wednesday,6,21CSS201T,"Computer Organization and Architecture",CW107,"Dr. R. Preetha",NO,NO
 Thursday,1,21CSS201T,"Computer Organization and Architecture",CW102,"Dr. R. Preetha",NO,NO
 Thursday,2,21CSC201J,"Data Structures and Algorithms",BW304,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
-Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",YES,NO
-Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",YES,NO
+Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",YES,NO
+Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",YES,NO
 Thursday,8,21MAB201T,"Transforms and Boundary Value Problems",CW102,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",NO,NO
 Friday,1,21MAB201T,"Transforms and Boundary Value Problems",CW102,"TBD_MATHS_21MAB201T_Y2_B.Tech-AIML_Sec_A",NO,NO
 Friday,2,21CSC202J,"Operating Systems",DW303,"Dr. K. Meenakshi",NO,NO

@@ -9,8 +9,8 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "BW202",
         "instructors": [
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-BDA-Sec-A",
@@ -31,8 +31,8 @@
           "NF-7"
         ],
         "cohorts": [
-          "Y3_B.Tech-BDA-Sec-A",
-          "Y3_B.Tech-CS-Sec-A"
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -49,8 +49,8 @@
           "Mr. M. Rajavel"
         ],
         "cohorts": [
-          "Y3_B.Tech-BDA-Sec-A",
-          "Y3_B.Tech-CS-Sec-A"
+          "Y3_B.Tech-CS-Sec-A",
+          "Y3_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

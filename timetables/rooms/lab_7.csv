@@ -1,3 +1,3 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",NO,NO
-Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"Ms. M. Kavitha; NF-4",NO,NO
+Monday,3,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",NO,NO
+Monday,4,21CSC203P,"Advanced Programming Practice",LAB-7,"NF-4; Ms. M. Kavitha",NO,NO

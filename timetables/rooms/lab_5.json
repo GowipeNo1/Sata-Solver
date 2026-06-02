@@ -12,8 +12,8 @@
           "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y2_B.Tech-BDA-Sec-A",
-          "Y2_B.Tech-CS-Sec-A"
+          "Y2_B.Tech-CS-Sec-A",
+          "Y2_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -30,8 +30,8 @@
           "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y2_B.Tech-BDA-Sec-A",
-          "Y2_B.Tech-CS-Sec-A"
+          "Y2_B.Tech-CS-Sec-A",
+          "Y2_B.Tech-BDA-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -79,8 +79,8 @@
         "course_name": "MACHINE LEARNING",
         "room_assigned": "LAB-5",
         "instructors": [
-          "Dr. R. Dayana",
-          "Ms. S. Dhivya"
+          "Ms. S. Dhivya",
+          "Dr. R. Dayana"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"
@@ -97,8 +97,8 @@
         "course_name": "MACHINE LEARNING",
         "room_assigned": "LAB-5",
         "instructors": [
-          "Dr. R. Dayana",
-          "Ms. S. Dhivya"
+          "Ms. S. Dhivya",
+          "Dr. R. Dayana"
         ],
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"

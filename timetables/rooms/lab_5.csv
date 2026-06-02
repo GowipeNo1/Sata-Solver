@@ -1,7 +1,7 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,3,21DCS201P,"Design Thinking and Methodology",LAB-5,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO
 Monday,4,21DCS201P,"Design Thinking and Methodology",LAB-5,"TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A",NO,NO
-Monday,7,21CSC305P,"MACHINE LEARNING",LAB-5,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
-Monday,8,21CSC305P,"MACHINE LEARNING",LAB-5,"Dr. R. Dayana; Ms. S. Dhivya",NO,NO
+Monday,7,21CSC305P,"MACHINE LEARNING",LAB-5,"Ms. S. Dhivya; Dr. R. Dayana",NO,NO
+Monday,8,21CSC305P,"MACHINE LEARNING",LAB-5,"Ms. S. Dhivya; Dr. R. Dayana",NO,NO
 Tuesday,1,26MEE1001L,"Workshop Practice",LAB-5,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B",NO,NO
 Tuesday,2,26MEE1001L,"Workshop Practice",LAB-5,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_B",NO,NO
