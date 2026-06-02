@@ -50,7 +50,7 @@
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -67,7 +67,7 @@
         "cohorts": [
           "Y1_B.Tech-BDA-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

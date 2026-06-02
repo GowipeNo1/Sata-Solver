@@ -1,18 +1,18 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,1,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
-Monday,2,26LCA1005J,"Japanese",BW204,"TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B",NO,NO
-Monday,3,26CSE1002J,"Programming for Problem Solving",BW204,"Ms. Sowmiya V; Dr. Theresa Cenate C F; Ms. A. Vishnu Priya",NO,NO
+Monday,2,26LCA1005J,"Japanese",BW204,"TBD_EFL_26LCA1005J_Y1_B.Tech-AIML_Sec_B",YES,NO
+Monday,3,26CSE1002J,"Programming for Problem Solving",BW204,"Ms. Sowmiya V; Ms. A. Vishnu Priya; Dr. Theresa Cenate C F",NO,NO
 Monday,4,26GNN1007J,"Physical and Mental Health using Yoga",BW204,"TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_B",NO,NO
 Monday,6,26GNN1005L,"National Cadet Corps",BW204,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_B",NO,NO
 Monday,7,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
 Monday,8,26BTB1001T,"Introduction to Computational Biology",BW204,"TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
-Tuesday,2,26LCA1004J,"German",BW204,"TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",NO,NO
+Tuesday,2,26LCA1004J,"German",BW204,"TBD_EFL_26LCA1004J_Y1_Cloud Computing_Sec_A",YES,NO
 Tuesday,3,26GNN1005L,"National Cadet Corps",BW204,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-AIML_Sec_B",NO,NO
 Tuesday,4,26BTB1001T,"Introduction to Computational Biology",BW204,"TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
-Tuesday,6,26CSE1002J,"Programming for Problem Solving",BW204,"Ms. Sowmiya V; Dr. Theresa Cenate C F; Ms. A. Vishnu Priya",NO,NO
+Tuesday,6,26CSE1002J,"Programming for Problem Solving",BW204,"Ms. Sowmiya V; Ms. A. Vishnu Priya; Dr. Theresa Cenate C F",NO,NO
 Tuesday,7,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_Y1_B.Tech-AIML_Sec_B",NO,NO
-Tuesday,8,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B",NO,NO
-Wednesday,1,26CSE1002J,"Programming for Problem Solving",BW204,"Ms. Sowmiya V; Dr. Theresa Cenate C F; Ms. A. Vishnu Priya",NO,NO
+Tuesday,8,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B",YES,NO
+Wednesday,1,26CSE1002J,"Programming for Problem Solving",BW204,"Ms. Sowmiya V; Ms. A. Vishnu Priya; Dr. Theresa Cenate C F",NO,NO
 Wednesday,2,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
 Wednesday,3,26GNN1004T,"National Service Scheme",BW204,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_B",NO,NO
 Wednesday,4,26GNN1007J,"Physical and Mental Health using Yoga",BW204,"TBD_EFL_26GNN1007J_Y1_B.Tech-AIML_Sec_B",NO,NO
@@ -21,5 +21,5 @@ Thursday,1,26MAB1001T,"Calculus and Linear Algebra",BW204,"TBD_MATHS_26MAB1001T_
 Thursday,2,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
 Friday,1,26GNN1004T,"National Service Scheme",BW204,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-AIML_Sec_B",NO,NO
 Friday,2,26CYB1002J,"Chemistry for Computer Science",BW204,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-AIML_Sec_B",NO,NO
-Friday,3,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B",NO,NO
-Friday,4,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",NO,NO
+Friday,3,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_B",YES,NO
+Friday,4,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",YES,NO

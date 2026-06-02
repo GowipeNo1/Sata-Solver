@@ -77,7 +77,12 @@ class SectionProjectionBuilder(BaseProjectionBuilder):
                 course_code = event.course_code if event else "UNKNOWN"
                 course_name = event.course_name if event else "UNKNOWN"
                 session_type = event.session_type if event else "LECTURE"
-                is_elective = (event.session_type == "LAB" or "elective" in record.metadata.get("type", ""))
+                is_elective = (
+                    (event and event.session_type == "LAB") or 
+                    (record.metadata and record.metadata.get("elective", False)) or 
+                    (event and event.metadata and event.metadata.get("elective", False))
+                )
+
                 
                 # Check slot collision for this cohort
                 # If there is another record occupying the same slot for this cohort, mark conflict
@@ -172,6 +177,11 @@ class FacultyProjectionBuilder(BaseProjectionBuilder):
                     is_aiml_elective = any(c in ['Y4_B.Tech-AIML-Sec-A', 'Y4_B.Tech-AIML-Sec-B'] for c in record.participating_cohorts) and course_code in ['21CSE414T', '21CSE415T', '21CSE421T']
                     if is_aiml_elective:
                         projected_room = "BW202 / BW204"
+                    is_elective = (
+                        (event and event.session_type == "LAB") or 
+                        (record.metadata and record.metadata.get("elective", False)) or 
+                        (event and event.metadata and event.metadata.get("elective", False))
+                    )
                     dto = ViewCellDTO(
                         slot_id=slot,
                         event_id=record.event_id,
@@ -183,6 +193,7 @@ class FacultyProjectionBuilder(BaseProjectionBuilder):
                         session_type=session_type,
                         has_conflict=has_conflict,
                         conflict_details=conflict_details,
+                        is_elective=is_elective,
                         metadata=record.metadata
                     )
                     projection[slot].append(dto)
@@ -239,6 +250,11 @@ class RoomProjectionBuilder(BaseProjectionBuilder):
                     is_aiml_elective = any(c in ['Y4_B.Tech-AIML-Sec-A', 'Y4_B.Tech-AIML-Sec-B'] for c in record.participating_cohorts) and course_code in ['21CSE414T', '21CSE415T', '21CSE421T']
                     if is_aiml_elective:
                         projected_room = "BW202 / BW204"
+                    is_elective = (
+                        (event and event.session_type == "LAB") or 
+                        (record.metadata and record.metadata.get("elective", False)) or 
+                        (event and event.metadata and event.metadata.get("elective", False))
+                    )
                     dto = ViewCellDTO(
                         slot_id=slot,
                         event_id=record.event_id,
@@ -250,6 +266,7 @@ class RoomProjectionBuilder(BaseProjectionBuilder):
                         session_type=session_type,
                         has_conflict=has_conflict,
                         conflict_details=conflict_details,
+                        is_elective=is_elective,
                         metadata=record.metadata
                     )
                     projection[slot].append(dto)
@@ -283,6 +300,11 @@ class InstitutionalProjectionBuilder(BaseProjectionBuilder):
                 if slot not in projection:
                     projection[slot] = []
                     
+                is_elective = (
+                    (event and event.session_type == "LAB") or 
+                    (record.metadata and record.metadata.get("elective", False)) or 
+                    (event and event.metadata and event.metadata.get("elective", False))
+                )
                 dto = ViewCellDTO(
                     slot_id=slot,
                     event_id=record.event_id,
@@ -293,6 +315,7 @@ class InstitutionalProjectionBuilder(BaseProjectionBuilder):
                     room_id=record.assigned_room,
                     session_type=session_type,
                     has_conflict=False,  # Global overview doesn't highlight conflicts in the cell itself
+                    is_elective=is_elective,
                     metadata=record.metadata
                 )
                 projection[slot].append(dto)

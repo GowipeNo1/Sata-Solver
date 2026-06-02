@@ -359,7 +359,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       },
@@ -374,7 +374,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       },
@@ -389,7 +389,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -406,7 +406,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       },
@@ -421,7 +421,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       },
@@ -436,7 +436,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -453,7 +453,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       },
@@ -468,7 +468,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       },
@@ -483,7 +483,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

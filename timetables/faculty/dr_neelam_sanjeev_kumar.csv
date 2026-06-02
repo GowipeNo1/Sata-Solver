@@ -2,7 +2,7 @@ Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Tuesday,1,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
 Tuesday,3,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
 Tuesday,4,21CSC402P,"Report Writing",BW204,"Dr. Neelam Sanjeev Kumar",NO,NO
-Tuesday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
-Tuesday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
-Thursday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
-Thursday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
+Tuesday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Tuesday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Thursday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Thursday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO

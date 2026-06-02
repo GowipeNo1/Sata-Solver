@@ -1,5 +1,5 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,1,26LCA1003J,"French",CW106,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO
+Monday,1,26LCA1003J,"French",CW106,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",YES,NO
 Monday,2,21CSS202T,"Fundamentals of Data Science",CW106,"Dr. R. Dayana",NO,NO
 Tuesday,2,21MAB201T,"Transforms and Boundary Value Problems",CW106,"TBD_MATHS_21MAB201T_Y2_B.Tech-BDA_Sec_A",NO,NO
 Tuesday,3,21CSS202T,"Fundamentals of Data Science",CW106,"Dr. R. Dayana",NO,NO

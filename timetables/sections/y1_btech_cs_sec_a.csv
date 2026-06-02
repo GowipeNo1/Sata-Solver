@@ -6,9 +6,9 @@ Monday,4,26CYB1002J,"Chemistry for Computer Science",BW206,"TBD_CHEMISTRY_26CYB1
 Monday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",YES,NO
 Monday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",YES,NO
 Monday,8,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. Sowmiya V; Ms. R. Praba",NO,NO
-Tuesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",NO,NO
-Tuesday,1,26LCA1004J,"German",CW102,"TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",NO,NO
-Tuesday,1,26LCA1005J,"Japanese",BW206,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",NO,NO
+Tuesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",YES,NO
+Tuesday,1,26LCA1004J,"German",CW102,"TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",YES,NO
+Tuesday,1,26LCA1005J,"Japanese",BW206,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",YES,NO
 Tuesday,3,26GNN1005L,"National Cadet Corps",BW206,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-CS_Sec_A",NO,NO
 Tuesday,4,26CYB1002J,"Chemistry for Computer Science",BW206,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A",NO,NO
 Tuesday,6,26MAB1001T,"Calculus and Linear Algebra",BW206,"TBD_MATHS_26MAB1001T_Y1_B.Tech-CS_Sec_A",NO,NO
@@ -18,14 +18,14 @@ Wednesday,3,26GNN1007J,"Physical and Mental Health using Yoga",BW206,"TBD_EFL_26
 Wednesday,4,26MAB1001T,"Calculus and Linear Algebra",BW206,"TBD_MATHS_26MAB1001T_Y1_B.Tech-CS_Sec_A",NO,NO
 Wednesday,7,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. Sowmiya V; Ms. R. Praba",NO,NO
 Thursday,1,26CSE1001J,"Programming for Problem Solving",BW206,"Ms. Sowmiya V; Ms. R. Praba",NO,NO
-Thursday,2,26LCA1003J,"French",BW206,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",NO,NO
-Thursday,2,26LCA1004J,"German",BW207,"TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",NO,NO
-Thursday,2,26LCA1005J,"Japanese",BW302,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",NO,NO
+Thursday,2,26LCA1003J,"French",BW206,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",YES,NO
+Thursday,2,26LCA1004J,"German",BW207,"TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",YES,NO
+Thursday,2,26LCA1005J,"Japanese",BW302,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",YES,NO
 Thursday,3,26MAB1001T,"Calculus and Linear Algebra",BW206,"TBD_MATHS_26MAB1001T_Y1_B.Tech-CS_Sec_A",NO,NO
 Thursday,4,26GNN1004T,"National Service Scheme",BW206,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-CS_Sec_A",NO,NO
 Thursday,6,26BTB1001T,"Introduction to Computational Biology",BW206,"TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-CS_Sec_A",NO,NO
 Friday,1,26CYB1002J,"Chemistry for Computer Science",BW206,"TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-CS_Sec_A",NO,NO
 Friday,2,26GNN1005L,"National Cadet Corps",BW206,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-CS_Sec_A",NO,NO
-Friday,4,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",NO,NO
-Friday,4,26LCA1004J,"German",BW207,"TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",NO,NO
-Friday,4,26LCA1005J,"Japanese",BW202,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",NO,NO
+Friday,4,26LCA1003J,"French",BW204,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",YES,NO
+Friday,4,26LCA1004J,"German",BW207,"TBD_EFL_26LCA1004J_Y1_B.Tech-CS_Sec_A",YES,NO
+Friday,4,26LCA1005J,"Japanese",BW202,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",YES,NO

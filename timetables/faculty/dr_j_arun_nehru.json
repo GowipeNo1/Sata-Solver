@@ -14,7 +14,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -31,7 +31,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -48,7 +48,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -65,7 +65,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -82,7 +82,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -99,7 +99,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

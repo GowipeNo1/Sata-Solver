@@ -12,10 +12,10 @@
           "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y2_B.Tech-CS-Sec-A",
-          "Y2_B.Tech-BDA-Sec-A"
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -30,10 +30,10 @@
           "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
         ],
         "cohorts": [
-          "Y2_B.Tech-CS-Sec-A",
-          "Y2_B.Tech-BDA-Sec-A"
+          "Y2_B.Tech-BDA-Sec-A",
+          "Y2_B.Tech-CS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -50,7 +50,7 @@
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -67,7 +67,7 @@
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -85,7 +85,7 @@
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -103,7 +103,7 @@
         "cohorts": [
           "Y3_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

@@ -3,13 +3,13 @@ Monday,1,26CYB1002J,"Chemistry for Computer Science",CW107,"TBD_CHEMISTRY_26CYB1
 Monday,2,26BTB1001T,"Introduction to Computational Biology",CW107,"TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
 Monday,4,26CSE1001J,"Programming for Problem Solving",CW107,"Ms. A. Vishnu Priya; Dr. Theresa Cenate C F",NO,NO
 Monday,6,26MAB1001T,"Calculus and Linear Algebra",CW107,"TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Tuesday,2,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",NO,NO
+Tuesday,2,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",YES,NO
 Tuesday,4,21CSC201J,"Data Structures and Algorithms",CW107,"Dr. C. Mahesh",NO,NO
-Tuesday,8,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B",NO,NO
-Wednesday,1,26LCA1005J,"Japanese",CW107,"TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",NO,NO
-Wednesday,3,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",NO,NO
+Tuesday,8,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B",YES,NO
+Wednesday,1,26LCA1005J,"Japanese",CW107,"TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",YES,NO
+Wednesday,3,26LCA1004J,"German",CW107,"TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",YES,NO
 Wednesday,4,21CSC201J,"Data Structures and Algorithms",CW107,"Dr. Jayalakshmi S; Dr. B. Dhiyanesh",NO,NO
 Wednesday,6,21CSS201T,"Computer Organization and Architecture",CW107,"Dr. R. Preetha",NO,NO
-Wednesday,8,26LCA1003J,"French",CW107,"TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_A",NO,NO
-Thursday,3,26LCA1005J,"Japanese",CW107,"TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A",NO,NO
-Friday,2,26LCA1005J,"Japanese",CW107,"TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",NO,NO
+Wednesday,8,26LCA1003J,"French",CW107,"TBD_EFL_26LCA1003J_Y1_B.Tech-AIML_Sec_A",YES,NO
+Thursday,3,26LCA1005J,"Japanese",CW107,"TBD_EFL_26LCA1005J_Y1_B.Tech-BDA_Sec_A",YES,NO
+Friday,2,26LCA1005J,"Japanese",CW107,"TBD_EFL_26LCA1005J_Y1_B.Tech-AI_Sec_A",YES,NO

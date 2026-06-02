@@ -14,7 +14,7 @@
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -31,7 +31,7 @@
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -48,7 +48,7 @@
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -65,7 +65,7 @@
         "cohorts": [
           "Y1_B.Tech-CS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -82,7 +82,7 @@
         "cohorts": [
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -129,8 +129,8 @@
         "room_assigned": "BW204",
         "instructors": [
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
@@ -148,8 +148,8 @@
         "room_assigned": "BW204",
         "instructors": [
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"
@@ -167,8 +167,8 @@
         "room_assigned": "BW204",
         "instructors": [
           "Ms. Sowmiya V",
-          "Dr. Theresa Cenate C F",
-          "Ms. A. Vishnu Priya"
+          "Ms. A. Vishnu Priya",
+          "Dr. Theresa Cenate C F"
         ],
         "cohorts": [
           "Y1_B.Tech-AIML-Sec-B"

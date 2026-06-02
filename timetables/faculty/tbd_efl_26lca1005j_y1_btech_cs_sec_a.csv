@@ -1,4 +1,4 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Tuesday,1,26LCA1005J,"Japanese",BW206,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",NO,NO
-Thursday,2,26LCA1005J,"Japanese",BW302,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",NO,NO
-Friday,4,26LCA1005J,"Japanese",BW202,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",NO,NO
+Tuesday,1,26LCA1005J,"Japanese",BW206,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",YES,NO
+Thursday,2,26LCA1005J,"Japanese",BW302,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",YES,NO
+Friday,4,26LCA1005J,"Japanese",BW202,"TBD_EFL_26LCA1005J_Y1_B.Tech-CS_Sec_A",YES,NO

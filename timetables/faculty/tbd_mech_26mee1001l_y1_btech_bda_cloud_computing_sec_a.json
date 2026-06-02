@@ -15,7 +15,7 @@
           "Y1_B.Tech-BDA-Sec-A",
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -33,7 +33,7 @@
           "Y1_B.Tech-BDA-Sec-A",
           "Y1_Cloud Computing-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

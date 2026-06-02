@@ -15,7 +15,7 @@
           "Y2_B.Tech-AIML-Sec-A",
           "Y2_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -33,7 +33,7 @@
           "Y2_B.Tech-AIML-Sec-A",
           "Y2_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -45,13 +45,13 @@
         "course_name": "Advanced Programming Practice",
         "room_assigned": "LAB-3",
         "instructors": [
-          "NF-4",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "NF-4"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -63,13 +63,13 @@
         "course_name": "Advanced Programming Practice",
         "room_assigned": "LAB-3",
         "instructors": [
-          "NF-4",
-          "Ms. M. Kavitha"
+          "Ms. M. Kavitha",
+          "NF-4"
         ],
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -86,7 +86,7 @@
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -103,7 +103,7 @@
         "cohorts": [
           "Y2_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -120,7 +120,7 @@
         "cohorts": [
           "Y2_B.Tech-CS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }
@@ -137,7 +137,7 @@
         "cohorts": [
           "Y2_B.Tech-CS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

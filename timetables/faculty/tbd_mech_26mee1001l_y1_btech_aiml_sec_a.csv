@@ -1,3 +1,3 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Wednesday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",NO,NO
-Wednesday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",NO,NO
+Wednesday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",YES,NO
+Wednesday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",YES,NO

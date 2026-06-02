@@ -657,8 +657,11 @@ export default function EditorPage() {
           busy.forEach((otherId) => {
             if (otherId !== instId) {
               const other = instances[otherId];
+              if (other && inst.course_code === other.course_code) {
+                return;
+              }
               warnings.push(
-                `Instructor ${f} is already teaching ${other.course_code} for Section ${other.cohorts.join(", ")}.`
+                `Instructor ${f} is already teaching ${other ? other.course_code : "another class"} for Section ${other ? other.cohorts.join(", ") : "unknown"}.`
               );
             }
           });
@@ -673,8 +676,11 @@ export default function EditorPage() {
           busy.forEach((otherId) => {
             if (otherId !== instId) {
               const other = instances[otherId];
+              if (r.includes("/")) {
+                return;
+              }
               warnings.push(
-                `Room ${r.replace("_Y4", "")} is already occupied by ${other.course_code} for Section ${other.cohorts.join(", ")}.`
+                `Room ${r.replace("_Y4", "")} is already occupied by ${other ? other.course_code : "another class"} for Section ${other ? other.cohorts.join(", ") : "unknown"}.`
               );
             }
           });
@@ -720,6 +726,9 @@ export default function EditorPage() {
               if (other) {
                 const otherIsY4 = isY4(other.cohorts);
                 if (instIsY4 === otherIsY4) {
+                  if (inst.course_code === other.course_code) {
+                    return;
+                  }
                   conflicts.push(`Faculty ${f} double booked: ${inst.course_code} vs ${other.course_code}`);
                 }
               }
@@ -739,6 +748,9 @@ export default function EditorPage() {
               if (other) {
                 const otherIsY4 = isY4(other.cohorts);
                 if (instIsY4 === otherIsY4) {
+                  if (r.includes("/")) {
+                    return;
+                  }
                   conflicts.push(`Room ${r.replace("_Y4", "")} double booked: ${inst.course_code} vs ${other.course_code}`);
                 }
               }
@@ -781,6 +793,9 @@ export default function EditorPage() {
               if (other) {
                 const otherIsY4 = isY4(other.cohorts);
                 if (instIsY4 === otherIsY4) {
+                  if (inst.course_code === other.course_code) {
+                    return;
+                  }
                   blockers.add(otherId);
                 }
               }
@@ -799,6 +814,9 @@ export default function EditorPage() {
               if (other) {
                 const otherIsY4 = isY4(other.cohorts);
                 if (instIsY4 === otherIsY4) {
+                  if (r.includes("/")) {
+                    return;
+                  }
                   blockers.add(otherId);
                 }
               }
@@ -870,13 +888,20 @@ export default function EditorPage() {
       });
       inst.instructors.forEach((f) => {
         ((fo[f] || {})[s] || []).forEach((oid: string) => {
-          if (oid !== instId && !excludeIds.has(oid)) blockers.add(oid);
+          if (oid !== instId && !excludeIds.has(oid)) {
+            const other = instances[oid];
+            if (other && inst.course_code === other.course_code) return;
+            blockers.add(oid);
+          }
         });
       });
       const r = assignments[instId]?.room_id;
       if (r) {
         ((ro[r] || {})[s] || []).forEach((oid: string) => {
-          if (oid !== instId && !excludeIds.has(oid)) blockers.add(oid);
+          if (oid !== instId && !excludeIds.has(oid)) {
+            if (r.includes("/")) return;
+            blockers.add(oid);
+          }
         });
       }
     }

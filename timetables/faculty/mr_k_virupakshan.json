@@ -14,7 +14,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0'"
       },
@@ -29,7 +29,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0'"
       }
@@ -46,7 +46,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1'"
       },
@@ -61,7 +61,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1'"
       }
@@ -78,7 +78,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2'"
       },
@@ -93,7 +93,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2'"
       }
@@ -110,7 +110,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3'"
       },
@@ -125,7 +125,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3'"
       }
@@ -142,7 +142,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4'"
       },
@@ -157,7 +157,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4'"
       }
@@ -174,7 +174,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5'"
       },
@@ -189,7 +189,7 @@
         "cohorts": [
           "Y4_B.Tech-AIML-Sec-B"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5'"
       }

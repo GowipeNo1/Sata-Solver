@@ -4,20 +4,20 @@ Monday,2,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
 Monday,3,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"NF",NO,NO
 Monday,4,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"NF",NO,NO
 Monday,6,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"NF",NO,NO
-Monday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
-Monday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
-Monday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
-Monday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
+Monday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,YES
+Monday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",YES,YES
+Monday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,YES
+Monday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",YES,YES
 Tuesday,1,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
 Tuesday,2,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
 Tuesday,3,21MGH402T,"Services Science and Service Operations Management",BW207,"Mr. K. Virupakshan",NO,NO
-Tuesday,4,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
-Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
+Tuesday,4,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,YES
+Tuesday,4,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",YES,YES
 Tuesday,6,21MGH401T,"Entrepreneurship and Family Business Management",BW207,"NF",NO,NO
-Tuesday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
-Tuesday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
-Tuesday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
-Tuesday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
+Tuesday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,YES
+Tuesday,7,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",YES,YES
+Tuesday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,YES
+Tuesday,8,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",YES,YES
 Wednesday,1,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
 Wednesday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
 Wednesday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
@@ -29,8 +29,8 @@ Thursday,1,21GNH401TA,"Behavioral Psychology",BW207,"Ms. J. Nivitha",NO,NO
 Thursday,2,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
 Thursday,3,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
 Thursday,4,21CSE419T,"Usability Design of Software Applications",BW207,"Dr. Jessy Sujana G",NO,NO
-Thursday,6,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,YES
-Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",NO,YES
+Thursday,6,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,YES
+Thursday,6,21CSE421T,"Business Intelligence and Analytics",BW207,"Dr. S. Kannan",YES,YES
 Thursday,7,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. P. Jayanthi",NO,NO
 Thursday,8,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. P. Jayanthi",NO,NO
 Friday,1,21CSE424T,"Deep Learning for Data Analytics",BW207,"Dr. P. Jayanthi",NO,NO

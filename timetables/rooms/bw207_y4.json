@@ -116,7 +116,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
       },
@@ -131,7 +131,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
       }
@@ -148,7 +148,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_1'"
       },
@@ -163,7 +163,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_1'"
       }
@@ -180,7 +180,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
       },
@@ -195,7 +195,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
       }
@@ -212,7 +212,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_3'"
       },
@@ -227,7 +227,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_3'"
       }
@@ -244,7 +244,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_4'"
       },
@@ -259,7 +259,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_4'"
       }
@@ -276,7 +276,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
       },
@@ -291,7 +291,7 @@
         "cohorts": [
           "Y4_B.Tech-CSBS-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": true,
         "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
       }

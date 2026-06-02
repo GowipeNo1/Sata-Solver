@@ -14,7 +14,7 @@
         "cohorts": [
           "Y1_B.Tech-AI-Sec-A"
         ],
-        "is_elective": false,
+        "is_elective": true,
         "conflict": false,
         "conflict_details": null
       }

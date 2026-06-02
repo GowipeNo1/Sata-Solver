@@ -1,7 +1,7 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,NO
-Monday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,NO
-Tuesday,4,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,NO
-Tuesday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,NO
-Tuesday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,NO
-Thursday,6,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",NO,NO
+Monday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,NO
+Monday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,NO
+Tuesday,4,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,NO
+Tuesday,7,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,NO
+Tuesday,8,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,NO
+Thursday,6,21CSE420T,"IT Workshop using Scilab",BW207,"Dr. J. Arun Nehru",YES,NO

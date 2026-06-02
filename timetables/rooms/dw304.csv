@@ -1,12 +1,12 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,2,26LCA1004J,"German",DW304,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B",NO,NO
+Monday,2,26LCA1004J,"German",DW304,"TBD_EFL_26LCA1004J_Y1_B.Tech-AIML_Sec_B",YES,NO
 Monday,3,26GNN1005L,"National Cadet Corps",DW304,"TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Tuesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",NO,NO
-Tuesday,2,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-BDA_Sec_A",NO,NO
+Tuesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-CS_Sec_A",YES,NO
+Tuesday,2,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-BDA_Sec_A",YES,NO
 Tuesday,3,26GNN1007J,"Physical and Mental Health using Yoga",DW304,"TBD_EFL_26GNN1007J_Y1_Cloud Computing_Sec_A",NO,NO
-Wednesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",NO,NO
+Wednesday,1,26LCA1003J,"French",DW304,"TBD_EFL_26LCA1003J_Y1_B.Tech-AI_Sec_A",YES,NO
 Wednesday,3,21CSC202J,"Operating Systems",DW304,"Dr. S. Bharathi",NO,NO
 Wednesday,4,26GNN1004T,"National Service Scheme",DW304,"TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Thursday,3,26LCA1004J,"German",DW304,"TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",NO,NO
+Thursday,3,26LCA1004J,"German",DW304,"TBD_EFL_26LCA1004J_Y1_B.Tech-BDA_Sec_A",YES,NO
 Thursday,4,26GNN1007J,"Physical and Mental Health using Yoga",DW304,"TBD_EFL_26GNN1007J_Y1_Cloud Computing_Sec_A",NO,NO
 Friday,3,21CSC302J,"COMPUTER NETWORKS",DW304,"Mr. M. Rajavel",NO,NO

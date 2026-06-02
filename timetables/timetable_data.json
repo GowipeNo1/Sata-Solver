@@ -20,7 +20,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -35,7 +35,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -50,7 +50,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -67,7 +67,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -82,7 +82,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -97,7 +97,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -114,7 +114,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -129,7 +129,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -144,7 +144,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -537,7 +537,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -552,7 +552,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -567,7 +567,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -584,7 +584,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -599,7 +599,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -614,7 +614,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -631,7 +631,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -646,7 +646,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -661,7 +661,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -708,8 +708,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -727,8 +727,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -746,8 +746,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -1057,7 +1057,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1072,7 +1072,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1087,7 +1087,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -1104,7 +1104,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1119,7 +1119,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1134,7 +1134,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -1151,7 +1151,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1166,7 +1166,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1181,7 +1181,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -1228,8 +1228,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1247,8 +1247,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1266,8 +1266,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1922,7 +1922,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1937,7 +1937,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1952,7 +1952,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -1969,7 +1969,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1984,7 +1984,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -1999,7 +1999,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -2016,7 +2016,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2031,7 +2031,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2046,7 +2046,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -2113,7 +2113,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2128,7 +2128,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2143,7 +2143,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -2160,7 +2160,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2175,7 +2175,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2190,7 +2190,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -2207,7 +2207,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2222,7 +2222,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2237,7 +2237,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -2975,7 +2975,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -2990,7 +2990,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -3005,7 +3005,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -3022,7 +3022,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -3037,7 +3037,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -3052,7 +3052,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -3069,7 +3069,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -3084,7 +3084,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -3099,7 +3099,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -3824,8 +3824,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -3842,8 +3842,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -3860,8 +3860,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -3878,8 +3878,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
@@ -4154,8 +4154,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4172,8 +4172,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4190,8 +4190,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4208,8 +4208,8 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
@@ -4449,8 +4449,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4467,8 +4467,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4485,8 +4485,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4503,8 +4503,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4521,8 +4521,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4539,8 +4539,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4557,8 +4557,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4575,8 +4575,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4593,8 +4593,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4611,8 +4611,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -4629,8 +4629,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4867,8 +4867,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4885,8 +4885,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4903,8 +4903,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4921,8 +4921,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4939,8 +4939,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4957,8 +4957,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4975,8 +4975,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -4993,8 +4993,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5011,8 +5011,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5029,8 +5029,8 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5047,8 +5047,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -8077,7 +8077,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8092,7 +8092,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8109,7 +8109,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8124,7 +8124,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8141,7 +8141,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8156,7 +8156,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8173,7 +8173,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8188,7 +8188,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8205,7 +8205,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8220,7 +8220,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8237,7 +8237,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8252,7 +8252,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8269,7 +8269,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8284,7 +8284,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8301,7 +8301,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8316,7 +8316,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8333,7 +8333,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8348,7 +8348,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8365,7 +8365,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8380,7 +8380,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8397,7 +8397,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8412,7 +8412,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8429,7 +8429,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8444,7 +8444,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8868,7 +8868,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8883,7 +8883,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8900,7 +8900,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8915,7 +8915,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8932,7 +8932,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8947,7 +8947,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8964,7 +8964,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -8979,7 +8979,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -8996,7 +8996,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9011,7 +9011,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9028,7 +9028,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9043,7 +9043,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9060,7 +9060,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9075,7 +9075,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9092,7 +9092,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9107,7 +9107,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9124,7 +9124,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9139,7 +9139,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9156,7 +9156,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9171,7 +9171,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9188,7 +9188,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9203,7 +9203,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9220,7 +9220,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -9235,7 +9235,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9557,7 +9557,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9574,7 +9574,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9591,7 +9591,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9608,7 +9608,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9625,7 +9625,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -9642,7 +9642,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10168,7 +10168,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -10183,7 +10183,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10200,7 +10200,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -10215,7 +10215,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10232,7 +10232,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -10247,7 +10247,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10264,7 +10264,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -10279,7 +10279,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10296,7 +10296,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -10311,7 +10311,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10328,7 +10328,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             },
@@ -10343,7 +10343,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -10929,8 +10929,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10947,8 +10947,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10965,8 +10965,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10983,8 +10983,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11069,7 +11069,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11086,7 +11086,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11103,7 +11103,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11120,7 +11120,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11137,7 +11137,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11154,7 +11154,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11921,7 +11921,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11938,7 +11938,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11955,7 +11955,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11972,7 +11972,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -11989,7 +11989,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12006,7 +12006,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12170,7 +12170,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12187,7 +12187,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12204,7 +12204,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12221,7 +12221,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12238,7 +12238,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12255,7 +12255,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12288,7 +12288,7 @@
                 "Y2_B.Tech-AIML-Sec-A",
                 "Y2_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12306,7 +12306,7 @@
                 "Y2_B.Tech-AIML-Sec-A",
                 "Y2_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12323,7 +12323,7 @@
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12340,7 +12340,7 @@
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12423,7 +12423,7 @@
               "cohorts": [
                 "Y2_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12440,7 +12440,7 @@
               "cohorts": [
                 "Y2_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12777,7 +12777,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12795,7 +12795,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12813,7 +12813,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -12831,7 +12831,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -13335,8 +13335,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13368,8 +13368,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13386,8 +13386,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13404,8 +13404,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13560,8 +13560,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13579,8 +13579,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13598,8 +13598,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13617,8 +13617,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13636,8 +13636,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13655,8 +13655,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13985,8 +13985,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14004,8 +14004,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14023,8 +14023,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14042,8 +14042,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14061,8 +14061,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14080,8 +14080,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14534,13 +14534,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14552,13 +14552,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14570,13 +14570,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14588,13 +14588,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14606,13 +14606,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14624,13 +14624,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14642,13 +14642,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14660,13 +14660,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -14852,7 +14852,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             },
@@ -14867,7 +14867,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             }
@@ -14952,7 +14952,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             },
@@ -14967,7 +14967,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             }
@@ -15016,7 +15016,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             },
@@ -15031,7 +15031,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             }
@@ -15048,7 +15048,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             },
@@ -15063,7 +15063,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             }
@@ -15080,7 +15080,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             },
@@ -15095,7 +15095,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             }
@@ -15112,7 +15112,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             },
@@ -15127,7 +15127,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             }
@@ -15159,7 +15159,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             },
@@ -15174,7 +15174,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             }
@@ -15191,7 +15191,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             },
@@ -15206,7 +15206,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             }
@@ -15223,7 +15223,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             },
@@ -15238,7 +15238,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             }
@@ -15255,7 +15255,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             },
@@ -15270,7 +15270,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             }
@@ -15287,7 +15287,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             },
@@ -15302,7 +15302,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             }
@@ -15319,7 +15319,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             },
@@ -15334,7 +15334,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             }
@@ -15570,7 +15570,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -15587,7 +15587,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -15604,7 +15604,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
             },
@@ -15619,7 +15619,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_2'"
             }
@@ -15636,7 +15636,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
             },
@@ -15651,7 +15651,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_3'"
             }
@@ -15668,7 +15668,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -15685,7 +15685,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
             },
@@ -15700,7 +15700,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-BDA-Sec-A_21CSE421T_Y4_B.Tech-BDA_Sec_A_occ_5'"
             }
@@ -15717,7 +15717,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -15734,7 +15734,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -15751,7 +15751,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -16252,7 +16252,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -16270,7 +16270,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -16306,7 +16306,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -16324,7 +16324,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -16359,7 +16359,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             },
@@ -16374,7 +16374,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             }
@@ -16391,7 +16391,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             },
@@ -16406,7 +16406,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             }
@@ -16423,7 +16423,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             },
@@ -16438,7 +16438,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             }
@@ -16455,7 +16455,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             },
@@ -16470,7 +16470,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             }
@@ -16487,7 +16487,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             },
@@ -16502,7 +16502,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             }
@@ -16519,7 +16519,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             },
@@ -16534,7 +16534,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Instructor double booked with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             }
@@ -16562,8 +16562,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -16581,8 +16581,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -16600,8 +16600,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -16619,8 +16619,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -16653,8 +16653,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -16687,8 +16687,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -17165,13 +17165,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17183,13 +17183,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17201,13 +17201,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17219,13 +17219,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17237,13 +17237,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17255,13 +17255,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17273,13 +17273,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17291,13 +17291,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17314,7 +17314,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17331,7 +17331,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17348,7 +17348,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -17365,7 +17365,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -18486,7 +18486,7 @@
               "cohorts": [
                 "Y3_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -18503,7 +18503,7 @@
               "cohorts": [
                 "Y3_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -18895,10 +18895,10 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -18913,10 +18913,10 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19257,8 +19257,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -19683,7 +19683,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19700,7 +19700,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19717,7 +19717,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19749,7 +19749,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19766,7 +19766,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19783,7 +19783,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19815,7 +19815,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19832,7 +19832,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19849,7 +19849,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19881,7 +19881,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19898,7 +19898,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19915,7 +19915,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19947,7 +19947,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19964,7 +19964,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -19981,7 +19981,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20013,7 +20013,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20030,7 +20030,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20047,7 +20047,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20079,7 +20079,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20096,7 +20096,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20113,7 +20113,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20145,7 +20145,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20162,7 +20162,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20179,7 +20179,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20211,7 +20211,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20228,7 +20228,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20245,7 +20245,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20277,7 +20277,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20294,7 +20294,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20311,7 +20311,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20343,7 +20343,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20360,7 +20360,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20377,7 +20377,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20409,7 +20409,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20426,7 +20426,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20443,7 +20443,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20475,7 +20475,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20492,7 +20492,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20509,7 +20509,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20541,7 +20541,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20558,7 +20558,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20575,7 +20575,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20607,7 +20607,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20624,7 +20624,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20641,7 +20641,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20673,7 +20673,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20690,7 +20690,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20707,7 +20707,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20739,7 +20739,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20756,7 +20756,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20773,7 +20773,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20805,7 +20805,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20822,7 +20822,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -20839,7 +20839,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22420,7 +22420,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22437,7 +22437,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22469,7 +22469,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22486,7 +22486,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22518,7 +22518,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22535,7 +22535,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22568,7 +22568,7 @@
                 "Y1_B.Tech-BDA-Sec-A",
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22586,7 +22586,7 @@
                 "Y1_B.Tech-BDA-Sec-A",
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22618,7 +22618,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -22635,7 +22635,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23274,7 +23274,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23291,7 +23291,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23308,7 +23308,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23325,7 +23325,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23372,8 +23372,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23391,8 +23391,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23410,8 +23410,8 @@
               "room_assigned": "BW202",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23686,7 +23686,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23703,7 +23703,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23720,7 +23720,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23737,7 +23737,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23754,7 +23754,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -23801,8 +23801,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -23820,8 +23820,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -23839,8 +23839,8 @@
               "room_assigned": "BW204",
               "instructors": [
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F",
-                "Ms. A. Vishnu Priya"
+                "Ms. A. Vishnu Priya",
+                "Dr. Theresa Cenate C F"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -24115,7 +24115,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24132,7 +24132,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24149,7 +24149,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24166,7 +24166,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24651,7 +24651,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24668,7 +24668,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24685,7 +24685,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24702,7 +24702,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24719,7 +24719,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24736,7 +24736,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24753,7 +24753,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24770,7 +24770,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24787,7 +24787,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24804,7 +24804,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -24868,8 +24868,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24888,7 +24888,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -25895,7 +25895,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26252,7 +26252,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26269,7 +26269,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26611,7 +26611,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26628,7 +26628,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26645,7 +26645,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26662,7 +26662,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26679,7 +26679,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26696,7 +26696,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -26713,7 +26713,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -27242,8 +27242,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27260,8 +27260,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27278,8 +27278,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27298,7 +27298,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -27498,8 +27498,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27516,8 +27516,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27534,8 +27534,8 @@
                 "TBD_EFL_21LEM201T_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27554,7 +27554,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -27571,7 +27571,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -27588,7 +27588,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -27605,7 +27605,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -27881,7 +27881,7 @@
               "cohorts": [
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28083,7 +28083,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28679,8 +28679,8 @@
                 "Dr. S. Bharathi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28717,7 +28717,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28734,7 +28734,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28751,7 +28751,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28768,7 +28768,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28785,7 +28785,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -28851,7 +28851,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29382,8 +29382,8 @@
                 "Dr. C. Mahesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29402,7 +29402,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29419,7 +29419,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29436,7 +29436,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29453,7 +29453,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29470,7 +29470,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29487,7 +29487,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29504,7 +29504,7 @@
               "cohorts": [
                 "Y1_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -29740,7 +29740,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             },
@@ -29755,7 +29755,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             }
@@ -29772,7 +29772,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             },
@@ -29787,7 +29787,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             }
@@ -29804,7 +29804,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             },
@@ -29819,7 +29819,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             }
@@ -29836,7 +29836,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             },
@@ -29851,7 +29851,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             }
@@ -29868,7 +29868,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             },
@@ -29883,7 +29883,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             }
@@ -29900,7 +29900,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE415T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             },
@@ -29915,7 +29915,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE414T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             }
@@ -29932,7 +29932,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             },
@@ -29947,7 +29947,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_0'"
             }
@@ -29964,7 +29964,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             },
@@ -29979,7 +29979,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_1'"
             }
@@ -29996,7 +29996,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             },
@@ -30011,7 +30011,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_2'"
             }
@@ -30028,7 +30028,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             },
@@ -30043,7 +30043,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_3'"
             }
@@ -30060,7 +30060,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             },
@@ -30075,7 +30075,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_4'"
             }
@@ -30092,7 +30092,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE454T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             },
@@ -30107,7 +30107,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-A_21CSE421T_Y4_B.Tech-AIML_Sec_A_occ_5'"
             }
@@ -30530,7 +30530,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             },
@@ -30545,7 +30545,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             }
@@ -30562,7 +30562,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             },
@@ -30577,7 +30577,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             }
@@ -30594,7 +30594,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             },
@@ -30609,7 +30609,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             }
@@ -30626,7 +30626,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             },
@@ -30641,7 +30641,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             }
@@ -30658,7 +30658,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             },
@@ -30673,7 +30673,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             }
@@ -30690,7 +30690,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE415T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             },
@@ -30705,7 +30705,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE414T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             }
@@ -30722,7 +30722,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             },
@@ -30737,7 +30737,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_0'"
             }
@@ -30754,7 +30754,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             },
@@ -30769,7 +30769,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_1'"
             }
@@ -30786,7 +30786,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             },
@@ -30801,7 +30801,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_2'"
             }
@@ -30818,7 +30818,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             },
@@ -30833,7 +30833,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_3'"
             }
@@ -30850,7 +30850,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             },
@@ -30865,7 +30865,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_4'"
             }
@@ -30882,7 +30882,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE454T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             },
@@ -30897,7 +30897,7 @@
               "cohorts": [
                 "Y4_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-AIML-Sec-B_21CSE421T_Y4_B.Tech-AIML_Sec_B_occ_5'"
             }
@@ -31218,7 +31218,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -31235,7 +31235,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -31252,7 +31252,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -31269,7 +31269,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -31286,7 +31286,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -31303,7 +31303,7 @@
               "cohorts": [
                 "Y4_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -31828,7 +31828,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
             },
@@ -31843,7 +31843,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_0'"
             }
@@ -31860,7 +31860,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_1'"
             },
@@ -31875,7 +31875,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_1'"
             }
@@ -31892,7 +31892,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
             },
@@ -31907,7 +31907,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_2'"
             }
@@ -31924,7 +31924,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_3'"
             },
@@ -31939,7 +31939,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_3'"
             }
@@ -31956,7 +31956,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_4'"
             },
@@ -31971,7 +31971,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_4'"
             }
@@ -31988,7 +31988,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE421T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
             },
@@ -32003,7 +32003,7 @@
               "cohorts": [
                 "Y4_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": true,
               "conflict_details": "Room collision with event 'inst_std_evt_Y4_B.Tech-CSBS-Sec-A_21CSE420T_Y4_B.Tech-CSBS_Sec_A_occ_5'"
             }
@@ -32427,7 +32427,7 @@
                 "Y1_B.Tech-BDA-Sec-A",
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32445,7 +32445,7 @@
                 "Y1_B.Tech-BDA-Sec-A",
                 "Y1_Cloud Computing-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32462,7 +32462,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32479,7 +32479,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32496,7 +32496,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32513,7 +32513,7 @@
               "cohorts": [
                 "Y1_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32525,13 +32525,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32543,13 +32543,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-1",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32566,7 +32566,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32583,7 +32583,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32610,13 +32610,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32628,13 +32628,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-2",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32651,7 +32651,7 @@
               "cohorts": [
                 "Y2_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32668,7 +32668,7 @@
               "cohorts": [
                 "Y2_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32686,7 +32686,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32704,7 +32704,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32737,7 +32737,7 @@
                 "Y2_B.Tech-AIML-Sec-A",
                 "Y2_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32755,7 +32755,7 @@
                 "Y2_B.Tech-AIML-Sec-A",
                 "Y2_B.Tech-CSBS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32767,13 +32767,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32785,13 +32785,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-3",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32808,7 +32808,7 @@
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32825,7 +32825,7 @@
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32842,7 +32842,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32859,7 +32859,7 @@
               "cohorts": [
                 "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32891,7 +32891,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32908,7 +32908,7 @@
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32925,7 +32925,7 @@
               "cohorts": [
                 "Y3_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32942,7 +32942,7 @@
               "cohorts": [
                 "Y3_B.Tech-BDA-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32972,10 +32972,10 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -32990,10 +32990,10 @@
                 "TBD_CSE-ETECH_21DCS201P_Y2_B.Tech-BDA_B.Tech-CS_Sec_A"
               ],
               "cohorts": [
-                "Y2_B.Tech-CS-Sec-A",
-                "Y2_B.Tech-BDA-Sec-A"
+                "Y2_B.Tech-BDA-Sec-A",
+                "Y2_B.Tech-CS-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -33010,7 +33010,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -33027,7 +33027,7 @@
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -33045,7 +33045,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -33063,7 +33063,7 @@
               "cohorts": [
                 "Y3_B.Tech-AIML-Sec-B"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -33104,13 +33104,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }
@@ -33122,13 +33122,13 @@
               "course_name": "Advanced Programming Practice",
               "room_assigned": "LAB-7",
               "instructors": [
-                "NF-4",
-                "Ms. M. Kavitha"
+                "Ms. M. Kavitha",
+                "NF-4"
               ],
               "cohorts": [
                 "Y2_B.Tech-AIML-Sec-A"
               ],
-              "is_elective": false,
+              "is_elective": true,
               "conflict": false,
               "conflict_details": null
             }

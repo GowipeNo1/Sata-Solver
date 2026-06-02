@@ -1,11 +1,11 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",NO,NO
-Monday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",NO,NO
-Tuesday,6,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",NO,NO
-Tuesday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",NO,NO
-Wednesday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",NO,NO
-Wednesday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",NO,NO
-Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
-Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4; Ms. M. Kavitha",NO,NO
-Friday,1,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
-Friday,2,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",NO,NO
+Monday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",YES,NO
+Monday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-CS_Sec_A",YES,NO
+Tuesday,6,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
+Tuesday,7,21CSC203P,"Advanced Programming Practice",LAB-1,"NF-4",YES,NO
+Wednesday,6,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",YES,NO
+Wednesday,7,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-AIML_Sec_A",YES,NO
+Thursday,3,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",YES,NO
+Thursday,4,21CSC203P,"Advanced Programming Practice",LAB-1,"Ms. M. Kavitha; NF-4",YES,NO
+Friday,1,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",YES,NO
+Friday,2,26MEE1001L,"Workshop Practice",LAB-1,"TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A",YES,NO

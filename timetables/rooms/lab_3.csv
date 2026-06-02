@@ -1,9 +1,9 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
-Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",NO,NO
-Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4; Ms. M. Kavitha",NO,NO
-Tuesday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
-Tuesday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
-Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",NO,NO
-Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",NO,NO
-Thursday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
-Thursday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",NO,NO
+Monday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"Ms. M. Kavitha; NF-4",YES,NO
+Monday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"Ms. M. Kavitha; NF-4",YES,NO
+Tuesday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Tuesday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Wednesday,7,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",YES,NO
+Wednesday,8,21CSC203P,"Advanced Programming Practice",LAB-3,"NF-4",YES,NO
+Thursday,6,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
+Thursday,7,21DCS201P,"Design Thinking and Methodology",LAB-3,"Dr. Neelam Sanjeev Kumar",YES,NO
