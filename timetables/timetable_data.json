@@ -190,8 +190,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -208,8 +208,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -226,8 +226,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -707,9 +707,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -726,9 +726,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -745,9 +745,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -1227,9 +1227,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1246,9 +1246,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1265,9 +1265,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -1575,8 +1575,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1593,8 +1593,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1608,12 +1608,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1627,12 +1627,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1646,12 +1646,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1668,8 +1668,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1686,8 +1686,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1704,8 +1704,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1722,8 +1722,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1740,8 +1740,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1758,8 +1758,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1776,8 +1776,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1794,8 +1794,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1812,8 +1812,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1830,8 +1830,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1848,8 +1848,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1866,8 +1866,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -1884,8 +1884,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -1902,8 +1902,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -2628,8 +2628,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2646,8 +2646,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2661,12 +2661,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2680,12 +2680,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2699,12 +2699,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2721,8 +2721,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2739,8 +2739,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2757,8 +2757,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2775,8 +2775,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2793,8 +2793,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2811,8 +2811,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2829,8 +2829,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2847,8 +2847,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2865,8 +2865,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2883,8 +2883,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2901,8 +2901,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2919,8 +2919,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -2937,8 +2937,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -2955,8 +2955,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -3572,8 +3572,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3591,8 +3591,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3610,8 +3610,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3629,8 +3629,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3647,8 +3647,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3665,8 +3665,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3683,8 +3683,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3701,8 +3701,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3719,8 +3719,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3737,8 +3737,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3755,8 +3755,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3773,8 +3773,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -3791,8 +3791,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -3809,8 +3809,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5303,8 +5303,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5322,8 +5322,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5341,8 +5341,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5360,8 +5360,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5378,8 +5378,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5396,8 +5396,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5414,8 +5414,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5432,8 +5432,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5450,8 +5450,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5468,8 +5468,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5486,8 +5486,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5504,8 +5504,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -5522,8 +5522,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -5540,8 +5540,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": true,
               "conflict": false,
@@ -10767,8 +10767,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10786,8 +10786,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10805,8 +10805,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -10824,8 +10824,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11185,8 +11185,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11204,8 +11204,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11223,8 +11223,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11242,8 +11242,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11630,8 +11630,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": true,
@@ -11663,8 +11663,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11681,8 +11681,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -11699,8 +11699,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -12285,8 +12285,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -12303,8 +12303,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13029,8 +13029,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13047,8 +13047,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13065,8 +13065,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": true,
@@ -13098,8 +13098,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13502,12 +13502,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13521,12 +13521,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13540,12 +13540,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13559,9 +13559,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13578,9 +13578,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13597,9 +13597,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -13616,9 +13616,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13635,9 +13635,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13654,9 +13654,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -13927,12 +13927,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13946,12 +13946,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13965,12 +13965,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -13984,9 +13984,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14003,9 +14003,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14022,9 +14022,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -14041,9 +14041,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14060,9 +14060,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -14079,9 +14079,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -16561,9 +16561,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -16580,9 +16580,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -16599,9 +16599,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -16618,9 +16618,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -16652,9 +16652,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -16686,9 +16686,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -16925,8 +16925,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -16943,8 +16943,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -16961,8 +16961,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17045,8 +17045,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17063,8 +17063,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17081,8 +17081,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -17965,8 +17965,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -17983,8 +17983,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18314,8 +18314,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18332,8 +18332,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18350,8 +18350,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -18368,8 +18368,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -21948,8 +21948,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -21966,8 +21966,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -21984,8 +21984,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -22002,8 +22002,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -22565,8 +22565,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -22583,8 +22583,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -22812,8 +22812,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -22830,8 +22830,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23059,8 +23059,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23077,8 +23077,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23214,12 +23214,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -23371,9 +23371,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23390,9 +23390,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23409,9 +23409,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW202",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-A"
@@ -23800,9 +23800,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -23819,9 +23819,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -23838,9 +23838,9 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW204",
               "instructors": [
-                "Ms. A. Vishnu Priya",
                 "Ms. Sowmiya V",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
                 "Y1_B.Tech-AIML-Sec-B"
@@ -24522,8 +24522,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24537,12 +24537,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW207",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24559,8 +24559,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24577,8 +24577,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24595,8 +24595,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -24613,8 +24613,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25362,8 +25362,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25381,8 +25381,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -25857,8 +25857,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26537,8 +26537,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26555,8 +26555,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26573,8 +26573,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -26845,8 +26845,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27206,8 +27206,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27224,8 +27224,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27788,8 +27788,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27806,8 +27806,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27825,8 +27825,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27843,8 +27843,8 @@
                 "Dr. K. Meenakshi"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -27861,8 +27861,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28129,8 +28129,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -28147,8 +28147,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -28165,8 +28165,8 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "BW208",
               "instructors": [
-                "NF-1",
-                "NF-3"
+                "NF-3",
+                "NF-1"
               ],
               "cohorts": [
                 "Y1_B.Tech-AI-Sec-A"
@@ -28643,8 +28643,8 @@
                 "TBD_PHYSICS_26GNN1004T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -28661,8 +28661,8 @@
                 "TBD_PHYSICS_26GNN1005L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29272,8 +29272,8 @@
                 "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29287,12 +29287,12 @@
               "course_name": "Programming for Problem Solving",
               "room_assigned": "CW107",
               "instructors": [
-                "Ms. A. Vishnu Priya",
-                "Dr. Theresa Cenate C F"
+                "Dr. Theresa Cenate C F",
+                "Ms. A. Vishnu Priya"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29309,8 +29309,8 @@
                 "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29327,8 +29327,8 @@
                 "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29346,8 +29346,8 @@
                 "Dr. B. Dhiyanesh"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -29364,8 +29364,8 @@
                 "Dr. R. Preetha"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32424,8 +32424,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32442,8 +32442,8 @@
                 "TBD_MECH_26MEE1001L_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
               ],
               "cohorts": [
-                "Y1_Cloud Computing-Sec-A",
-                "Y1_B.Tech-BDA-Sec-A"
+                "Y1_B.Tech-BDA-Sec-A",
+                "Y1_Cloud Computing-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32734,8 +32734,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,
@@ -32752,8 +32752,8 @@
                 "Dr. Neelam Sanjeev Kumar"
               ],
               "cohorts": [
-                "Y2_B.Tech-CSBS-Sec-A",
-                "Y2_B.Tech-AIML-Sec-A"
+                "Y2_B.Tech-AIML-Sec-A",
+                "Y2_B.Tech-CSBS-Sec-A"
               ],
               "is_elective": false,
               "conflict": false,

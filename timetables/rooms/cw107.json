@@ -12,8 +12,8 @@
           "TBD_CHEMISTRY_26BTB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -27,12 +27,12 @@
         "course_name": "Programming for Problem Solving",
         "room_assigned": "CW107",
         "instructors": [
-          "Ms. A. Vishnu Priya",
-          "Dr. Theresa Cenate C F"
+          "Dr. Theresa Cenate C F",
+          "Ms. A. Vishnu Priya"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -49,8 +49,8 @@
           "TBD_CHEMISTRY_26CYB1002J_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -67,8 +67,8 @@
           "TBD_MATHS_26MAB1001T_Y1_B.Tech-BDA_Cloud Computing_Sec_A"
         ],
         "cohorts": [
-          "Y1_Cloud Computing-Sec-A",
-          "Y1_B.Tech-BDA-Sec-A"
+          "Y1_B.Tech-BDA-Sec-A",
+          "Y1_Cloud Computing-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -86,8 +86,8 @@
           "Dr. B. Dhiyanesh"
         ],
         "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
+          "Y2_B.Tech-AIML-Sec-A",
+          "Y2_B.Tech-CSBS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,
@@ -104,8 +104,8 @@
           "Dr. R. Preetha"
         ],
         "cohorts": [
-          "Y2_B.Tech-CSBS-Sec-A",
-          "Y2_B.Tech-AIML-Sec-A"
+          "Y2_B.Tech-AIML-Sec-A",
+          "Y2_B.Tech-CSBS-Sec-A"
         ],
         "is_elective": false,
         "conflict": false,

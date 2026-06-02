@@ -1,7 +1,7 @@
 Day,Period,CourseCode,CourseName,Room,Faculty,IsLab,Conflict
 Monday,8,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
 Tuesday,2,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
-Wednesday,2,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
-Thursday,2,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
+Wednesday,2,26CSE1002J,"Programming for Problem Solving",BW208,"NF-3; NF-1",NO,NO
+Thursday,2,26CSE1002J,"Programming for Problem Solving",BW208,"NF-3; NF-1",NO,NO
 Friday,2,21CSE591T,"Advanced Data Visualization",DW301,"NF-1",NO,NO
-Friday,6,26CSE1002J,"Programming for Problem Solving",BW208,"NF-1; NF-3",NO,NO
+Friday,6,26CSE1002J,"Programming for Problem Solving",BW208,"NF-3; NF-1",NO,NO
